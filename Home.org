@@ -1,4 +1,3 @@
-safed% cat /home/chas/work/UChicagoNode/wikiHome.txt                                                                                         ~/work/UChicagoNode/wikiDocs
 * General
 
 + [[https://github.com/uchicago-library/UChicagoNode/blob/main/narrative.pdf][Grant Narrative]]
