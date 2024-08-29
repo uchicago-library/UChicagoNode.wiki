@@ -26,13 +26,18 @@ Luna
 : Maps
 : Korean Postcards
 : Korean Stamps
-: Speculum Romanae Magnificientiae (Speculum also contains itineraries. A decision needs to be made about how to handle these.)
+: Speculum Romanae Magnificientiae (Speculum)[1]
+
+[1] Speculum also contains itineraries. A decision needs to be made about how to handle these.)
 
 
-IIIF-based page turner (This has yet to be built. Madeline Alft has pointed to concerns and best practices in the IIIF community with respect to [[https://crkn-rcdr.gitbook.io/user-centered-design][Document Viewer UX and Accessibility]].)
+IIIF-based page turner[2]
 
 : Gregorian Chant Manuscripts (metadata being ported to Node)
 : Islamic Lithographs (metadata being ported to Node)
+
+[2] This has yet to be built. Madeline Alft has pointed to concerns and best practices in the IIIF community with respect to [[https://crkn-rcdr.gitbook.io/user-centered-design][Document Viewer UX and Accessibility]].
+
 
 As yet undecided (not yet discussed)
 
