@@ -21,22 +21,24 @@ Custom interfaces
 Luna 
 
 : Middle East Photograph Archive (MEPA) (metadata being ported to Node)
-: Social Scientists Map Chicago (CHISOC) (metadata being ported to Node)
+: Social Scientists Map Chicago (CHISOC) (metadata being ported to Node)[*]
 
 : Maps
 : Korean Postcards
 : Korean Stamps
-: Speculum Romanae Magnificientiae (Speculum)[1]
+: Speculum Romanae Magnificientiae (Speculum)**
 
-[1] Speculum also contains itineraries. A decision needs to be made about how to handle these.)
+[*] CHISOC also has a bespoke interface. A discussion needs to be had about what value, if any, it adds beyond what is available in Luna. The "Other Ways to View / LUNA / Assemble Slide Decks" link on the sidebar doesn't work correctly.
+
+[**] Speculum also contains itineraries. A decision needs to be made about how to handle these.
 
 
-IIIF-based page turner[2]
+IIIF-based page turner[*]
 
 : Gregorian Chant Manuscripts (metadata being ported to Node)
 : Islamic Lithographs (metadata being ported to Node)
 
-[2] This has yet to be built. Madeline Alft has pointed to concerns and best practices in the IIIF community with respect to [[https://crkn-rcdr.gitbook.io/user-centered-design][Document Viewer UX and Accessibility]].
+[*] This has yet to be built. Madeline Alft has pointed to concerns and best practices in the IIIF community with respect to [[https://crkn-rcdr.gitbook.io/user-centered-design][Document Viewer UX and Accessibility]].
 
 
 As yet undecided (not yet discussed)
