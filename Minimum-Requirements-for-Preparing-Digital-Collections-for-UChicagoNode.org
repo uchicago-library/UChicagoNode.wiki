@@ -55,7 +55,7 @@ For digital collections with custom front ends:
 + Establish URL for the collection
 + Sign off on launch
 
-[1] For more detail, see [[https://github.com/uchicago-library/ldr_documentation/wiki/Migration-Specialist][Migration Specialist]].
+[1] For more detail, see [[https://github.com/uchicago-library/UChicagoNode/wiki/Migration-Specialist][Migration Specialist]].
 
 [2] Not needed for collections using the core interface for discovery.
 
