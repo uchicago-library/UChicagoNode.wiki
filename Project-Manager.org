@@ -10,4 +10,4 @@ These are the first four implementation priorities for UChicagoNode Year 2 (July
 
 Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. These will need to be reconciled talking to Vitor and David (UI/UX).
 
-For more Year 2 milestones, see [[https://github.com/uchicago-library/ldr_documentation/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]].
+For more Year 2 milestones, see [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]].
