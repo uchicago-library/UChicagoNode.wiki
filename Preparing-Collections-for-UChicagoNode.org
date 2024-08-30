@@ -1,29 +1,4 @@
-Skip to content
-Navigation Menu
-uchicago-library
-/
-ldr_documentation
-
-Type / to search
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Editing Preparing Collections for UChicagoNode
- 
- 
-Preparing Collections for UChicagoNode
-Write
-Preview
-    
-Edit mode: 
-Org-mode
-Before getting started, see [[https://uchicago.app.box.com/file/1394471757312][Digital Collections Working Group: Project Proposal Form]].
+Before starting, see [[https://uchicago.app.box.com/file/1394471757312][Digital Collections Working Group: Project Proposal Form]].
 
 * Overview
 
@@ -101,25 +76,3 @@ type. Values should be drawn from the “DCMI Type Vocabulary”.[https://www.du
 #+END_SRC
 
 Who: Metadata Librarian and metadata assistants (student staff)
-
-
-
-
-
-
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
-Edit message
-Write a small message here explaining this change. (Optional)
-Footer
-© 2024 GitHub, Inc.
-Footer navigation
-Terms
-Privacy
-Security
-Status
-Docs
-Contact
-Manage cookies
-Do not share my personal information
-Editing Preparing Collections for UChicagoNode · uchicago-library/ldr_documentation Wiki
