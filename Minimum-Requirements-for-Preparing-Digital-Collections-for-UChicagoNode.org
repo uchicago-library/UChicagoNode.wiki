@@ -31,7 +31,7 @@ The PC/PM is responsible for coordinating assembly of the following deliverables
 
 /UChicagoNode Migration Specialist/ [1]
 
-+ Ensures representation of constraints (rights, permissions) on materials in OCHRE 
++ Ensures representation of constraints (rights, permissions, etc.) on materials in OCHRE 
 + Remediates metadata (e.g., supply TGN values for dcterms:spatial, ISO 8601 or EDTF values for dcterms:date, Glottolog codes for dcterms:language, NAF, ISNI, VIAF for dcterms:creator, dcterms:contributor) and deposits it into OCHRE  
 + Deposits static content into OCHRE  
 + Adds ARK identifiers for materials as the value of dcterms:identifier in the RDF triples being generated for the RDF triplestore
@@ -59,7 +59,7 @@ For digital collections with custom front ends:
 
 [2] Not needed for collections using the core interface for discovery.
 
-[3] Other collections will use the core interface for discovery, using IIIF, Panopto, Luna, etc. for delivery.
+[3] Other collections will use the core interface for discovery, using IIIF, Luna, etc. for delivery.
 
  
 
