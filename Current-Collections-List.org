@@ -28,7 +28,7 @@ Luna
 
 [*] CHISOC also has a bespoke interface. A discussion has not been had about what value, if any, it adds beyond what is available in Luna. (All collections in Node should have a page that describes them, so a link to the BTAA Geoportal could be included there.) The "Other Ways to View / LUNA / Assemble Slide Decks" link on the sidebar doesn't work correctly.
 
-[**] Speculum also contains itineraries. A discussion has not been had about where best to preserve these.
+[**] Speculum also contains itineraries. A discussion has not been had about where best to preserve these. They are not part of the digital collection per se. They are bespoke paths through the digital collection.
 
 
 IIIF-based page turner[***]
