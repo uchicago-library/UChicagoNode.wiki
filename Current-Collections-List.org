@@ -6,7 +6,7 @@ New collections might be added to this list, for example, as they come up for co
 
 Digital Collections are arranged by interface. If collections share an interface, then a review of ADA compliance needs to be conducted for that interface, not per collection. Custom interfaces need perforce to be reviewed per collection.
 
-Custom interfaces
+*Custom interfaces*
 
 : Mapping Chicagoland (metadata being ported to Node)
 : Guerrilla Television (GTV) (metadata being ported to Node)
@@ -16,7 +16,7 @@ Custom interfaces
 : The Chicagoan
 : University of Chicago Photographic Archive (UCPA)
 
-Luna 
+*Luna*
 
 : Middle East Photograph Archive (MEPA) (metadata being ported to Node)
 : Social Scientists Map Chicago (CHISOC) (metadata being ported to Node)[*]
@@ -31,15 +31,14 @@ Luna
 [**] Speculum also contains itineraries. A discussion has not been had about where best to preserve these. They are not part of the digital collection per se. They are bespoke paths through the digital collection.
 
 
-IIIF-based page turner[***]
+*IIIF-based page turner* [***]
 
 : Gregorian Chant Manuscripts (metadata being ported to Node)
 : Islamic Lithographs (metadata being ported to Node)
 
 [***] This has yet to be built. Madeline Alft has pointed to concerns and best practices in the IIIF community with respect to [[https://crkn-rcdr.gitbook.io/user-centered-design][Document Viewer UX and Accessibility]].
 
-
-As yet undecided (discussions have either not yet begun or else have not yet been concluded)
+*As yet undecided* (discussions have either not yet begun or else have not yet been concluded)
 
 : Yerkes Photographic Plates and Logbooks (metadata being ported to Node)
 
