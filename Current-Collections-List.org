@@ -55,12 +55,13 @@ As yet undecided (discussions have either not yet begun or else have not yet bee
 
 : Campus Publications (Campub)
 : Rose and Chess
+: Middle East Serials Project (MEDOC): Ottoman Turkish Serials; Persian Serials; Arabic Serials
 
 The following have shown up in previous lists; their status requires analysis.
 
 : Cervantes
+: SCRC Media One-Offs
 : United States Supreme Court: Portraits and Autographs
-: Middle East Serials Project (MEDOC)
 
 The following are not under Library control, but the Library has been associated with them in some way.
 
@@ -68,5 +69,9 @@ The following are not under Library control, but the Library has been associated
 
 : Digital South Asia Library (DSAL)
 : Dispersed Chinese Art Digitization Project (DCAD)
+
+The following is under separate management within the Library.
+
+: Black Metropolis Resarch Consortium
 
 
