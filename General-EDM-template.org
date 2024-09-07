@@ -96,7 +96,7 @@ Local usage requires  _dc:type_. Values should be drawn from the [[https://www.d
 In addition to what is specified above, the following is also required by local usage for the /edm:ProvidedCHO/.
 
 + _dc:identifier_. String-literal values for locally-created ARK identifiers are used, e.g.,
-  "https://n2t.net/ark:61001/z9m865s34c01". 
+  "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01". 
 
 For the following, see ``DCMI Kernel Metadata Community: Kernel Metadata and Electronic Resource Citations (ERCs)'', Section 3, Kernel
 Stories. ([[https://www.dublincore.org/groups/kernel/spec/#anchor3][https://www.dublincore.org/groups/kernel/spec/#anchor3]]) They will support responses to queries about the metadata when the appropriate syntax is provided to an ARK resolver: ``ARK resolvers must support the `?info' inflection for requesting metadata.'' ([[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2][https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2]]) See further in that document for the ?info inflection and the use of Electronic Resource Citations [ERCs].)
@@ -124,14 +124,14 @@ dc:description "Contents: \"History of Cooperativa\"" ;
 dc:language "spa" ;
 dc:language "yua" ;
 dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
-dc:identifier "https://n2t.net/ark:61001/z9m865s34c01" ;
+dc:identifier "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01" ;
 dcterms:spatial "7005600" ;
 dc:type "Sound";
 edm:type "SOUND" ;
 erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant" ;
 erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
 erc:when "1979" ;
-erc:where "https://n2t.net/ark:61001/z9m865s34c01" ;
+erc:where "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01" ;
 a edm:ProvidedCHO.
 #+END_SRC
 
@@ -157,7 +157,7 @@ The following are required for an edm:WebResource. The requirements are indicate
 #+BEGIN_SRC
 <b9m865s34c01/file.wav> 
 dcterms:format "audio/x-wav" ;
-dcterms:identifier "https://n2t.net/ark:61001/z9m865s34c01/file.wav" ;
+dcterms:identifier "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01/file.wav" ;
 premis:fixity [
   rdf:type <https://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/sha512>;
   rdf:value "10b1a2959f2229ab52e3873651c1d99036caa1e5d641e0bf257"] ;
