@@ -5,7 +5,7 @@ Some of the following represents local usage in addition to what EDM mandates. F
 *The following are for the edm:ProvidedCHO.* For the rest of the required classes, see the [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][General EDM Template]].
 
 + _dc:title_ or _dc:description_ or both.
-+ _dc:identifier_. String-literal values for locally-created ARK identifiers are used, e.g., "https://n2t.net/ark:61001/z9m865s34c01". Note: uchicago:identifier may be used for any original identifiers occurring in provided metadata.
++ _dc:identifier_. String-literal values for locally-created ARK identifiers are used, e.g., "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01". Note: uchicago:identifier may be used for any original identifiers occurring in provided metadata.
 + _dc:language_ for TEXT objects and for other object types if there is a language aspect. Language codes conforming to [[https://www.iso.org/standard/39534.html][ISO 639-3:2007]] should be used as values.
 + _dc:type_. Values should be drawn from the [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7][DCMI Type Vocabulary]]. These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text. ``Note that digital representations of, or surrogates for, [PhysicalObject] should use Image, Text or one of the other types.''
 + _edm:type_ must occur and must use one of the following values (in upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. (EDM specification). Map values for dcterms:type as follows: 
