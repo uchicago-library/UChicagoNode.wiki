@@ -79,7 +79,7 @@ The following are mandatory Europeana elements for the edm:ProvidedCHO. For loca
 
 + Either /dc:description/ or /dc:title/ or both.
 
-+ One or more the following: /dc:subject/, /_dc:type_/, /dcterms:spatial/, /dcterms:temporal/. [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106294284/edm+ProvidedCHO#dc%3Asubject]["... if more than one of these properties is available, please provide them all."]]
++ One or more the following: /dc:subject/, /_dc:type_/, /dc:coverage/, /dcterms:spatial/, /dcterms:temporal/. [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106294284/edm+ProvidedCHO#dc%3Asubject]["... if more than one of these properties is available, please provide them all."]]
 
 Local usage requires  _dc:type_. Values should be drawn from the [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/\#section-7][DCMI Type   Vocabulary]]. These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text.  ``Note that digital representations of, or surrogates for,   [PhysicalObject] should use Image, Text or one of the other types.''   
 
@@ -101,11 +101,11 @@ In addition to what is specified above, the following is also required by local 
 For the following, see ``DCMI Kernel Metadata Community: Kernel Metadata and Electronic Resource Citations (ERCs)'', Section 3, Kernel
 Stories. ([[https://www.dublincore.org/groups/kernel/spec/#anchor3][https://www.dublincore.org/groups/kernel/spec/#anchor3]]) They will support responses to queries about the metadata when the appropriate syntax is provided to an ARK resolver: ``ARK resolvers must support the `?info' inflection for requesting metadata.'' ([[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2][https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2]]) See further in that document for the ?info inflection and the use of Electronic Resource Citations [ERCs].)
 
-+ _erc:who_ The value is drawn from dc[terms]:creator,   dc[terms]:contributor, or dc[terms]:publisher, in that order. If   none of those have values, then use erc:who ``(:unkn) unknown''.
++ _erc:who_ The value is drawn from dc(terms):creator,   dc(terms):contributor, or dc(terms):publisher, in that order. If   none of those have values, then use erc:who ``(:unkn) unknown''.
 
-+ _erc:what_ The value is drawn from dc:title or   dc:description, in that order. If dc:title is ``(:unkn) unknown''   and dc:description is not supplied, then use erc:what ``(:unkn)   unknown''.
++ _erc:what_ The value is drawn from dc:title or   dc:description, in that order. 
 
-+ _erc:when_ String-literal values conforming to ISO 8601 or the   [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format Specification (EDTF)]] are used in that   order. If a date is not present, then use erc:when ``(:unkn)   unknown''.
++ _erc:when_ String-literal values conforming to ISO 8601 or the   [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format Specification (EDTF)]] are used in that   order. If a date is not supplied, then use erc:when ``(:unkn)   unknown''.
 
 + _erc:where_ The value is drawn from dc:identifier, which must be present.
 
