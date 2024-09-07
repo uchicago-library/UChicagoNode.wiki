@@ -24,7 +24,7 @@ Local usage also specifies the following:
 
 + erc:who The value is drawn from dc(terms):creator, dc(terms):contributor, or dc(terms):publisher, in that order. If none of those have values, then use erc:who “(:unkn)", which stands for "unknown".
 + erc:what The value is drawn from dc:title or dc:description, in that order.
-+ erc:when The value is drawn from dc(terms):date. If not supplied, then use erc:when "(:unkn)".
++ erc:when The value is drawn from dc(terms):date. If a date is not supplied, then use erc:when "(:unkn)".
 + erc:where The value is drawn from dc:identifier.
 
 Namespaces used in this document:
