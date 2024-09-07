@@ -75,37 +75,22 @@ a ore:Aggregation .
 The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). 
 
 ** edm:ProvidedCHO
-The following are mandatory Europeana elements for the edm:ProvidedCHO. For local usage see also [[https://github.com/uchicago-library/UChicagoNode/wiki/Required-Elements][Required Elements]].
+The following are mandatory Europeana elements for the edm:ProvidedCHO. For local usage see also [[https://github.com/uchicago-library/UChicagoNode/wiki/Required-Elements][Required Elements]], which should be in agreement with what is stated here.
 
-+ Either /dc:description/ or /_dc:title_/ or both.
++ Either /dc:description/ or /dc:title/ or both.
 
-+ One or more the following: /dc:subject/, /_dc:type_/, /_dcterms:spatial_/, /dcterms:temporal/. [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106294284/edm+ProvidedCHO#dc%3Asubject]["... if more than one of these properties is available, please provide them all."]]
++ One or more the following: /dc:subject/, /_dc:type_/, /dcterms:spatial/, /dcterms:temporal/. [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106294284/edm+ProvidedCHO#dc%3Asubject]["... if more than one of these properties is available, please provide them all."]]
 
 Local usage requires  _dc:type_. Values should be drawn from the [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/\#section-7][DCMI Type   Vocabulary]]. These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text.  ``Note that digital representations of, or surrogates for,   [PhysicalObject] should use Image, Text or one of the other types.''   
 
-Local usage requires _dcterms:spatial_. Values from   Getty's Thesaurus of Geographical Names (TGN) are used.
++ /dc:language/ for TEXT objects. It is strongly recommended for other   object types if there is a language aspect. Language codes   conforming to ISO 639 are used as values.
 
-+ /dc:language/ for TEXT objects. It is strongly recommended for other
-  object types if there is a language aspect. Language codes
-  conforming to ISO 639 are used as values.
++ *edm:type* must occur and must use one of the following values (in   upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. Map DCMI types to EDM   types as follows: ``Text'' -> ``TEXT''; ``Image'' -> ``IMAGE'';   ``Sound'' -> ''SOUND''; ``MovingImage'' -> ``VIDEO''.
 
-+ *edm:type* must occur and must use one of the following values (in
-  upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. Map DCMI types to EDM
-  types as follows: ``Text'' -> ``TEXT''; ``Image'' -> ``IMAGE'';
-  ``Sound'' -> ''SOUND''; ``MovingImage'' -> ``VIDEO''.
+In addition to what is specified above, the following is also required by local usage for the /edm:ProvidedCHO/.
 
-In addition to what is specified above, the following are also required by local usage for the /edm:ProvidedCHO/.
-
-+ _dcterms:identifier_. String-literal values for locally-created ARK identifiers are used, e.g.,
-  "https://n2t.net/ark:61001/z9m865s34c01".
-
-+ _dcterms:date_. String-literal values conforming to ISO 8601 or the
-  [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format Specification (EDTF)]] are used in that
-  order.
-
-+ dcterms:language Copy value of dc:language.
-
-+ dcterms:type Copy value of dc:type.
++ _dc:identifier_. String-literal values for locally-created ARK identifiers are used, e.g.,
+  "https://n2t.net/ark:61001/z9m865s34c01". 
 
 For the following, see ``DCMI Kernel Metadata Community: Kernel Metadata and Electronic Resource Citations (ERCs)'', Section 3, Kernel
 Stories. ([[https://www.dublincore.org/groups/kernel/spec/#anchor3][https://www.dublincore.org/groups/kernel/spec/#anchor3]]) They will support responses to queries about the metadata when the appropriate syntax is provided to an ARK resolver: ``ARK resolvers must support the `?info' inflection for requesting metadata.'' ([[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2][https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2]]) See further in that document for the ?info inflection and the use of Electronic Resource Citations [ERCs].)
@@ -114,9 +99,9 @@ Stories. ([[https://www.dublincore.org/groups/kernel/spec/#anchor3][https://www.
 
 + _erc:what_ The value is drawn from dc:title or   dc:description, in that order. If dc:title is ``(:unkn) unknown''   and dc:description is not supplied, then use erc:what ``(:unkn)   unknown''.
 
-+ _erc:when_ The value is drawn from dc:date.
++ _erc:when_ String-literal values conforming to ISO 8601 or the   [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format Specification (EDTF)]] are used in that   order. If a date is not present, then use erc:when ``(:unkn)   unknown''.
 
-+ _erc:where_ The value is drawn from dcterms:identifier.
++ _erc:where_ The value is drawn from dc:identifier, which must be present.
 
 Any values which cannot be assigned should be drawn from ``DCMI Kernel Metadata Community: Kernel Metadata and Electronic Resource Citations
 (ERCs)'', [[https://www.dublincore.org/groups/kernel/spec/#anchor16][Section 9.3, Special Kernel Standardized Value Codes]]. 
@@ -133,8 +118,9 @@ dc:description "Contents: \"History of Cooperativa\"" ;
 dc:language "spa" ;
 dc:language "yua" ;
 dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
-dcterms:identifier "https://n2t.net/ark:61001/z9m865s34c01" ;
+dc:identifier "https://n2t.net/ark:61001/z9m865s34c01" ;
 dcterms:spatial "7005600" ;
+dc:type "Sound";
 edm:type "SOUND" ;
 erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant" ;
 erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
