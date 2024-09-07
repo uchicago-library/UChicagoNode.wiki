@@ -85,7 +85,13 @@ Local usage requires  _dc:type_. Values should be drawn from the [[https://www.d
 
 + /dc:language/ for TEXT objects. It is strongly recommended for other   object types if there is a language aspect. Language codes   conforming to ISO 639 are used as values.
 
-+ *edm:type* must occur and must use one of the following values (in   upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. Map DCMI types to EDM   types as follows: ``Text'' -> ``TEXT''; ``Image'' -> ``IMAGE'';   ``Sound'' -> ''SOUND''; ``MovingImage'' -> ``VIDEO''.
++ *edm:type* must occur and must use one of the following values (in   upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. Map DCMI types to EDM   types as follows: 
+
+Image : IMAGE
+MovingImage : VIDEO
+Sound : SOUND
+StillImage : IMAGE
+Text : TEXT
 
 In addition to what is specified above, the following is also required by local usage for the /edm:ProvidedCHO/.
 
