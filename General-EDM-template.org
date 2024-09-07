@@ -87,11 +87,11 @@ Local usage requires  _dc:type_. Values should be drawn from the [[https://www.d
 
 + *edm:type* must occur and must use one of the following values (in   upper case): TEXT, IMAGE, SOUND, VIDEO or 3D. Map DCMI types to EDM   types as follows: 
 
-Image : IMAGE
-MovingImage : VIDEO
-Sound : SOUND
-StillImage : IMAGE
-Text : TEXT
+: Image : IMAGE
+: MovingImage : VIDEO
+: Sound : SOUND
+: StillImage : IMAGE
+: Text : TEXT
 
 In addition to what is specified above, the following is also required by local usage for the /edm:ProvidedCHO/.
 
