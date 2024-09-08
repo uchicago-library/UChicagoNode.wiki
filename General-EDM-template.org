@@ -13,7 +13,7 @@ a rdfs:Resource # This is the default type. Use it when
                   none of the preceding apply.
 #+END_SRC
 
-Of the above, a ore:Proxy is optional, but included if we are basing the descriptive metadata in an edm:ProvidedCHO on pre-existing descriptive metadata (e.g., a cataloging record).
+Of the above, the ore:Resource Map and ore:Proxy are optional.op
 
 * Required Elements
 In this section, mandatory Europeana elements are indicated by *boldface*. Mandatory Europeana elements governed by either/or or if/then statements are indicated by /italics/. Mandatory elements required by local usage are _underlined_.
@@ -22,7 +22,7 @@ The following is with reference to [[https://pro.europeana.eu/files/Europeana_Pr
 
 ** ore:ResourceMap
 
-The following are required for an ore:ResourceMap. The requirements are indicated by example.
+The following are required for an ore:ResourceMap, which is optional. The requirements are indicated by example.
 
 #+BEGIN_SRC
 <b9m865s34c01/rem>
