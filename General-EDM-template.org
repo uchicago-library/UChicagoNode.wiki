@@ -13,7 +13,7 @@ a rdfs:Resource # This is the default type. Use it when
                   none of the preceding apply.
 #+END_SRC
 
-Of the above, the ore:Resource Map and ore:Proxy are optional.op
+Of the above, the ore:Resource Map and ore:Proxy are optional.
 
 * Required Elements
 In this section, mandatory Europeana elements are indicated by *boldface*. Mandatory Europeana elements governed by either/or or if/then statements are indicated by /italics/. Mandatory elements required by local usage are _underlined_.
