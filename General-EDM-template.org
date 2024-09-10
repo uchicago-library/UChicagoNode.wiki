@@ -67,7 +67,7 @@ edm:isShownBy <c8m342c21s15> ;
 edm:provider "University of Chicago Library" ;
 edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
 fn:collection "http://lib.uchicago.edu/mlc" ;
-fn:collection "cailla ;
+fn:collection "cailla" ;
 ore:isDescribedBy <b9m865s34c01/rem> ;
 a ore:Aggregation .
 #+END_SRC
@@ -186,5 +186,6 @@ Namespaces used in this document:
 @prefix ore: <http://www.openarchives.org/ore/terms/> .
 @prefix premis: <https://id.loc.gov/ontologies/premis−3−0−0.html> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 #+END_SRC
