@@ -132,7 +132,7 @@ erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant"
 erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
 erc:when "1979" ;
 erc:where "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01" ;
-a edm:ProvidedCHO.
+a edm:ProvidedCHO .
 #+END_SRC
 
 ** ore:Proxy
