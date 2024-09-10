@@ -186,4 +186,5 @@ Namespaces used in this document:
 @prefix ore: <http://www.openarchives.org/ore/terms/> .
 @prefix premis: <https://id.loc.gov/ontologies/premis−3−0−0.html> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 #+END_SRC
