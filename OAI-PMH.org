@@ -1,5 +1,7 @@
 ...metadataPrefix=edm[&set=speculum (for example)]
 
+For the following, see [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][EDM to IIIF Manifest Creation user guide]].
+
 #+BEGIN_SRC
 Original EDM (from OAI provider)
 
