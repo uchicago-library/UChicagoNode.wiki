@@ -1,0 +1,10 @@
+In re: Year 3 (July 2025 - June 2026) in the [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Milestones][UChicago Milestones]] document.
+
+#+BEGIN_SRC
+Write API to support per-collection on-demand metadata download (B2C) (Web Developer)
+Expose on-demand per-collection on demand metadata download (B2C) in core interface (UI/UX; Web Dev)
+Implement Jupyter notebooks (this needs specification)
+Migrate some finding aids (CB; Migration Specialist; ODS)
+#+END_SRC
+
+This is how Europeana does it: [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2324463617/Dataset+download+and+OAI-PMH+service][Dataset download and OAI-PMH service]].
