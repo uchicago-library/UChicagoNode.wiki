@@ -84,4 +84,106 @@ Original EDM (from OAI provider)
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
     </ore:Aggregation>
 </rdf:RDF>
+
+Enriched EDM
+
+<rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:doap="http://usefulinc.com/ns/doap#" xmlns:edm="http://www.europeana.eu/schemas/edm/" xmlns:ore="http://www.openarchives.org/ore/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:svcs="http://rdfs.org/sioc/services#" xmlns:wgs84_pos="http://www.w3.org/2003/01/geo/wgs84_pos#">
+ <edm:ProvidedCHO rdf:about="ZOBODATXLANDOOEXAUSTRIAX6894095">
+  <dc:identifier>BIOZOOELM - ZOBODAT - 6894095</dc:identifier>
+  <dc:title>Colletes maroccanus Warncke, 1978</dc:title>
+  <dc:relation>http://www.biodiversitylibrary.org/name/Colletes_maroccanus_Warncke%2C_1978</dc:relation>
+  <dc:type>Specimen</dc:type>
+  <dcterms:spatial rdf:resource="geo:30.75,-6.8"/>
+  <edm:hasMet rdf:resource="geo:30.75,-6.8"/>
+  <edm:hasType rdf:resource="http://rs.tdwg.org/dwc/terms/Specimen"/>
+  <edm:type>IMAGE</edm:type>
+ </edm:ProvidedCHO>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100544.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100545.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100546.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100547.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100548.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100549.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100550.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://dev.ait.co.at/iiif/00100551.tif/full/max/0/default">
+  <dc:format>jpg</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+  <dcterms:isReferencedBy rdf:resource="http://dev.ait.co.at/manifests/manifest_00100544.json"/>
+  <svcs:has_service rdf:resource="http://dev.ait.co.at/iiif/00100544.tif"/>
+ </edm:WebResource>
+ <edm:WebResource rdf:about="http://www.zobodat.at/belege_detail.php?id=6894095">
+  <dc:format>text/html</dc:format>
+  <dc:rights>CC BY-SA</dc:rights>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+ </edm:WebResource>
+ <edm:Place rdf:about="geo:30.75,-6.8">
+  <wgs84_pos:lat>30.75</wgs84_pos:lat>
+  <wgs84_pos:long>-6.8</wgs84_pos:long>
+  <skos:prefLabel>Djebel Tifernine</skos:prefLabel>
+  <skos:note/>
+ </edm:Place>
+ <ore:Aggregation rdf:about="http://web-openup.nhm.ac.uk/oai-provider/index.php?form=display&amp;oaiid=ZOBODAT%3ALANDOOE%3AAUSTRIA%2F6894095&amp;db=0">
+  <edm:aggregatedCHO rdf:resource="ZOBODATXLANDOOEXAUSTRIAX6894095"/>
+  <edm:dataProvider>Biologiezentrum der Oberoesterreichischen Landesmuseen</edm:dataProvider>
+  <edm:hasView rdf:resource="http://dev.ait.co.at/iiif/00100545.tif/full/max/0/default"/>
+  <edm:hasView rdf:resource="http://dev.ait.co.at/iiif/00100546.tif/full/max/0/default"/>
+  <edm:hasView rdf:resource="http://dev.ait.co.at/iiif/00100547.tif/full/max/0/default"/>
+  <edm:hasView rdf:resource="http://dev.ait.co.at/iiif/00100548.tif/full/max/0/default"/>
+  <edm:hasView rdf:resource="http://dev.ait.co.at/iiif/00100549.tif/full/max/0/default"/>
+  <edm:hasView rdf:resource="http://dev.ait.co.at/iiif/00100550.tif/full/max/0/default"/>
+  <edm:hasView rdf:resource="http://dev.ait.co.at/iiif/00100551.tif/full/max/0/default"/>
+  <edm:isShownAt rdf:resource="http://www.zobodat.at/belege_detail.php?id=6894095"/>
+  <edm:isShownBy rdf:resource="http://dev.ait.co.at/iiif/00100544.tif/full/max/0/default"/>
+  <edm:object rdf:resource="http://dev.ait.co.at/iiif/00100544.tif/full/max/0/default"/>
+  <edm:provider>OpenUp!</edm:provider>
+  <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
+ </ore:Aggregation>
+ <svcs:Service rdf:about="http://dev.ait.co.at/iiif/00100544.tif">
+  <dcterms:conformsTo rdf:resource="https://iiif.io/api/image/3.0/"/>
+  <doap:implements rdf:resource="http://iiif.io/api/image/3/level2.json"/>
+ </svcs:Service>
+</rdf:RDF>
 #+END_SRC
