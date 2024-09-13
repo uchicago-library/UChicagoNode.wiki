@@ -17,6 +17,8 @@
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/OAI-PMH][EDM -> OAI-PMH]]. We should look at this carefully. It comes from Europeana, and includes examples of edm:Place.
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Blank-Nodes][Blank Nodes]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Turtle-Example][Turtle Example]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/Notes][Notes]]
+
 
 * Metadata
 
