@@ -15,59 +15,59 @@ Original EDM (from OAI provider)
       <edm:hasMet rdf:resource="geo:30.75,-6.8"/>
       <edm:hasType rdf:resource="http://rs.tdwg.org/dwc/terms/Specimen"/>
       <edm:type>IMAGE</edm:type>
-    </edm:ProvidedCHO>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100544.jpg">
+  </edm:ProvidedCHO>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100544.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100545.jpg">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100545.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100546.jpg">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100546.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100547.jpg">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100547.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100548.jpg">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100548.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100549.jpg">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100549.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100550.jpg">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100550.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100551.jpg">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/bilder/belege/00100551.jpg">
       <dc:format>jpg</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/belege_detail.php?id=6894095">
+  </edm:WebResource>
+  <edm:WebResource xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://www.zobodat.at/belege_detail.php?id=6894095">
       <dc:format>text/html</dc:format>
       <dc:rights>CC BY-SA</dc:rights>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </edm:WebResource>
-          <edm:Place xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="geo:30.75,-6.8">
+  </edm:WebResource>
+  <edm:Place xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="geo:30.75,-6.8">
       <wgs84_pos:lat>30.75</wgs84_pos:lat>
       <wgs84_pos:long>-6.8</wgs84_pos:long>
       <skos:prefLabel>Djebel Tifernine</skos:prefLabel>
       <skos:note/>
-    </edm:Place>
-          <ore:Aggregation xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://web-openup.nhm.ac.uk/oai-provider/index.php?form=display&amp;oaiid=ZOBODAT%3ALANDOOE%3AAUSTRIA%2F6894095&amp;db=0">
+  </edm:Place>
+  <ore:Aggregation xmlns:dwc="http://rs.tdwg.org/dwc/terms/" xmlns:meta="http://rs.tdwg.org/dwc/text/" xmlns:gbif="http://rs.gbif.org/terms/1.0/" rdf:about="http://web-openup.nhm.ac.uk/oai-provider/index.php?form=display&amp;oaiid=ZOBODAT%3ALANDOOE%3AAUSTRIA%2F6894095&amp;db=0">
       <edm:aggregatedCHO rdf:resource="ZOBODATXLANDOOEXAUSTRIAX6894095"/>
       <edm:dataProvider>Biologiezentrum der Oberoesterreichischen Landesmuseen</edm:dataProvider>
       <edm:hasView rdf:resource="http://www.zobodat.at/bilder/belege/00100545.jpg"/>
@@ -82,7 +82,7 @@ Original EDM (from OAI provider)
       <edm:object rdf:resource="http://www.zobodat.at/bilder/belege/00100544.jpg"/>
       <edm:provider>OpenUp!</edm:provider>
       <edm:rights rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/"/>
-    </ore:Aggregation>
+  </ore:Aggregation>
 </rdf:RDF>
 
 Enriched EDM
