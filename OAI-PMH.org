@@ -13,8 +13,11 @@ This is a work in progress. 2024-09-14.
     "ListMetadataFormats" ->
       listMetadataFormats(V); % static content coming from the OAI-PMH provider itself
 
-    "ListSets" ->
-      listSets(V);
+    "ListSets" -> SELECT * { GRAPH ?g {} 
+      <http://lib.uchicago.edu/cailla>
+      <http://lib.uchicago.edu/mepa>
+      <http://lib.uchicago.edu/mlc>
+      [etc.]
 
     "GetRecord" ->
       getRecord(A);
