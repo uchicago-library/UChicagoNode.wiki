@@ -163,7 +163,7 @@ We note that this record belongs to two sets (one question is how to engineer th
 </header>
 #+END_SRC
 
-It's unclear to CB at this time, whether we can simply include ARK identifiers as we normally would write them, or whether we need to prefix them with "oai:lib.uchicago.edu:". See [[https://www.openarchives.org/OAI/2.0/guidelines-oai-identifier.htm][OAI Implementation Guidelines for the Open Archives Initiative Protocol for Metadata Harvesting Specification and XML Schema for the OAI Identifier Format]]. This is a placeholder note for more work to be done.
+It's unclear to CB at this time whether we can simply include ARK identifiers as we normally would write them, or whether we need to prefix them with "oai:lib.uchicago.edu:". See [[https://www.openarchives.org/OAI/2.0/guidelines-oai-identifier.htm][OAI Implementation Guidelines for the Open Archives Initiative Protocol for Metadata Harvesting Specification and XML Schema for the OAI Identifier Format]]. This is a placeholder note for more work to be done.
 
 + 6 ListRecords
 
