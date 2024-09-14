@@ -18,7 +18,7 @@ This is a work in progress. 2024-09-14.
         <metadataNamespace>http://www.openarchives.org/OAI/2.0/oai_dc/</metadataNamespace>
       </metadataFormat>
 
-      Need to add one for edm.
+      Need to add one for edm. See if one find an EDM OAI-PMH provider to query.
 
     "ListSets" -> SELECT * { GRAPH ?g {} 
       <http://lib.uchicago.edu/cailla>
