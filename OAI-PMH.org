@@ -163,7 +163,7 @@ We note that this record belongs to two sets (one question is how to engineer th
 </header>
 #+END_SRC
 
-It's unclear to CB at this time whether we can simply include ARK identifiers as we normally would write them, or whether we need to prefix them with "oai:lib.uchicago.edu:". See [[https://www.openarchives.org/OAI/2.0/guidelines-oai-identifier.htm][OAI Implementation Guidelines for the Open Archives Initiative Protocol for Metadata Harvesting Specification and XML Schema for the OAI Identifier Format]]. This is a placeholder note for more work to be done.
+/It is unclear to CB at this time whether we can simply include ARK identifiers as we normally would write them, or whether we need to prefix them with "oai:lib.uchicago.edu:"./ See [[https://www.openarchives.org/OAI/2.0/guidelines-oai-identifier.htm][OAI Implementation Guidelines for the Open Archives Initiative Protocol for Metadata Harvesting Specification and XML Schema for the OAI Identifier Format]]. This is a placeholder note for more work to be done.
 
 + 6 ListRecords
 
@@ -172,7 +172,7 @@ We need to support both of these:
 : curl -s 'https://oai.lib.uchicago.edu/?verb=ListRecords&metadataPrefix=oai_dc'  
 : curl -s 'https://oai.lib.uchicago.edu/?verb=ListRecords&metadataPrefix=oai_dc&set=gms'
 
-With resumption tokens, which the OAI-PMH provider will implement, neither is any problem for the receiving end. Here is an example:
+With resumption tokens, which the OAI-PMH provider will implement, neither is any problem for the receiving end. Here is a current example. Notice the mis-match of identifiers in the header and the body: the first is a local identifer; the second is a persistent identifier. /We need to rationalize this./
 
 #+BEGIN_SRC
    <record>
@@ -187,9 +187,7 @@ With resumption tokens, which the OAI-PMH provider will implement, neither is an
   <date>13th century</date>
   <coverage>Constantinople</coverage>
   <language>Greek</language>
-  <description>
-                             Gospel lectionary in Greek. Includes both Synaxarion and Menologion. Formerly Goodspeed Ms. Grk. 27. 
-                         </description>
+  <description> Gospel lectionary in Greek. Includes both Synaxarion and Menologion. Formerly Goodspeed Ms. Grk. 27.</description>
   <type>Text</type>
   <subject>Lectionaries</subject>
   <subject>Manuscripts, Greek (Medieval and modern)</subject>
