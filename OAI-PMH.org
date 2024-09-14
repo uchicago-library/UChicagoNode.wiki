@@ -98,6 +98,17 @@ With support from the Institute of Museum and Library Services National Leadersh
 </OAI-PMH>
 #+END_SRC
 
++ 4 GetRecord
+
+Here is the example from [[https://www.openarchives.org/OAI/openarchivesprotocol.html#GetRecord][The Open Archives Initiative Protocol for Metadata Harvesting. 4.1 GetRecord]]
+
+: http://arXiv.org/oai2?verb=GetRecord&identifier=oai:arXiv.org:cs/0112017&metadataPrefix=oai_dc
+
+For us it would be something like this:
+
+: https://oai.lib.uchicago.edu/?verb=GetRecord&identifier=oai:lib.uchicago.edu:gms-0931&metadataPrefix=oai_dc'
+
+
 ...metadataPrefix=edm[&set=speculum (for example)]
 
 For the following, see [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][EDM to IIIF Manifest Creation user guide]].
