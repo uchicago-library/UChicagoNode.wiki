@@ -175,32 +175,26 @@ We need to support both of these:
 With resumption tokens, which the OAI-PMH provider will implement, neither is any problem for the receiving end. Here is an example:
 
 #+BEGIN_SRC
-  <record>
+   <record>
    <header>
-   <identifier>oai:lib.uchicago.edu:apf7-04079-012</identifier>
-   <datestamp>2021-03-08T14:51:52Z</datestamp>
-   <setSpec>ucpa</setSpec>
+   <identifier>oai:lib.uchicago.edu:gms-0715</identifier>
+   <datestamp>2021-10-15T18:49:02Z</datestamp>
+   <setSpec>gms</setSpec>
    </header>
    <metadata>
-   <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
-    <coverage>University of Chicago, Chicago, Illinois</coverage>
-    <creator>Chicago Maroon</creator>
-    <date>Undated</date>
-    <description>After spending the night in tents and sleeping bags on the University of Chicago campus, students await roll call and registration for next quarter's classes (12th of 24 photographs).</description>
-    <format>2.4 x 3.6 cm</format>
-    <format>Contact sheets</format>
-    <identifier>http://pi.lib.uchicago.edu/1001/dig/apf2/apf7-04079-012</identifier>
-    <publisher>University of Chicago Library, Special Collections Research Center</publisher>
-    <source>Archival Photographic Files</source>
-    <subject>College students</subject>
-    <subject>Sleeping bags</subject>
-    <subject>Student registration</subject>
-    <subject>College campuses</subject>
-    <title>Campus Activities and Events</title>
-    <title>25</title>
-    <title>Series VII: Chicago Maroon</title>
-    <title>Sleep Out for Registration</title>
-    </oai_dc:dc>
+   <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/        http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <title>Lectionary. Serpent Lectionary.</title>
+  <date>13th century</date>
+  <coverage>Constantinople</coverage>
+  <language>Greek</language>
+  <description>
+                             Gospel lectionary in Greek. Includes both Synaxarion and Menologion. Formerly Goodspeed Ms. Grk. 27. 
+                         </description>
+  <type>Text</type>
+  <subject>Lectionaries</subject>
+  <subject>Manuscripts, Greek (Medieval and modern)</subject>
+  <identifier>https://www.lib.uchicago.edu/ark:61001/b22g06x7hj0g</identifier>
+</oai_dc:dc>
    </metadata>
    <about>
      <oai_dc:dc 
@@ -213,7 +207,6 @@ With resumption tokens, which the OAI-PMH provider will implement, neither is an
      </oai_dc:dc>
     </about>
    </record>
-
 #+END_SRC
 
 For the following, see [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][EDM to IIIF Manifest Creation user guide]].
