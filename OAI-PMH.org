@@ -12,6 +12,13 @@ This is a work in progress. 2024-09-14.
 
     "ListMetadataFormats" ->
       listMetadataFormats(V); % static content coming from the OAI-PMH provider itself
+      <metadataFormat>
+        <metadataPrefix>oai_dc</metadataPrefix>
+        <schema>http://www.openarchives.org/OAI/2.0/oai_dc.xsd</schema>
+        <metadataNamespace>http://www.openarchives.org/OAI/2.0/oai_dc/</metadataNamespace>
+      </metadataFormat>
+
+      Need to add one for edm.
 
     "ListSets" -> SELECT * { GRAPH ?g {} 
       <http://lib.uchicago.edu/cailla>
