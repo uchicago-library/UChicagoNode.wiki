@@ -49,7 +49,7 @@ Make sure that these are included for all triples in the RDF EDM triplestore, us
 
 "a setSpec -- a colon [:] separated list indicating the path from the root of the set hierarchy to the respective node. Each element in the list is a string consisting of any valid URI unreserved characters, which must not contain any colons [:]. Since a setSpec forms a unique identifier for the set within the repository, it must be unique for each set. Flat set organizations have only sets with setSpec that do not contain any colons [:]." [[https://www.openarchives.org/OAI/openarchivesprotocol.html#Set][The Open Archives Initiative Protocol for Metadata Harvesting. 2.6 Set]] 
 
-In light of this, let us not only eliminate the colons, but also simplify the naming, since everything after "lib.uchicago.edu" must be unique, to avoid collisions in the triplestore. Let us call our sets "cailla", "mepa", mlc", etc., which is also in conformity with the following, current examples ("gms", "ucpa"). Each of our collections should also have a brief description. It is an open question at the moment where these brief "collection records" should be stored.
+In light of this, let us not only eliminate the colons, but also simplify the naming, since everything after "lib.uchicago.edu" must be unique, to avoid collisions in the triplestore. Let us call our sets "cailla", "mepa", mlc", etc., which is also in conformity with the following, current examples ("gms", "ucpa"). _Each of our collections should also have a brief description_ /It is an open question at the moment where these brief "collection records" should be stored/.
 
 #+BEGIN_SRC
 % curl -s 'http://oai.lib.uchicago.edu/?verb=ListSets'                                                                  
