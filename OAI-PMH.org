@@ -49,7 +49,7 @@ Make sure that these are included for all triples in the RDF EDM triplestore, us
 
 "a setSpec -- a colon [:] separated list indicating the path from the root of the set hierarchy to the respective node. Each element in the list is a string consisting of any valid URI unreserved characters, which must not contain any colons [:]. Since a setSpec forms a unique identifier for the set within the repository, it must be unique for each set. Flat set organizations have only sets with setSpec that do not contain any colons [:]." [[https://www.openarchives.org/OAI/openarchivesprotocol.html#Set][The Open Archives Initiative Protocol for Metadata Harvesting. 2.6 Set]] 
 
-In light of this, let us not only eliminate the colons, but also simplify the naming, since everything after "lib.uchicago.edu" must be unique, to avoid collisions in the triplestore. Let us call our sets "cailla", "mepa", mlc", etc., which is also in conformity with the following, current examples ("gms", "ucpa"). _Each of our collections should also have a brief description_ /It is an open question at the moment where these brief "collection records" should be stored/.
+In light of this, let us not only eliminate the colons, but also simplify the naming, since everything after "lib.uchicago.edu" must be unique, to avoid collisions in the triplestore. Let us call our sets "cailla", "mepa", mlc", etc., which is also in conformity with the following, current examples ("gms", "ucpa"). Each of our collections should also have a brief description. /It is an open question at the moment where these brief "collection records" should be stored/.
 
 #+BEGIN_SRC
 % curl -s 'http://oai.lib.uchicago.edu/?verb=ListSets'                                                                  
@@ -163,7 +163,7 @@ We note that this record belongs to two sets. /One question is how to engineer t
 </header>
 #+END_SRC
 
-/It is unclear to CB at this time whether we can simply include ARK identifiers as we normally would write them, or whether we need to prefix them with "oai:lib.uchicago.edu:"./ See [[https://www.openarchives.org/OAI/2.0/guidelines-oai-identifier.htm][OAI Implementation Guidelines for the Open Archives Initiative Protocol for Metadata Harvesting Specification and XML Schema for the OAI Identifier Format]]. This is a placeholder note for more work to be done.
+/It is unclear to CB at this time whether we can simply include ARK identifiers as we normally would write them, or whether we need to prefix them with "oai:lib.uchicago.edu:"/. See [[https://www.openarchives.org/OAI/2.0/guidelines-oai-identifier.htm][OAI Implementation Guidelines for the Open Archives Initiative Protocol for Metadata Harvesting Specification and XML Schema for the OAI Identifier Format]]. This is a placeholder note for more work to be done.
 
 + 6 ListRecords
 
@@ -172,7 +172,7 @@ We need to support both of these:
 : curl -s 'https://oai.lib.uchicago.edu/?verb=ListRecords&metadataPrefix=oai_dc'  
 : curl -s 'https://oai.lib.uchicago.edu/?verb=ListRecords&metadataPrefix=oai_dc&set=gms'
 
-With resumption tokens, which the OAI-PMH provider will implement, neither is any problem for the receiving end. Here is a current example. Notice the mis-match of identifiers in the header and the body: the first is a local identifer; the second is a persistent identifier. /We need to rationalize this./
+With resumption tokens, which the OAI-PMH provider will implement, neither is any problem for the receiving end. Here is a current example. Notice the mis-match of identifiers in the header and the body: the first is a local identifer; the second is a persistent identifier. /We need to rationalize this/.
 
 #+BEGIN_SRC
    <record>
