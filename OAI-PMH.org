@@ -1,3 +1,32 @@
+This is a work in progress. 2024-09-14.
+
+#+BEGIN_SRC
+%% helper functions for main routine
+%% V is a {"verb",value} pair, e.g., {"verb","ListIdentifiers"}
+%% A is a list of arguments, e.g.,
+%% [{"verb","ListIdentifiers"},{"metadataPrefix","oai_dc"}]
+%% here we check for the value of "verb", and proceed accordingly.
+
+    "Identify" ->
+      identify(V); % static content coming from the OAI-PMH provider itself
+
+    "ListMetadataFormats" ->
+      listMetadataFormats(V); % static content coming from the OAI-PMH provider itself
+
+    "ListSets" ->
+      listSets(V);
+
+    "GetRecord" ->
+      getRecord(A);
+
+    "ListIdentifiers" ->
+      get_items(A, false);
+
+    "ListRecords" ->
+      get_items(A, true);
+
+#+END_SRC
+
 ...metadataPrefix=edm[&set=speculum (for example)]
 
 For the following, see [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][EDM to IIIF Manifest Creation user guide]].
