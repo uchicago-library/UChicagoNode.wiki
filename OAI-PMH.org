@@ -19,11 +19,13 @@ Here are snippets from the current codebase, with commens.
 %% A is a list of arguments, e.g.,
 %% [{"verb","ListIdentifiers"},{"metadataPrefix","oai_dc"}]
 %% here we check for the value of "verb", and proceed accordingly.
+#+END_SRC
 
++ 1
     "Identify" ->
       identify(V); % static content coming from the OAI-PMH provider itself
 
-    "ListMetadataFormats" ->
++ 2    "ListMetadataFormats" ->
       listMetadataFormats(V); % static content coming from the OAI-PMH provider itself
 
       <metadataFormat>
@@ -35,8 +37,8 @@ Here are snippets from the current codebase, with commens.
 
 Currently we support oai_dc (unqualified Dublin Core). We need to add one for edm. See if one find an EDM OAI-PMH provider to query.
 
++ 3    "ListSets" -> % SELECT * { GRAPH ?g {} 
 #+BEGIN_SRC
-    "ListSets" -> SELECT * { GRAPH ?g {} 
       <http://lib.uchicago.edu/cailla>
       <http://lib.uchicago.edu/mepa>
       <http://lib.uchicago.edu/mlc>
