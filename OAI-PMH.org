@@ -150,7 +150,7 @@ Here is the example from [[https://www.openarchives.org/OAI/openarchivesprotocol
 </OAI-PMH>
 #+END_SRC
 
-We note that this record belongs to two sets. /One question is how to engineer this for MLC, where a record might belong both to cailla and mlc; we are using fn:collection in the ore:Aggregation at the moment/. We also note that the identifier appears in the header of the record. CB sees nothing in the specification to gainsay repeating it in an identifier field, and for us this would be something like https://www.lib.uchicago.edu/ark:61001/b2m029n2bp5k in both places, identifier in the header, and dc:identifier in the body.
+We note that this record belongs to two sets. /One question is how to engineer this for MLC, where a record might belong both to cailla and mlc; we're using fn:collection in the ore:Aggregation at the moment/. We also note that the identifier appears in the header of the record. /CB sees nothing in the specification to gainsay repeating it in an identifier field/, and for us this would be something like https://www.lib.uchicago.edu/ark:61001/b2m029n2bp5k in both places, identifier in the header, and dc:identifier in the body.
 
 + 5 ListIdenfiers
 
