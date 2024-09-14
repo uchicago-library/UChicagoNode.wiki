@@ -26,16 +26,54 @@ This is a work in progress. 2024-09-14.
       <http://lib.uchicago.edu/mlc>
       [etc.]
 
-    "GetRecord" ->
-      getRecord(A);
+      Make sure that these are included for all triples in the RDF EDM triplestore, using some of the named graphs in the existing documentation. Here is a current example. The two sets are gms and ucpa.
 
-    "ListIdentifiers" ->
-      get_items(A, false);
+% curl -s 'http://oai.lib.uchicago.edu/?verb=ListSets'                                                                     ~/Astrology
+<?xml version='1.0' encoding='UTF-8'?>
+<OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' 
+         xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+         xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/
+         http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'>
+ <responseDate>2024-09-14T21:25:13Z</responseDate>
+ <request verb='ListSets'>http://oai.lib.uchicago.edu/</request>
+ <ListSets>
+  <set>
+   <setSpec>gms</setSpec>
+   <setName>The Edgar J. Goodspeed Manuscript Collection</setName>
+   <setDescription>
+     <oai_dc:dc 
+       xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' 
+       xmlns:dc='http://purl.org/dc/elements/1.1/' 
+       xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' 
+       xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/oai_dc/ 
+       http://www.openarchives.org/OAI/2.0/oai_dc.xsd'>
+       <dc:description>
+       The Edgar J. Goodspeed Manuscript Collection comprises 68 early Greek, Syriac, Ethiopic, Armenian, Arabic, and Latin manuscripts ranging in date from the 5th to the 19th centuries. The acquisition of these hitherto unknown manuscripts was spearheaded by Edgar J. Goodspeed in the first half of the twentieth century in order to support new scholarship in the humanities.
 
-    "ListRecords" ->
-      get_items(A, true);
+With support from the Institute of Museum and Library Services National Leadership Grants for Libraries - Building Digital Resources program, the University of Chicago Library is providing a unique digital resource based on this collection. All 68 New Testament manuscripts have been digitized in their entirety and are presented with high-quality zoomable images through an interface that supports browsing within individual manuscripts and across the collection. The Goodspeed Manuscript Collection digitization continues the scholarly tradition of the Goodspeed Collection itself and will support new types of research and teaching made possible by digital technologies. Available formats: oai_dc.
+       </dc:description>
+     </oai_dc:dc>
+   </setDescription>
+</set><set>
+   <setSpec>ucpa</setSpec>
+   <setName>The University of Chicago Photographic Archive</setName>
+   <setDescription>
+     <oai_dc:dc 
+       xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' 
+       xmlns:dc='http://purl.org/dc/elements/1.1/' 
+       xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' 
+       xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/oai_dc/ 
+       http://www.openarchives.org/OAI/2.0/oai_dc.xsd'>
+       <dc:description>
+       The University of Chicago Photographic Archive constitute a separate record group in the University Archives containing most of its photographic holdings. The photographs are arranged in series which visually document different aspects of the University's history: faculty, staff, and alumni; architecture and campus plans; events; student activities; sports; Yerkes Observatory; Chicago Maroon and American Environmental Photographs. Not all photographic holdings have been digitized; this is a continuing project. Available formats: oai_dc.
+       </dc:description>
+     </oai_dc:dc>
+   </setDescription>
+</set>
+ </ListSets>
+</OAI-PMH>
 
-#+END_SRC
+
 
 ...metadataPrefix=edm[&set=speculum (for example)]
 
