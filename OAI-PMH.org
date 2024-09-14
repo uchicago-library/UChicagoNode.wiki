@@ -25,11 +25,13 @@ This is a work in progress. 2024-09-14.
       <http://lib.uchicago.edu/mepa>
       <http://lib.uchicago.edu/mlc>
       [etc.]
+#+END_SRC
 
 Make sure that these are included for all triples in the RDF EDM triplestore, using some of the named graphs in the existing documentation.
 
 "a setSpec -- a colon [:] separated list indicating the path from the root of the set hierarchy to the respective node. Each element in the list is a string consisting of any valid URI unreserved characters, which must not contain any colons [:]. Since a setSpec forms a unique identifier for the set within the repository, it must be unique for each set. Flat set organizations have only sets with setSpec that do not contain any colons [:]." [[https://www.openarchives.org/OAI/openarchivesprotocol.html#Set][The Open Archives Initiative Protocol for Metadata Harvesting. 2.6 Set]] Therefore our sets should be "cailla", "mepa", mlc", etc., in conformity with the following, current examples ("gms", "ucpa").
 
+#+BEGIN_SRC
 % curl -s 'http://oai.lib.uchicago.edu/?verb=ListSets'                                                                  
 <?xml version='1.0' encoding='UTF-8'?>
 <OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' 
@@ -74,8 +76,7 @@ With support from the Institute of Museum and Library Services National Leadersh
 </set>
  </ListSets>
 </OAI-PMH>
-
-
+#+END_SRC
 
 ...metadataPrefix=edm[&set=speculum (for example)]
 
