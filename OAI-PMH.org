@@ -29,7 +29,11 @@ This is static content coming from the OAI-PMH provider itself. Currently we sup
 
 We need to add a metadataFormat for edm. /See if one can find an EDM OAI-PMH provider to query/.
 
-+ 3    "ListSets" -> % SELECT * { GRAPH ?g {} 
++ 3 ListSets
+
+Let's query the RDF EDM publication database for this and parse the results.
+
+: SELECT * { GRAPH ?g {} 
 #+BEGIN_SRC
       <http://lib.uchicago.edu/cailla>
       <http://lib.uchicago.edu/mepa>
@@ -37,7 +41,7 @@ We need to add a metadataFormat for edm. /See if one can find an EDM OAI-PMH pro
       [etc.]
 #+END_SRC
 
-Make sure that these are included for all triples in the RDF EDM triplestore, using some of the named graphs in the existing documentation.
+Make sure that named graphs are included for all triples in all collections in the RDF EDM triplestore; some named graphs are in the existing documentation.
 
 "a setSpec -- a colon [:] separated list indicating the path from the root of the set hierarchy to the respective node. Each element in the list is a string consisting of any valid URI unreserved characters, which must not contain any colons [:]. Since a setSpec forms a unique identifier for the set within the repository, it must be unique for each set. Flat set organizations have only sets with setSpec that do not contain any colons [:]." [[https://www.openarchives.org/OAI/openarchivesprotocol.html#Set][The Open Archives Initiative Protocol for Metadata Harvesting. 2.6 Set]] 
 
