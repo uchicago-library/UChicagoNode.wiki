@@ -168,7 +168,7 @@ We need to support both of these:
 : curl -s 'https://oai.lib.uchicago.edu/?verb=ListRecords&metadataPrefix=oai_dc'  
 : curl -s 'https://oai.lib.uchicago.edu/?verb=ListRecords&metadataPrefix=oai_dc&set=gms'
 
-With resumption tokens, which the OAI-PMH provider will implement, neither is any problem for the receiving end. Here is a current example. Notice the mis-match of identifiers in the header and the body: the first is a local identifer; the second is a persistent identifier. /We need to rationalize this/.
+With resumption tokens, which the OAI-PMH provider will implement, neither is any problem for the receiving end. Here is a current example. Notice the mismatch of identifiers in the header and the body: the first is a local identifer; the second is a persistent identifier. /We need to rationalize this/.
 
 #+BEGIN_SRC
    <record>
