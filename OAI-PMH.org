@@ -207,7 +207,7 @@ With resumption tokens, which the OAI-PMH provider will implement, neither is an
    </record>
 #+END_SRC
 
-For the following, see [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][EDM to IIIF Manifest Creation user guide]].
+For the following, see [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][EDM to IIIF Manifest Creation user guide]]. We should look at it carefully. It comes from Europeana, and includes examples of edm:Place.
 
 ...metadataPrefix=edm[&set=speculum (for example)]
 
