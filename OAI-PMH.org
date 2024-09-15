@@ -11,23 +11,15 @@ OAI-PMH supports six verbs:
     "ListRecords" 
 #+END_SRC
 
-Here are snippets from the current codebase, with commens.
++ 1 Identify
+
+This is static content coming from the OAI-PMH provider itself.
+
++ 2 ListMetadataFormats 
+
+This is static content coming from the OAI-PMH provider itself. Currently we support oai_dc (unqualified Dublin Core). 
 
 #+BEGIN_SRC
-%% helper functions for main routine
-%% V is a {"verb",value} pair, e.g., {"verb","ListIdentifiers"}
-%% A is a list of arguments, e.g.,
-%% [{"verb","ListIdentifiers"},{"metadataPrefix","oai_dc"}]
-%% here we check for the value of "verb", and proceed accordingly.
-#+END_SRC
-
-+ 1
-    "Identify" ->
-      identify(V); % static content coming from the OAI-PMH provider itself
-
-+ 2    "ListMetadataFormats" ->
-      listMetadataFormats(V); % static content coming from the OAI-PMH provider itself
-
       <metadataFormat>
         <metadataPrefix>oai_dc</metadataPrefix>
         <schema>http://www.openarchives.org/OAI/2.0/oai_dc.xsd</schema>
@@ -35,7 +27,7 @@ Here are snippets from the current codebase, with commens.
       </metadataFormat>
 #+END_SRC
 
-Currently we support oai_dc (unqualified Dublin Core). We need to add one for edm. See if one find an EDM OAI-PMH provider to query.
+We need to add a metadataFormat for edm. /See if one can find an EDM OAI-PMH provider to query/.
 
 + 3    "ListSets" -> % SELECT * { GRAPH ?g {} 
 #+BEGIN_SRC
