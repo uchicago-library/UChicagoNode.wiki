@@ -1,4 +1,4 @@
-This is a work in progress. 2024-09-14.
+This is a work in progress. 2024-09-14. CB
 
 OAI-PMH supports six verbs:
 
