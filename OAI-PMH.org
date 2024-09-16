@@ -147,6 +147,23 @@ This shows an interface from [[https://oai.bnportugal.gov.pt][Repositório OAI-P
 
 * ListSets
 
+Here are a few examples from [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets][Serviço OAI ListSets]] of the [[https://oai.bnportugal.gov.pt][Repositório OAI-PMH da BNP]]. These use short set names as we do currently and as we proposed to keep doing in the first part of this document.
+
+#+BEGIN_SRC
+<set>
+<setSpec>belasartes</setSpec>
+<setName>Colecção de Belas Artes </setName>
+</set>
+<set>
+<setSpec>porbase</setSpec>
+<setName>PORBASE - Base Nacional de Dados Bibliográficos (Portuguese Union Catalogue)</setName>
+</set>
+<set>
+<setSpec>agris</setSpec>
+<setName>Colecção para a rede AGRIS - FAO (collection for the AGRIS - FAO network)</setName>
+</set>
+#+END_SRC
+
 ------
 The following is from [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][Guide to creating a IIIF manifest for EDM records]]
 
