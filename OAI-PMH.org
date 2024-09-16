@@ -67,7 +67,7 @@ metadataPrefix: oai_dc
 </OAI-PMH>
 #+END_SRC
 
-The following is the result of a request using the same identifier but metadataPrefix edm.
+The following is the result of a request using the same identifier but metadataPrefix edm. Compared to what is listed at the bottom of this page, what's missing is WebResource.
 
 #+BEGIN_SRC
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
