@@ -153,7 +153,9 @@ The setSpec comes from [[https://www.openarchives.org/OAI/openarchivesprotocol.h
 
 * List MetadataFormats
 
-Here we have an example of the namespace specification for EDM (see the first part of this document).
+[[https://oai.bnportugal.gov.pt/listMetadataFormats.html][Serviço OAI ListMetadataFormats]] provides us with an example of the namespace specification for EDM (see the first part of this document).
+
+: identifier: oai:oai.bn.pt:jornais/98790
 
 #+BEGIN_SRC
   <metadataFormat>
