@@ -23,7 +23,7 @@ metadataPrefix:
 edm
 #+END_SRC
 
-This shows an interface from Repositório OAI-PMH da BNP which UChicagoNode might want to adopt. (The six OAI-PMH verbs are listed for selection across the top.)
+This shows an interface from [[https://oai.bnportugal.gov.pt][Repositório OAI-PMH da BNP]] which UChicagoNode might want to adopt. (The six OAI-PMH verbs are listed for selection across the top once a verb is selected.)
 
 ...metadataPrefix=edm[&set=speculum (for example)
 
