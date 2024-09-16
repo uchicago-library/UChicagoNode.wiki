@@ -1,30 +1,6 @@
 This is a continuation of [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
 
-See [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListRecords&from=2017-01-01&until=2017-12-31&set=jornais&metadataPrefix=edm][Serviço OAI ListRecords Request]] for an example of a deleted record. 
-
-#+BEGIN_SRC
-<record>
-<header status="deleted">
-<identifier>oai:oai.bn.pt:jornais/1950017</identifier>
-<datestamp>2017-01-03</datestamp>
-</header>
-</record>
-#+END_SRC
-
-It was requested from [[https://oai.bnportugal.gov.pt/listRecords.html][Serviço OAI ListRecords Request]] as follows.
-
-#+BEGIN_SRC
-from:	
-2017-01-01
-until:	
-2017-12-31
-set:	
-jornais
-metadataPrefix:	
-edm
-#+END_SRC
-
-This shows an interface from [[https://oai.bnportugal.gov.pt][Repositório OAI-PMH da BNP]] which UChicagoNode might want to adopt. (The six OAI-PMH verbs are listed for selection across the top once a verb is selected.)
+* GetRecord
 
 In the GetRecord request below, note that the repository identifier for the record is listed in the header, but local identifiers are listed in the body. This is something we need to deal with in our metadata for export as well. See also the related discussion in [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
 
@@ -113,6 +89,36 @@ The following is the result of a request using the same identifier but metadataP
 </GetRecord>
 </OAI-PMH>
 #+END_SRC
+
+* List Records
+
+See [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListRecords&from=2017-01-01&until=2017-12-31&set=jornais&metadataPrefix=edm][Serviço OAI ListRecords Request]] for an example of a deleted record. 
+
+#+BEGIN_SRC
+<record>
+<header status="deleted">
+<identifier>oai:oai.bn.pt:jornais/1950017</identifier>
+<datestamp>2017-01-03</datestamp>
+</header>
+</record>
+#+END_SRC
+
+It was requested from [[https://oai.bnportugal.gov.pt/listRecords.html][Serviço OAI ListRecords Request]] as follows.
+
+#+BEGIN_SRC
+from:	
+2017-01-01
+until:	
+2017-12-31
+set:	
+jornais
+metadataPrefix:	
+edm
+#+END_SRC
+
+This shows an interface from [[https://oai.bnportugal.gov.pt][Repositório OAI-PMH da BNP]] which UChicagoNode might want to adopt. (The six OAI-PMH verbs are listed for selection across the top once a verb is selected.)
+
+
 
 
 ------
