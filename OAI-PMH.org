@@ -153,6 +153,16 @@ The setSpec comes from [[https://www.openarchives.org/OAI/openarchivesprotocol.h
 
 * List MetadataFormats
 
+Here we have an example of the namespace specification for EDM (see the first part of this document).
+
+#+BEGIN_SRC
+  <metadataFormat>
+  <metadataPrefix>edm</metadataPrefix>
+  <schema>http://www.europeana.eu/schemas/edm/EDM.xsd</schema>
+  <metadataNamespace>http://www.europeana.eu/schemas/edm/</metadataNamespace>
+  </metadataFormat>
+#+END_SRC
+
 * List Records
 
 See [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListRecords&from=2017-01-01&until=2017-12-31&set=jornais&metadataPrefix=edm][Serviço OAI ListRecords Request]] for an example of a deleted record. 
