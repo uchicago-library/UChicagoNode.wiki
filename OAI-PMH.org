@@ -26,15 +26,13 @@ edm
 
 This shows an interface from [[https://oai.bnportugal.gov.pt][Repositório OAI-PMH da BNP]] which UChicagoNode might want to adopt. (The six OAI-PMH verbs are listed for selection across the top once a verb is selected.)
 
-Note that the repository identifier for the record is listed in the header, but local identifiers are listed in the body. This is something we need to deal with in our metadata for export as well. See also the related discussion in [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
+In the GetRecord request below, note that the repository identifier for the record is listed in the header, but local identifiers are listed in the body. This is something we need to deal with in our metadata for export as well. See also the related discussion in [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
 
 #+BEGIN_SRC
 Serviço OAI GetRecord
 
-identifier:
-oai:oai.bn.pt:jornais/98790
-metadataPrefix:
-oai_dc
+identifier: oai:oai.bn.pt:jornais/98790
+metadataPrefix: oai_dc
 
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
 <responseDate>2024-09-16T16:20:54Z</responseDate>
@@ -68,6 +66,54 @@ oai_dc
 </GetRecord>
 </OAI-PMH>
 #+END_SRC
+
+The following is the result of a request using the same identifier but metadataPrefix edm.
+
+#+BEGIN_SRC
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+<responseDate>2024-09-16T16:33:13Z</responseDate>
+<request verb="GetRecord" identifier="oai:oai.bn.pt:jornais/98790" metadataPrefix="edm">https://oai.bnportugal.gov.pt/servlet/OAIHandler</request>
+<GetRecord>
+<record>
+<header>
+<identifier>oai:oai.bn.pt:jornais/98790</identifier>
+<datestamp>2024-05-14</datestamp>
+</header>
+<metadata>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:ore="http://www.openarchives.org/ore/terms/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:wgs84_pos="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:odrl="http://www.w3.org/ns/odrl/2/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:rdaGr2="http://rdvocab.info/ElementsGr2/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:edm="http://www.europeana.eu/schemas/edm/">
+<edm:ProvidedCHO rdf:about="http://oai.bn.pt/jornais/98790">
+<dc:identifier>CALLNUMBER-H.G. 32817 P.</dc:identifier>
+<dc:identifier>CALLNUMBER-L. 101057 P.</dc:identifier>
+<dc:title xml:lang="por">Migalhas de história portugueza</dc:title>
+<dcterms:alternative>Migalhas de história portuguesa</dcterms:alternative>
+<dc:creator>Chagas, Pinheiro, 1842-1895</dc:creator>
+<dc:description xml:lang="por">Monografia</dc:description>
+<dc:description xml:lang="eng">Monographic bibliographic item</dc:description>
+<dc:publisher>Parceria A.M. Pereira</dc:publisher>
+<dcterms:spatial>Lisboa</dcterms:spatial>
+<dc:type>FGMON</dc:type>
+<dc:type xml:lang="por">material textual, impresso</dc:type>
+<dc:type xml:lang="eng">language materials, printed</dc:type>
+<dc:format xml:lang="por">203, [6] p.</dc:format>
+<dcterms:extent xml:lang="por">19 cm</dcterms:extent>
+<dc:relation xml:lang="por">António Maria Pereira; 22</dc:relation>
+<dc:language>por</dc:language>
+<edm:type>TEXT</edm:type>
+<dcterms:issued>1900</dcterms:issued>
+</edm:ProvidedCHO>
+<ore:Aggregation rdf:about="http://oai.bn.pt/jornais/98790#aggregation">
+<edm:aggregatedCHO rdf:resource="http://oai.bn.pt/jornais/98790"/>
+<edm:dataProvider>Biblioteca Nacional de Portugal</edm:dataProvider>
+<edm:provider>Biblioteca Nacional de Portugal</edm:provider>
+<edm:isShownAt rdf:resource="http://id.bnportugal.gov.pt/bib/catbnp/98790"/>
+</ore:Aggregation>
+</rdf:RDF>
+</metadata>
+</record>
+</GetRecord>
+</OAI-PMH>
+#+END_SRC
+
 
 ------
 
