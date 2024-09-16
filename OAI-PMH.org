@@ -6,9 +6,9 @@ Identify | GetRecord | ListIdentifiers (Resumption) | ListMetadataFormats | List
 OCLC no longer supports the OAIcat toolkit mentioned in the second description element from the [[https://oai.bnportugal.gov.pt/identify.html][Serviço OAI Identify Request]] of the [[https://oai.bnportugal.gov.pt/index.html][Repositório OAI-PMH da BNP]]: 
 
 
-This experimental research project has concluded. The research prototype application is no longer supported or maintained by OCLC services.
+"This experimental research project has concluded. The research prototype application is no longer supported or maintained by OCLC services.
 
-The information on this page is provided for historical purposes only. Please note this content may include details that are out-of-date and broken links.
+"The information on this page is provided for historical purposes only. Please note this content may include details that are out-of-date and broken links."
 
 [[https://www.oclc.org/research/areas/data-science/oaicat.html][https://www.oclc.org/research/areas/data-science/oaicat.html]]
 
