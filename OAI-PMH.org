@@ -1,6 +1,31 @@
-This is a continutation of [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
+This is a continuation of [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
 
-...metadataPrefix=edm[&set=speculum (for example)]
+See [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListRecords&from=2017-01-01&until=2017-12-31&set=jornais&metadataPrefix=edm][Serviço OAI ListRecords Request]] for an example of a deleted record. 
+
+#+BEGIN_SRC
+<header status="deleted">
+<identifier>oai:oai.bn.pt:jornais/1950017</identifier>
+<datestamp>2017-01-03</datestamp>
+</header>
+</record>
+#+END_SRC
+
+It was requested from [[https://oai.bnportugal.gov.pt/listRecords.html][Serviço OAI ListRecords Request]] as follows.
+
+#+BEGIN_SRC
+from:	
+2017-01-01
+until:	
+2017-12-31
+set:	
+jornais
+metadataPrefix:	
+edm
+#+END_SRC
+
+This shows an interface from Repositório OAI-PMH da BNP which UChicagoNode might want to adopt. (The six OAI-PMH verbs are listed for selection across the top.)
+
+...metadataPrefix=edm[&set=speculum (for example)
 
 
 #+BEGIN_SRC
