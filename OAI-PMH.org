@@ -148,9 +148,10 @@ This shows an interface from [[https://oai.bnportugal.gov.pt][Repositório OAI-P
 * ListSets
 
 ------
+The following is from [[http://openup.ait.co.at/edm2manifest/ManifestCreationTool/guide#_srs6oznvxyl2][Guide to creating a IIIF manifest for EDM records]]
 
 ...metadataPrefix=edm[&set=speculum (for example)
-
+------
 
 #+BEGIN_SRC
 Original EDM (from OAI provider)
