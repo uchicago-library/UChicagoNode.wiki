@@ -1,5 +1,25 @@
 This is a continuation of [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
 
+* Identify
+Notice the toolkit mentioned in the second description element from the [[https://oai.bnportugal.gov.pt/identify.html][Serviço OAI Identify Request
+]] of the [[https://oai.bnportugal.gov.pt/index.html][Repositório OAI-PMH da BNP]]:
+
+#+BEGIN_SRC
+<description>
+<toolkit xmlns="http://oai.dlib.vt.edu/OAI/metadata/toolkit" xsi:schemaLocation="http://oai.dlib.vt.edu/OAI/metadata/toolkit http://oai.dlib.vt.edu/OAI/metadata/toolkit.xsd">
+<title>OCLC's OAICat Repository Framework</title>
+<author>
+<name>Jeffrey A. Young</name>
+<email>jyoung@oclc.org</email>
+<institution>OCLC</institution>
+</author>
+<version>1.5.3</version>
+<toolkitIcon>http://alcme.oclc.org/oaicat/oaicat_icon.gif</toolkitIcon>
+<URL>http://www.oclc.org/research/software/oai/cat.shtm</URL>
+</toolkit>
+</description>
+#+END_SRC
+
 * GetRecord
 
 In the GetRecord request below, note that the repository identifier for the record is listed in the header, but local identifiers are listed in the body. This is something we need to deal with in our metadata for export as well. See also the related discussion in [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
