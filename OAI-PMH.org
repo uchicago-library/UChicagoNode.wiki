@@ -115,6 +115,42 @@ The following is the result of a request using the same identifier but metadataP
 #+END_SRC
 
 * List Identifiers
+
+[[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListIdentifiers&from=&until=&set=jornais&metadataPrefix=edm][https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListIdentifiers&from=&until=&set=jornais&metadataPrefix=edm]]
+
+#+BEGIN_SRC
+<header>
+<identifier>oai:oai.bn.pt:jornais/561334</identifier>
+<datestamp>2023-06-11</datestamp>
+</header>
+<header>
+<identifier>oai:oai.bn.pt:jornais/1811525</identifier>
+<datestamp>2023-06-12</datestamp>
+</header>
+#+END_SRC
+
+[[https://oai.lib.uchicago.edu/?verb=ListIdentifiers&metadataPrefix=oai_dc][https://oai.lib.uchicago.edu/?verb=ListIdentifiers&metadataPrefix=oai_dc]] 
+
+ #+BEGIN_SRC
+  <header>
+  <identifier>oai:lib.uchicago.edu:apf7-04079-012</identifier>
+  <datestamp>2021-03-08T14:51:52Z</datestamp>
+  <setSpec>ucpa</setSpec>
+  </header>
+  <header>
+  <identifier>oai:lib.uchicago.edu:apf4-03060</identifier>
+  <datestamp>2017-09-28T15:37:23Z</datestamp>
+  <setSpec>ucpa</setSpec>
+  </header>
+#+END_SRC
+
+The setSpec comes from [[https://www.openarchives.org/OAI/openarchivesprotocol.html#ListIdentifiers][an example in the standard]]. Note that the example lists two instances of setSpec for the same resource, which we will want to support (see discussion of MLC in the first part of this document).
+
+#+BEGIN_SRC
+  <setSpec>physic:hep</setSpec>
+  <setSpec>physic:exp</setSpec>
+#+END_SRC
+
 * List MetadataFormats
 
 * List Records
