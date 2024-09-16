@@ -1,4 +1,4 @@
-This is work in progress, being developed at [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
+This is a continutation of [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]].
 
 ...metadataPrefix=edm[&set=speculum (for example)]
 
