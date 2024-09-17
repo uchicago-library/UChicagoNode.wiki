@@ -5,28 +5,12 @@ Identify | GetRecord | ListIdentifiers (Resumption) | ListMetadataFormats | List
 * Identify
 OCLC no longer supports the OAIcat toolkit mentioned in the second description element from the [[https://oai.bnportugal.gov.pt/identify.html][Serviço OAI Identify Request]] of the [[https://oai.bnportugal.gov.pt/index.html][Repositório OAI-PMH da BNP]]: 
 
-
 "This experimental research project has concluded. The research prototype application is no longer supported or maintained by OCLC services.
 
 "The information on this page is provided for historical purposes only. Please note this content may include details that are out-of-date and broken links."
 
 [[https://www.oclc.org/research/areas/data-science/oaicat.html][https://www.oclc.org/research/areas/data-science/oaicat.html]]
 
-#+BEGIN_SRC
-<description>
-<toolkit xmlns="http://oai.dlib.vt.edu/OAI/metadata/toolkit" xsi:schemaLocation="http://oai.dlib.vt.edu/OAI/metadata/toolkit http://oai.dlib.vt.edu/OAI/metadata/toolkit.xsd">
-<title>OCLC's OAICat Repository Framework</title>
-<author>
-<name>Jeffrey A. Young</name>
-<email>jyoung@oclc.org</email>
-<institution>OCLC</institution>
-</author>
-<version>1.5.3</version>
-<toolkitIcon>http://alcme.oclc.org/oaicat/oaicat_icon.gif</toolkitIcon>
-<URL>http://www.oclc.org/research/software/oai/cat.shtm</URL>
-</toolkit>
-</description>
-#+END_SRC
 
 This is [[https://api.europeana.eu/oai/record?verb=Identify][Europeana's Identify response]].
 
