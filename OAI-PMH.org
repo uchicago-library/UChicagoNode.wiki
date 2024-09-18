@@ -183,7 +183,7 @@ This shows an interface from [[https://oai.bnportugal.gov.pt][Repositório OAI-P
 
 ** ListSets
 
-Here are a few examples from [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets][Serviço OAI ListSets]] of the [[https://oai.bnportugal.gov.pt][Repositório OAI-PMH da BNP]]. These use short set names as we do currently and as we proposed to keep doing in the first part of this document. However, these do not include setDescription.
+Here are a few examples from [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets][Serviço OAI ListSets]] of the [[https://oai.bnportugal.gov.pt][Repositório OAI-PMH da BNP]]. These use short set names as we do currently and as we proposed to keep doing in the first part of this document. However, these do not include setDescription, unlike [[http://oai.lib.uchicago.edu/?verb=ListSets][the Library's response]].
 
 #+BEGIN_SRC
 <set>
