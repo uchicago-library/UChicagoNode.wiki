@@ -13,6 +13,8 @@ OCLC no longer supports the OAIcat toolkit mentioned in the second description e
 
 This is [[https://api.europeana.eu/oai/record?verb=Identify][Europeana's Identify response]].
 
+: European's response does not include sampleIdentifier.
+
 This is [[http://oai.lib.uchicago.edu/?verb=Identify][the Library's]].
 
 : <sampleIdentifier>oai:lib.uchicago.edu:apf2-00001</sampleIdentifier>
