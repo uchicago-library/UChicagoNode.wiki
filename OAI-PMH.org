@@ -7,7 +7,7 @@ CB = Charles Blair. SG = Shawn Goodwin.
 Identify | GetRecord | ListIdentifiers (Resumption) | ListMetadataFormats | ListRecords (Resumption) | ListSets (Resumption)
 
 ** Identify
-OCLC no longer supports the OAIcat toolkit mentioned in the second description element from the [[https://oai.bnportugal.gov.pt/identify.html][Serviço OAI Identify Request]] of the [[https://oai.bnportugal.gov.pt/index.html][Repositório OAI-PMH da BNP]].
+OCLC no longer supports the OAIcat toolkit mentioned in the second description element from the [[https://oai.bnportugal.gov.pt/identify.html][Serviço OAI Identify Request]] of the [[https://oai.bnportugal.gov.pt/index.html][Repositório OAI-PMH da BNP]]. This is the sampleIdentifier.
 
 : <sampleIdentifier>oai:oai.bn.pt:set/123</sampleIdentifier>
 
@@ -15,7 +15,7 @@ This is [[https://api.europeana.eu/oai/record?verb=Identify][Europeana's Identif
 
 : European's response does not include sampleIdentifier.
 
-This is [[http://oai.lib.uchicago.edu/?verb=Identify][the Library's]].
+This is [[http://oai.lib.uchicago.edu/?verb=Identify][the Library's]]. This is the sampleIdentifier.
 
 : <sampleIdentifier>oai:lib.uchicago.edu:apf2-00001</sampleIdentifier>
 
