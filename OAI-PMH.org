@@ -30,33 +30,34 @@ In the GetRecord request below, note that the repository identifier for the reco
 #+BEGIN_SRC
 Serviço OAI GetRecord
 
+identifier: oai:oai.bn.pt:jornais/98790
+metadataPrefix: oai_dc
+
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-<responseDate>2024-09-30T22:48:53Z</responseDate>
-<request verb="GetRecord" identifier="oai:oai:bn.pt:jornais/503116 MetadataPrefix: oai_dc" metadataPrefix="oai_dc">https://oai.bnportugal.gov.pt/servlet/OAIHandler</request>
+<responseDate>2024-09-30T22:51:53Z</responseDate>
+<request verb="GetRecord" identifier="oai:oai.bn.pt:jornais/98790" metadataPrefix="oai_dc">https://oai.bnportugal.gov.pt/servlet/OAIHandler</request>
 <GetRecord>
 <record>
 <header>
-<identifier>oai:oai.bn.pt:bn.pt:jornais/503116 MetadataPrefix: oai_dc</identifier>
-<datestamp>2023-06-10</datestamp>
+<identifier>oai:oai.bn.pt:jornais/98790</identifier>
+<datestamp>2024-05-14</datestamp>
 </header>
 <metadata>
 <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
-<dc:title>A Folha Única: comemorativo do dia 9 julho de 1882</dc:title>
-<dc:description>SÃ©rie</dc:description>
-<dc:description>Nº único (1882)</dc:description>
-<dc:description>Periodicidade irregular</dc:description>
-<dc:publisher>C.E.A.L.P.</dc:publisher>
-<dc:publisher>Porto</dc:publisher>
-<dc:contributor>Associação Liberal Portuense</dc:contributor>
-<dc:date>1882</dc:date>
+<dc:title>Migalhas de história portugueza</dc:title>
+<dc:title>Migalhas de história portuguesa</dc:title>
+<dc:creator>Chagas, Pinheiro, 1842-1895</dc:creator>
+<dc:subject>821.134.3-94"18", por</dc:subject>
+<dc:description>Monografia</dc:description>
+<dc:publisher>Parceria A.M. Pereira</dc:publisher>
+<dc:publisher>Lisboa</dc:publisher>
+<dc:date>1900</dc:date>
 <dc:type>material textual, impresso</dc:type>
-<dc:format>, 52 cm</dc:format>
-<dc:identifier>Id. do registo: 503116</dc:identifier>
-<dc:identifier>https://purl.pt/24383</dc:identifier>
-<dc:identifier>https://purl.pt/24383/service/media/cover/low</dc:identifier>
-<dc:identifier>https://purl.pt/24383/service/media/pdf</dc:identifier>
-<dc:identifier>Cota: BN-J. 734//24 A. </dc:identifier>
-<dc:identifier>Cota: BN-J. 578//10 G. </dc:identifier>
+<dc:format>203, [6] p., 19 cm</dc:format>
+<dc:identifier>Id. do registo: 98790</dc:identifier>
+<dc:identifier>Cota: BN-H.G. 32817 P.</dc:identifier>
+<dc:identifier>Cota: BN-L. 101057 P.</dc:identifier>
+<dc:relation>António Maria Pereira; 22</dc:relation>
 <dc:language>por</dc:language>
 </oai_dc:dc>
 </metadata>
