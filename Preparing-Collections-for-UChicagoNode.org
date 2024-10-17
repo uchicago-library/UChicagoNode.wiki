@@ -7,6 +7,7 @@ Before starting, see [[https://uchicago.app.box.com/file/1394471757312][Digital 
 | Rights Assessment Librarian | Rights Assessment | (:null) |
 | Project Manager & Stakeholder | Interface Assessment: core/generic, custom, IIIF, Luna | (:null) |
 | Project Manager & Stakeholder | Create collection description | (:null) |
+| Project Manager & Stakeholder | Create entry for the Digital Collections and Exhibits page on the Library's main website | Web Administration |
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize materials | Digitization Unit |
 | Metadata Librarian and metadata assistants (student staff) | Create metadata | Digitization Unit |
 | Digital Programming Analyst | Prepare digitized materials for the Library Digital Repository (SIPs) | Digitization Unit |
