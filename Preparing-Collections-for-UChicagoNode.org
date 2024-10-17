@@ -22,8 +22,8 @@ Before starting, see [[https://uchicago.app.box.com/file/1394471757312][Digital 
 | Migration Specialist | Add metadata to OCHRE | UChicagoNode |
 | Migration Specialist | Add collection description to OCHRE | UChicagoNode |
 | Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode|
-| Web Designer / User Researcher | Create wireframes/mockups for collection | UChicagoNode |
-| Web Developer | Code web front end |  UChicagoNode |
+| Web Designer / User Researcher | Create wireframes/mockups for collection if not using Node core interface| UChicagoNode |
+| Web Developer | Code web front end if not using Node core interface | UChicagoNode |
 | Project Manager & Stakeholder | Sign off on launch | (:null) |
 
 * Notes
