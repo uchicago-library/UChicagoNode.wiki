@@ -4,7 +4,7 @@ Before starting, see [[https://uchicago.app.box.com/file/1394471757312][Digital 
 
 | Who | What | Where | 
 | Project Manager | Make sure the following steps are done | (:null) |
-| Rights Assessment Librarian | Rights Assessment | Center for Digital Scholarship |
+| Rights Assessment Librarian | Rights Assessment | (:null) |
 | Project Manager & Stakeholder | Interface Assessment: core/generic, custom, IIIF, Luna | (:null) |
 | Project Manager & Stakeholder | Create collection description | (:null) |
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize materials | Digitization Unit |
