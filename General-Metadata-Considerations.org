@@ -1,3 +1,15 @@
+What immediately follows supersedes anything below it if what is below it is in contradiction with this. We need elements to distinguish the "of-ness" and "about-ness" of a resource (where and when it was created as opposed to the time and place it is describing).
+
+#+BEGIN_QUOTE
+Where something was created = bf:place (https://id.loc.gov/ontologies/bibframe.html#c_Place)
+
+A place the resource is describing = dcterms:spatial (https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/spatial)
+
+When something was created = dcterms:date (https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/date)
+
+A time period the resource is describing = dcterms:temporal (https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/temporal)
+#+END_QUOTE
+
 Upper-level ontologies include time and space (place, location). All cultural heritage objects were created at a place or location in time (sometimes multiples of each). Therefore, all cultural heritage objects must include at least one element for time and for space (place, location). Where these are unknown, they are indicated with the code "(:unkn)" for "unknown", from the [[https://www.dublincore.org/groups/kernel/spec/][DCMI Kernel Metadata]]. The front end will render that appropriately for users. Where these are known, we use the following conventions.
 
 #+begin_src
