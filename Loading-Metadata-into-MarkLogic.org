@@ -73,3 +73,57 @@ To support the University of Chicago Library's [[https://oai.lib.uchicago.edu/?v
   </ore:ResourceMap>
 </rdf:RDF>
 #+END_SRC
+
+If the OAI-PMH provider is asked to return results as unqualified Dublin Core, which is a requirement of the OAI-PMH protocol, it will do so from the preceding as follows:
+
+#+BEGIN_SRC
+        for $i in fn:collection($set) 
+        return
+        <record>
+        <header>
+        <identifier>{fn:data($i//edm:ProvidedCHO/dc:identifier)}</identifier>
+        <datestamp>{fn:data($i//ore:ResourceMap/dcterms:modified)}</datestamp>
+        <setSpec>{$set}</setSpec>
+        </header>
+        <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://ww
+w.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.x
+sd">
+        {
+        $i//edm:ProvidedCHO/dc:contributor,
+        $i//edm:ProvidedCHO/dc:coverage,
+        $i//edm:ProvidedCHO/dc:creator,
+        $i//edm:ProvidedCHO/dc:date,
+        $i//edm:ProvidedCHO/dc:description,
+        $i//edm:ProvidedCHO/dc:format,
+        $i//edm:ProvidedCHO/dc:identifier,
+        $i//edm:ProvidedCHO/dc:language,
+        $i//edm:ProvidedCHO/dc:publisher,
+        $i//edm:ProvidedCHO/dc:relation,
+        $i//edm:ProvidedCHO/dc:rights,
+        $i//edm:ProvidedCHO/dc:source,
+        $i//edm:ProvidedCHO/dc:subject,
+        $i//edm:ProvidedCHO/dc:title,
+        $i//edm:ProvidedCHO/dc:type
+        }
+        </oai_dc:dc>
+        </metadata>
+        </record>
+#+END_SRC
+
+If it is asked to return results as EDM, a requirement for UChicagoNode, it will do so as follows:
+
+#+BEGIN_SRC
+        for $i in fn:collection($set) 
+        return
+        <record>
+        <header>
+        <identifier>{fn:data($i//edm:ProvidedCHO/dc:identifier)}</identifier>
+        <datestamp>{fn:data($i//ore:ResourceMap/dcterms:modified)}</datestamp>
+        <setSpec>{$set}</setSpec>
+        </header>
+        <metadata>
+        {$i}
+        </metadata>
+        </record>
+#+END_SRC
