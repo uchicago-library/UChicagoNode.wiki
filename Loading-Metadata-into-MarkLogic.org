@@ -157,4 +157,4 @@ return sem:sparql($query, $map)
 };
 #+END_SRC
 
-So the triples support OAI-PMH requests as well.
+So the triples support OAI-PMH requests as well. (A SPARQL graph is equivalent to an XQuery fn:collection and the OAI-PMH "set".)
