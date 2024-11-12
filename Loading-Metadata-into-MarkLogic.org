@@ -88,7 +88,7 @@ If the OAI-PMH provider is asked to return results as unqualified Dublin Core, w
         <metadata>
         <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://ww
 w.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.x
-sd">
+sd">, for example:
         {
         $i//edm:ProvidedCHO/dc:contributor,
         $i//edm:ProvidedCHO/dc:coverage,
@@ -127,3 +127,8 @@ If it is asked to return results as EDM, a requirement for UChicagoNode, it will
         </metadata>
         </record>
 #+END_SRC
+
+Sets in OAI-PMH correspond to collections (fn:collection in XQuery, or in the ordinary sense of "collection" as used in the Library), so we take care to load EDM/RDF into MarkLogic using all of the sets that apply. 
+
+We also need to support SPARQL queries against the same data, so we load them also as RDF, either as RDF/XML or as Turtle.
+
