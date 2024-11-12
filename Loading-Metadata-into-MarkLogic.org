@@ -130,5 +130,31 @@ If it is asked to return results as EDM, a requirement for UChicagoNode, it will
 
 Sets in OAI-PMH correspond to collections (fn:collection in XQuery, or in the ordinary sense of "collection" as used in the Library), so we take care to load EDM/RDF into MarkLogic using all of the sets that apply. 
 
-We also need to support SPARQL queries against the same data, so we load them also as RDF, either as RDF/XML or as Turtle.
+We also need to support SPARQL queries against the same data, so we load them also as RDF, either as RDF/XML or as Turtle. While the preceding supports GetRecord and ListRecords, the following supports ListIdentifiers:
 
+#+BEGIN_SRC
+declare function query($graph) {
+let $query := fn:string-join(('
+prefix dc: <http://purl.org/dc/elements/1.1/>
+prefix dcterms: <http://purl.org/dc/terms/>
+prefix edm: <http://www.europeana.eu/schemas/edm/>
+prefix ore: <http://www.openarchives.org/ore/terms/> 
+
+select ?identifier ?datestamp',
+$graph, '
+where {
+           { ?resource a edm:ProvidedCHO }
+           { ?resource dc:identifier ?identifier }
+  
+           { ?aggregation edm:aggregatedCHO ?resource }
+  
+           { ?resourceMap ore:describes ?aggregation}
+           { ?resourceMap dcterms:modified ?datestamp}
+  
+}', ''))
+let $map := map:new((map:entry("graph", $graph)))
+return sem:sparql($query, $map)
+};
+#+END_SRC
+
+So the triples support OAI-PMH requests as well.
