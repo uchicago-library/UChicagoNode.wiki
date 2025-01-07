@@ -33,6 +33,7 @@
 * Specific
 
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Project-Manager][Project Manager]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/Library-Digital-Repository-Manager][Library Digital Repository Manager]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Migration-Specialist][Migration Specialist]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Web-Designer--User-Researcher][Web Designer / User Researcher (UI/UX)]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Web-Developer][Web Developer]]
