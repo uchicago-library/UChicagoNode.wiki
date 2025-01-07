@@ -4,4 +4,4 @@
 : Generate ARK identifiers for digitized materials
 : Create table of ARK identifiers and URLs to which they point
 : Deliver ARK identifier table to Director, Digital Library Development Center
-: Package metadata with ARK identifiers and edm:WebResource RDF triples for migration specialist working with OCHRE (DIPs)
+: Package metadata with ARK identifiers and edm:WebResource RDF triples (DIPs)
