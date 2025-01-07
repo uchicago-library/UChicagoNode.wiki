@@ -1,0 +1,7 @@
+: Add digitized materials to Library Digital Repository OCFL file structure (AIPs)
+: Generate information for WebResource RDF triples
+: Create IIIF manifests if applicable
+: Generate ARK identifiers for digitized materials
+: Create table of ARK identifiers and URLs to which they point
+: Deliver ARK identifier table to Director, Digital Library Development Center
+: Package metadata with ARK identifiers and edm:WebResource RDF triples for migration specialist working with OCHRE (DIPs)
