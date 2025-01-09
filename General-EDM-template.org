@@ -178,6 +178,7 @@ a rdfs:Resource . # This is the default type.
 
 Namespaces used in this document:
 #+BEGIN_SRC
+@base <https://ark.lib.uchicago.edu/ark:61001/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix edm: <http://www.europeana.eu/schemas/edm/> .
