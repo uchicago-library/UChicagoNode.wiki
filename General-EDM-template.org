@@ -62,8 +62,8 @@ The following is an example of an ore:Aggregation.
 #+BEGIN_SRC
 <b9m865s34c01/aggregation>
 edm:dataProvider "University of Chicago Library" ;
-edm:isShownAt <b9m865s34c01> ;
-edm:isShownBy <c8m342c21s15> ;
+edm:isShownAt <b20b66b16m9w> ;
+edm:isShownBy <b20b66b16m9w/file.pdf> ;
 edm:provider "University of Chicago Library" ;
 edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
 fn:collection "http://lib.uchicago.edu/mlc" ;
