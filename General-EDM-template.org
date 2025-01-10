@@ -65,8 +65,7 @@ edm:dataProvider "University of Chicago Library" ;
 edm:isShownAt <b20b66b16m9w> ;
 edm:provider "University of Chicago Library" ;
 edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
-fn:collection "http://lib.uchicago.edu/mlc" ;
-fn:collection "cailla" ;
+fn:collection "http://lib.uchicago.edu/mlc", "cailla" ;
 ore:isDescribedBy <b9m865s34c01/rem> ;
 a ore:Aggregation .
 #+END_SRC
