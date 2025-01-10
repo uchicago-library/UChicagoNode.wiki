@@ -40,7 +40,7 @@ Note that when an ore:ResourceMap is being created, the values of dcterms:create
 The following are mandatory Europeana elements for the ore:Aggregation.
 
 + Either /edm:isShownAt/ "The URL of a web view of the object in full information context. If there is no edm:isShownAt for an object, there must be a edm:isShownBy. If both are available, provide both. The use of edm:isShownBy is preferred." ([[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AisShownAt][EDM Mapping Guidelines]]) The example given in the EDM documentation is <edm:isShownAt rdf:resource="http://www.mimo-­‐db.eu/UEDIN/214"/>. This is clearly a website.
-+ /edm:isShownBy/ "The URL of a web view of the object. An edm:isShownBy must be provided. If there is no edm:isShownBy for an object, there must be a edm:isShownAt. The use of edm:isShownBy is preferred." ([[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AisShownBy][EDM Mapping Guidelines]]) The example given in the EDM documentation is <edm:isShownBy rdf:resource="http://www.mimo‐db.eu/media/UEDIN/IMAGE/0032195c.jpg"/>. This is clearly something of a type which we might provide out of the Library Digital Repository via IIIF.
++ /edm:isShownBy/ "The URL of a web view of the object. An edm:isShownBy must be provided. If there is no edm:isShownBy for an object, there must be a edm:isShownAt. The use of edm:isShownBy is preferred." ([[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AisShownBy][EDM Mapping Guidelines]]) The example given in the EDM documentation is <edm:isShownBy rdf:resource="http://www.mimo‐db.eu/media/UEDIN/IMAGE/0032195c.jpg"/>. This is clearly something of a type which we might provide out of the Library Digital Repository via IIIF, e.g., edm:isShownBy <b20b66b16m9w/file.pdf>.
 
 + *edm:rights*
 
@@ -63,7 +63,6 @@ The following is an example of an ore:Aggregation.
 <b9m865s34c01/aggregation>
 edm:dataProvider "University of Chicago Library" ;
 edm:isShownAt <b20b66b16m9w> ;
-edm:isShownBy <b20b66b16m9w/file.pdf> ;
 edm:provider "University of Chicago Library" ;
 edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
 fn:collection "http://lib.uchicago.edu/mlc" ;
