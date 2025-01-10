@@ -63,7 +63,8 @@ The following is an example of an ore:Aggregation.
 <b9m865s34c01/aggregation>
 edm:aggregatedCHO <b9m865s34c01> ;
 edm:dataProvider "University of Chicago Library" ;
-edm:isShownAt <b20b66b16m9w> ;
+edm:isShownAt <b9m865s34c01> ;
+edm:isShownBy <b9m865s34c01/file.wav> ;
 edm:provider "University of Chicago Library" ;
 edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
 fn:collection "http://lib.uchicago.edu/mlc", "cailla" ;
