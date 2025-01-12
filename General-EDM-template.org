@@ -60,19 +60,30 @@ fn:collection is one of the XPath query functions; no other standard seems to de
 The following is an example of an ore:Aggregation.
 
 #+BEGIN_SRC
-<b9m865s34c01/aggregation>
-edm:aggregatedCHO <b9m865s34c01> ;
-edm:dataProvider "University of Chicago Library" ;
-edm:isShownAt <b9m865s34c01> ;
-edm:isShownBy <b9m865s34c01/file.wav> ;
-edm:provider "University of Chicago Library" ;
-edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;
-fn:collection "http://lib.uchicago.edu/mlc", "cailla" ;
-ore:isDescribedBy <b9m865s34c01/rem> ;
+<b20x2w73r321/aggregation>                                                                                                            
+edm:aggregatedCHO <b20x2w73r321> ;                                                                                                    
+edm:dataProvider "University of Chicago Library" ;                                                                                    
+edm:isShownAt <b20x2w73r321> ;                                                                                                        
+edm:isShownBy <b20x2w73r321/file.wav> ;                                                                                               
+edm:object https://www.lib.uchicago.edu/dl/images/audio.jpg[1]                                                                        
+edm:provider "University of Chicago Library" ;                                                                                        
+edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;[2]                                                                      
+fn:collection "http://lib.uchicago.edu/mlc", "cailla" ;                                                                               
+ore:isDescribedBy <b9m865s34c01/rem> ;                                                                                                
 a ore:Aggregation .
 #+END_SRC
 
-The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). 
+The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). See [[][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AhasView]] for usage.
+
+[1] The URL of a representation of the CHO which will be used for generating previews for use in the Europeana portal.
+This may be the same URL as edm:isShownBy. ... This must be an image, even if it is for a sound object.
+[[][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3Aobject]]
+
+[2] Copyright metadata needs to be provided for every digital object submitted to Europeana and has to be mapped either to            
+edm:rights ... For additional copyright information dc:rights may be used.                                                            
+[[][https://europeana.atlassian.net/wiki/spaces/EF/pages/1503756289/Providing+copyright+metadata+to+Europeana#Available-values]]
+Ideally [dc:rights] should be applied to the edm:WebResource or the edm:ProvidedCHO.
+https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm:aggregatedCHO
 
 ** edm:ProvidedCHO
 The following are mandatory Europeana elements for the edm:ProvidedCHO. For local usage see also [[https://github.com/uchicago-library/UChicagoNode/wiki/Required-Elements][Required Elements]], which should be in agreement with what is stated here.
@@ -116,23 +127,22 @@ The following is an example of an edm:ProvidedCHO. This example does not include
 which may also be included in the edm:ProvidedCHO, for example, from BIBFRAME, VRA Core, etc. It includes only those elements discussed in this section.
 
 #+BEGIN_SRC
-<b9m865s34c01>
-dc:contributor "Hanks, William F." ;
-dc:contributor "Unnamed contributor (male)" ;
-dc:date "1979" ;
-dc:description "Contents: \"History of Cooperativa\"" ;
-dc:language "spa" ;
-dc:language "yua" ;
-dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
-dc:identifier "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01" ;
-dcterms:spatial "7005600" ;
-dc:type "Sound";
-edm:type "SOUND" ;
-erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant" ;
-erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
-erc:when "1979" ;
-erc:where "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01" ;
-a edm:ProvidedCHO .
+<b20x2w73r321>                                                                                                                        
+dc:contributor "Hanks, William F." , "Unnamed contributor (male)" ;                                                                   
+dc:date "1979" ;                                                                                                                      
+dc:description "Contents: \"History of Cooperativa\"" ;                                                                               
+dc:language "spa" , "yua";                                                                                                            
+dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;                                                            
+dc:identifier "https://ark.lib.uchicago.edu/ark:61001/b20x2w73r321" ;                                                                 
+dc:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;                                                                          
+dcterms:spatial "7005600" ;                                                                                                           
+dc:type "Sound";                                                                                                                      
+edm:type "SOUND" ;                                                                                                                    
+erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant" ;                                                    
+erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;                                                            
+erc:when "1979" ;                                                                                                                     
+erc:where "https://ark.lib.uchicago.edu/ark:61001/b20x2w73r321" ;                                                                     
+a edm:ProvidedCHO . 
 #+END_SRC
 
 ** ore:Proxy
@@ -155,15 +165,15 @@ Note that when an ore:ResourceMap is being created, the values of dcterms:create
 The following are required for an edm:WebResource. The requirements are indicated by example. For _dcterms:format_, string-literal values conforming to Internet Media Types (MIME) are used ([[http://www.iana.org/assignments/media-types/][http://www.iana.org/assignments/media-types/]]).
 
 #+BEGIN_SRC
-<b9m865s34c01/file.wav> 
-dcterms:format "audio/x-wav" ;
-dcterms:identifier "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01/file.wav" ;
-premis:fixity [
-  rdf:type <https://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/sha512>;
-  rdf:value "10b1a2959f2229ab52e3873651c1d99036caa1e5d641e0bf257"] ;
-premis:originalName "FieldRecording1996-2.wav" ;
-premis:size 44694436 ;
-a edm:WebResource .
+<b20x2w73r321/file.wav>                                                                                                               
+ebucore:hasMimeType "audio/x-wav" ;                                                                                                   
+dcterms:identifier "https://ark.lib.uchicago.edu/ark:61001/b20x2w73r321/file.wav" ;                                                   
+premis:fixity [                                                                                                                       
+  rdf:type <https://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/sha512>;                                            
+  rdf:value "10b1a2959f2229ab52e3873651c1d99036caa1e5d641e0bf257"] ;                                                                  
+premis:originalName "FieldRecording1996-2.wav" ;                                                                                      
+premis:size 44694436 ;                                                                                                                
+a edm:WebResource . 
 #+END_SRC
 
 ** rdfs:Resource
