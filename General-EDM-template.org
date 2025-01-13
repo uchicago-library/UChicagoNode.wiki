@@ -26,7 +26,7 @@ The following are required for an ore:ResourceMap, which is optional. The requir
 
 #+BEGIN_SRC
 <b9m865s34c01/rem>
-dcterms:creator <https://dldc.lib.uchicago.edu/> ;
+dcterms:creator "https://node.uchicago.edu/" ;
 dcterms:created "2022-02-09T11:21:52-06:00"^^xsd:dateTime ;
 dcterms:modified "2022-02-09T11:21:52-06:00"^^xsd:dateTime ;
 ore:describes <b9m865s34c01/aggregation> ;
@@ -53,7 +53,7 @@ Local usage also specifies the following:
 The element fn:collection is required for UChicagoNode in order to distinguish among collections /in addition to/ the named graph into which the RDF triples are loaded. A named graph may be thought of as the label on an envelope or a box into which we put the triples. If we remove the triples from the envelope or the box, we do not know to which collection the triples belong. Therefore, we need to label them. In general, fn:collection will mimic the named graph. So, for example, triples which will be loaded into the named graph http://lib.uchicago.edu/mlc for the Mesoamerican Languages Collection will include the element fn:collection "http://lib.uchicago.edu/mlc". However, in the particular case of the Mesoamerican Languages Collection (MLC), one will also need to distinguish the source of the metadata, whether CAILLA, DMA, or MCMCA, hence some of the examples of fn:collection element values in the above. In the case of MLC, the fn:collection element will repeat, for example:
 
 + fn:collection "http://lib.uchicago.edu/mlc"
-+ fn:collection "dma"
++ fn:collection "cailla"
 
 fn:collection is one of the XPath query functions; no other standard seems to define an element for collection in the sense in which it is being used here. Since documents may belong to more than one fn:collection, applying fn:collection more than once to an ore:Aggregation in UChicagoNode is not anomalous.
 
@@ -65,9 +65,9 @@ edm:aggregatedCHO <b20x2w73r321> ;
 edm:dataProvider "University of Chicago Library" ;                                                                                    
 edm:isShownAt <b20x2w73r321> ;                                                                                                        
 edm:isShownBy <b20x2w73r321/file.wav> ;                                                                                               
-edm:object https://www.lib.uchicago.edu/dl/images/audio.jpg[1]                                                                        
+edm:object "https://www.lib.uchicago.edu/dl/images/audio.jpg" ;[1]                                                                        
 edm:provider "University of Chicago Library" ;                                                                                        
-edm:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;[2]                                                                      
+edm:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;[2]                                                                      
 fn:collection "http://lib.uchicago.edu/mlc", "cailla" ;                                                                               
 ore:isDescribedBy <b9m865s34c01/rem> ;                                                                                                
 a ore:Aggregation .
@@ -134,7 +134,7 @@ dc:description "Contents: \"History of Cooperativa\"" ;
 dc:language "spa" , "yua";                                                                                                            
 dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;                                                            
 dc:identifier "https://ark.lib.uchicago.edu/ark:61001/b20x2w73r321" ;                                                                 
-dc:rights <https://rightsstatements.org/vocab/NoC-US/1.0/> ;                                                                          
+dc:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;                                                                          
 dcterms:spatial "7005600" ;                                                                                                           
 dc:type "Sound";                                                                                                                      
 edm:type "SOUND" ;                                                                                                                    
@@ -169,7 +169,7 @@ The following are required for an edm:WebResource. The requirements are indicate
 ebucore:hasMimeType "audio/x-wav" ;                                                                                                   
 dcterms:identifier "https://ark.lib.uchicago.edu/ark:61001/b20x2w73r321/file.wav" ;                                                   
 premis:fixity [                                                                                                                       
-  rdf:type <https://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/sha512>;                                            
+  rdf:type <https://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/sha512> ;                                            
   rdf:value "10b1a2959f2229ab52e3873651c1d99036caa1e5d641e0bf257"] ;                                                                  
 premis:originalName "FieldRecording1996-2.wav" ;                                                                                      
 premis:size 44694436 ;                                                                                                                
