@@ -25,11 +25,11 @@ The following is with reference to [[https://pro.europeana.eu/files/Europeana_Pr
 The following are required for an ore:ResourceMap, which is optional. The requirements are indicated by example.
 
 #+BEGIN_SRC
-<b9m865s34c01/rem>
+<b20x2w73r321/rem>
 dcterms:creator "https://node.uchicago.edu/" ;
 dcterms:created "2022-02-09T11:21:52-06:00"^^xsd:dateTime ;
 dcterms:modified "2022-02-09T11:21:52-06:00"^^xsd:dateTime ;
-ore:describes <b9m865s34c01/aggregation> ;
+ore:describes <b20x2w73r321/aggregation> ;
 a ore:ResourceMap .
 #+END_SRC
 
