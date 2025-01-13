@@ -1,0 +1,18 @@
+From: [[https://pro.europeana.eu/page/available-rights-statements][https://pro.europeana.eu/page/available-rights-statements]]
+
+#+BEGIN_QUOTE
+Europeana uses 14 standardised rights statements. The standardised rights statements that you can choose from when providing content
+to Europeana are either Creative Commons licences and tools or Statements from the Rights Statements consortium, more specifically:
+
+- Six Creative Commons Licences
+
+- Two Creative Commons tools
+
+- Six out of the twelve Rights Statements by the Rights Statements Consortium
+
+Europeana encourages the use of Creative Commons Licences and Tools as much as possible to facilitate the reuse of digital cultural
+heritage. When they are not suitable, for example because the providing institution cannot legally apply them, Rights Statements by
+the Rights Statements Consortium should be used.
+#+END_QUOTE
+
+See the rest of the document at the URL above for important related information.
