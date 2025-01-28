@@ -1,7 +1,7 @@
 #+BEGIN_SRC
 @base <ark:61001/> .
 @prefix aes60-2011: <https://www.aes.org/publications/standards/> .
-@prefix ark: <https://datatracker.ietf.org/doc/html/draft-kunze-ark-29> .
+@prefix ark: <https://datatracker.ietf.org/doc/html/draft-kunze-ark-40> .
 @prefix audioMD: <http://www.loc.gov/audioMD> .
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix cts: <http://marklogic.com/cts#> .
