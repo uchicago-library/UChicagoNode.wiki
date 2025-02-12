@@ -8,10 +8,11 @@ Digital Collections are arranged by interface. If collections share an interface
 
 *Custom interfaces*
 
-: Mapping Chicagoland (metadata being ported to Node)
 : Guerrilla Television (GTV) (metadata being ported to Node)
+: Mapping Chicagoland (metadata being ported to Node)
 : Online Language Archive (OLA) (metadata being ported to Node)
 : Mesoamerican Languages Collection (MLC) (metadata being ported to Node)
+: Yerkes Logbooks and Plates (metadata being ported to Node)
 
 : The Chicagoan
 : University of Chicago Photographic Archive (UCPA)
