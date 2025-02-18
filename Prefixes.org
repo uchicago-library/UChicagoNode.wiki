@@ -15,6 +15,7 @@
 @prefix foaf: <http://xmlns.com/foaf/spec/> .
 @prefix http: <https://tools.ietf.org/html/rfc7230> .
 @prefix https: <https://tools.ietf.org/html/rfc7230> .
+@prefix lexvo: <http://lexvo.org/ontology#> .
 @prefix mix: <http://www.loc.gov/mix/v20/> .
 @prefix olac: <http://www.language-archives.org/OLAC/metadata.html> .
 @prefix ore: <http://www.openarchives.org/ore/terms/> .
