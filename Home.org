@@ -1,3 +1,5 @@
+Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/index.html][Library Digital Repository]].
+
 * General
 
 + [[https://github.com/uchicago-library/UChicagoNode/blob/main/narrative.pdf][Grant Narrative]]
@@ -40,3 +42,4 @@
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Web-Designer--User-Researcher][Web Designer / User Researcher (UI/UX)]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Web-Developer][Web Developer]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/OLA-MLC-Actions][OLA/MLC Actions]]
+
