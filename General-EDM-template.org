@@ -68,7 +68,7 @@ edm:isShownBy <b20x2w73r321/file.wav> ;
 edm:object "https://www.lib.uchicago.edu/dl/images/audio.jpg" ;[1]                                                                        
 edm:provider "University of Chicago Library" ;                                                                                        
 edm:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;[2]                                                                      
-fn:collection "http://lib.uchicago.edu/mlc", "cailla" ;                                                                               
+uchicago:collection "http://lib.uchicago.edu/mlc", "cailla" ;                                                                               
 ore:isDescribedBy <b9m865s34c01/rem> ;                                                                                                
 a ore:Aggregation .
 #+END_SRC
