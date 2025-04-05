@@ -1,11 +1,1 @@
-Before the following occurs the DLDC will need Submission Information Packages (SIPs) from the Digitization Unit (DU). We will need digital masterfiles named according to a pre-established convention for each collection, associated metadata, associated rights information, and, for each intellectual object, e.g., a series of TIFF images comprising a digital book, an indication of an image to serve as the value of edm:object.
-
-
-- Add SIPs from the DU to Library Digital Repository OCFL file structure (AIPs)
-- Generate information for WebResource RDF triples
-- Create IIIF manifests if applicable
-- Generate ARK identifiers for digitized materials
-- Create table of ARK identifiers and URLs to which they point
-- Deliver ARK identifier table to Director, Digital Library Development Center
-- Package metadata with ARK identifiers and edm:WebResource RDF triples (DIPs)
-- Deliver DIPs to OCHRE metadata specialist
+Before the following occurs the DLDC will need Submission Information Packages (SIPs) from the Digitization Unit (DU). See [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][https://github.com/uchicago-library/UChicagoNode/wiki/BagIT]] for more information.
