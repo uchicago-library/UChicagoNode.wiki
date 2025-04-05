@@ -20,7 +20,7 @@ Here is an example of a bag from the article:
       Tag-File-Character-Encoding: UTF-8
 #+END_EXAMPLE
 
-We need to work out the organization of our own bags. Also, we will want to design generic bags for any kinds of resources to the extent possible, e.g.,
+We need to work out the organization of our own bags. Also, we will want to design generic bags for any kind of resource to the extent possible, e.g.,
 
 #+begin_example
 b2n88mp9vs7k/
