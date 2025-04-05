@@ -1,0 +1,43 @@
+The following is with reference to https://en.wikipedia.org/wiki/BagIt. See also https://datatracker.ietf.org/doc/html/rfc8493.
+
+"A required tag file contains a manifest listing every file in the payload together with its corresponding checksum." We've only specified interest in SHA-512 checksums for digital masterfiles, but this requirement will include that. Note: "The particular checksum algorithm is included as part of the manifest filename. For instance, a manifest file with MD5 checksums is named 'manifest-md5.txt.'" While computing SHA-512 checksums is relatively expensive compare to MD5, it shouldn't be that time-consuming for smaller files.G
+
+"A bag can specify payload content indirectly via a "fetch.txt" file that lists URLs for content that can be fetched over the network to complete the bag..." This suggests the following workflow. Bags for ODS will point to derivative images (in the case of image-based collections) the DPU's holding space. Bags for the DLDC will point to those but also the digital masterfiles, since the LDR will want to archive both. It is an open question whether descriptive metadata for ODS should also work via pointers, but it seems easiest to inline descriptive and technical metadata for both ODS and the DLDC. It also seems easiest to generate the triples for the edm:WebResource in the DPU, so that ODS and the DLDC receive identical copies, but this is open to further consideration.
+
+Here is an example of a bag from the article:
+
+#+BEGIN_EXAMPLE
+|-- data
+|   \-- 27613-h
+|       \-- images
+|           \-- q172.png
+|           \-- q172.txt
+|-- manifest-md5.txt
+|     49afbd86a1ca9f34b677a3f09655eae9 data/27613-h/images/q172.png
+|     408ad21d50cef31da4df6d9ed81b01a7 data/27613-h/images/q172.txt
+\-- bagit.txt
+      BagIt-Version: 0.97
+      Tag-File-Character-Encoding: UTF-8
+#+END_EXAMPLE
+
+We need to work out the organization for our own bags. It seems wise to begin by trying to have bags reflect the LDR's OCFL directory structure to the extent possible, but a balance needs to be struck between the effort to process at each end, the DPU and the DLDC. Also, we will probably want to design generic bags to the extent possible, e.g.,
+
+#+begin_example
+b2n88mp9vs7k/
+|-- data
+|       \-- masterfiles
+|       \-- derivatives
+|       \-- thumbnail [this is a representative image used as the value of edm:object]
+|       \-- OCR
+|       \-- metadata [this could include descriptive, technical, and rights metadata]
+|-- manifest-SHA512.txt
+\-- bagit.txt
+#+end_example
+
+Here is one of our bags:
+#+begin_example
+s4:/data/digital_collections_bags/guerrilla_television/MB_123-146/MB_Backup_123
+bag-info.txt            bagit.txt               data                    manifest-sha512.txt     tagmanifest-sha512.txt
+#+end_example
+
+We can revisit the way this was produced and adapt accordingly.
