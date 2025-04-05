@@ -10,4 +10,4 @@ SIPs will include the following.
 - associated ARK identifiers for the above
 - IIIF manifests if applicable
 
-Fore more information, see [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][https://github.com/uchicago-library/UChicagoNode/wiki/BagIT]]
+For more information see [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][https://github.com/uchicago-library/UChicagoNode/wiki/BagIT]], [[https://dldc.lib.uchicago.edu/local/programming/ark_data.html][https://dldc.lib.uchicago.edu/local/programming/ark_data.html]], [[https://github.com/uchicago-library/ark-minter][https://github.com/uchicago-library/ark-minter]], [[https://dldc.lib.uchicago.edu/local/programming/iiif.html][https://dldc.lib.uchicago.edu/local/programming/iiif.html]].
