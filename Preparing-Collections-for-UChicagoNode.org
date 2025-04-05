@@ -3,27 +3,32 @@ Before starting, see [[https://uchicago.app.box.com/file/1394471757312][Digital 
 * Overview
 
 | Who | What | Where | 
-| Project Manager | Make sure the following steps are done |  |
+| Project Manager | Make sure the following steps are done | Digital Library Development Center |
 | Rights Assessment Librarian | Rights Assessment |  |
 | Project Manager & Stakeholder | Interface Assessment: core/generic, custom, IIIF, Luna | |
 | Project Manager & Stakeholder | Create collection description |  |
 | Project Manager & Stakeholder | Create entry for the Digital Collections and Exhibits page on the Library's main website | Web Administration |
 | Digitization Manager, Digitization Specialists, and Digitization Assistants | Digitize materials | Digitization Unit |
-| Metadata Librarian and metadata assistants (student staff) | Create metadata | Digitization Unit |
-| Digital Programming Analyst | Prepare digitized materials for the Library Digital Repository (SIPs) | Digitization Unit |
-| Library Digital Repository Manager | Add digitized materials to Library Digital Repository OCFL file structure (AIPs) | Digital Library Development Center |
-| Library Digital Repository Manager | Generate information for WebResource RDF triples | Digital Library Development Center |
-| Library Digital Repository Manager | Create IIIF manifests if applicable | Digital Library Development Center |
-| Library Digital Repository Manager | Generate ARK identifiers for digitized materials | Digital Library Development Center | 
-| Library Digital Repository Manager | Create table of ARK identifiers and URLs they point to | Digital Library Development Center |
-| Library Digital Repository Manager | Deliver ARK identifier table to Director, Digital Library Development Center | Digital Library Development Center |
-| Library Digital Repository Manager | Package metadata with ARK identifiers and WebResource RDF triples for migration specialist working with OCHRE (DIPs) | Digital Library Development Center |
-| Migration Specialist | Remediate metadata if necessary | UChicagoNode |
-| Migration Specialist | Add metadata to OCHRE | UChicagoNode |
-| Migration Specialist | Add collection description to OCHRE | UChicagoNode |
-| Migration Specialist | Publish metadata as XML and RDF triples | UChicagoNode|
-| Web Designer / User Researcher | Create wireframes/mockups for collection if not using Node core/generic interface| UChicagoNode |
-| Web Developer | Code web front end if not using Node core/generic interface | UChicagoNode |
+
+| Metadata Specialist and metadata assistants (student staff) | Create metadata | Digitization Unit |
+
+| Digital Preservation Specialist | Generate information for WebResource RDF triples | Digitization Unit |
+| Digital Preservation Specialist | Create IIIF manifests if applicable | Digitization Unit |
+| Digital Preservation Specialist | Generate ARK identifiers for digitized materials (data) | Digitization Unit | 
+| Digital Preservation Specialist | Create Submission Information Packages (SIPs) from data and metadata for the OCHRE Data Service and the Digital Library Development Center| Digitization Unit |
+
+| Senior Software Engineer | Create table of ARK identifiers and URLs they point to | OCHRE Data Service |
+| Senior Software Engineer | Update ARK identifier table | OCHRE Data Service |
+
+| Migration Specialist | Remediate metadata if necessary | OCHRE Data Service |
+| Migration Specialist | Add metadata to OCHRE | OCHRE Data Service |
+| Migration Specialist | Add collection description to OCHRE | OCHRE Data Service |
+| Migration Specialist | Publish metadata as XML and RDF triples | OCHRE Data Service |
+
+| Library Digital Repository Manager | Use SIPs to add data and metadata to Library Digital Repository OCFL file structure (AIPs) | Digital Library Development Center |
+
+| Web Designer / User Researcher | Create wireframes/mockups for collection if not using Node core/generic interface| Digital Library Development Center |
+| Web Developer | Code web front end if not using Node core/generic interface | Digital Library Development Center |
 | Project Manager & Stakeholder | Sign off on launch |  |
 
 * Notes
