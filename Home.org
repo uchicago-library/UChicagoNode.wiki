@@ -7,11 +7,9 @@ Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/inde
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Overview][UChicagoNode Overview]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]
 
-* Workflow (General)
+* Workflow
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Digital-Collections-Development-Workflow-Overview][Digital Collections Development Workflow Overview]]
 + [[https://docs.google.com/document/d/1kICROUz6fii0Ixk18xUFctMPEUCNJa6GYkL4Ku-uJcM/edit?usp=sharing][Digital Collections Project Workflow (HIVE documentation)]]
-
-* Workflow (Specific)
 
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow][UChicagoNode Workflow]]
