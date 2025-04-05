@@ -6,7 +6,7 @@ These are the first four implementation priorities for UChicagoNode Year 2 (July
 
 + [[https://ola.lib.uchicago.edu][Online Language Archive]]. Stakeholder: John Lucy. (Charles has "volunteered" Prof. Lucy for this role, because Prof. Lucy understands what functionality is needed.) Work to be done: migrate the OLA front end to React; implement API actions to ensure functionality (Web Dev).
 
-+ [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]]. Stakeholder: John Lucy. Principal Investigators: John Lucy; David Woken. Project Manager: Emily Eckstrand. Work to be done: migrate the MLC front end to React; implement API actions to ensure functionality (Web Dev).
++ [[https://mlc.lib.uchicago.edu][Mesoamerican Languages Collection]]. Stakeholder: John Lucy. Principal Investigators: John Lucy; David Woken. Project Manager: Emily Eckstrand. Work to be done: migrate the MLC front end to React; implement API actions to ensure functionality (Web Dev). [Since this was written, the project received a no-cost extension, so this is no longer scheduled for completion by the original date.]
 
 Note the slight discrepancies in how the home pages for these four sites were mocked up or implemented. These will need to be reconciled talking to Bhavika Chuttar, Web Designer / User Researcher (UI/UX).
 
