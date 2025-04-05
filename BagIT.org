@@ -2,7 +2,7 @@ The following is with reference to [[https://en.wikipedia.org/wiki/BagIt][https:
 
 "A required tag file contains a manifest listing every file in the payload together with its corresponding checksum." We've only specified interest in SHA-512 checksums for digital masterfiles, but this requirement will include that. Note: "The particular checksum algorithm is included as part of the manifest filename. For instance, a manifest file with MD5 checksums is named 'manifest-md5.txt.'" While computing SHA-512 checksums is relatively expensive compare to MD5, it shouldn't be that time-consuming for smaller files.
 
-"A bag can specify payload content indirectly via a "fetch.txt" file that lists URLs for content that can be fetched over the network to complete the bag..." This suggests the following workflow. Bags for the Digital Library Development Center (DLDC) and the OCHRE Data Service (ODS) will point to digital masterfiles and derivative images (in the case of image-based collections) in the Digitization Unit's holding space, as well as descriptive, technical, and rights metadata, and OCR files where applicable, from which the DLDC and ODS can take what they need (in the case of the DLDC this will be everything, since everything needs to be deposited in the Library Digital Repository).
+"A bag can specify payload content indirectly via a "fetch.txt" file that lists URLs for content that can be fetched over the network to complete the bag..." This suggests the following workflow. Bags for the Digital Library Development Center (DLDC) and the OCHRE Data Service (ODS) will point to digital masterfiles and derivative images (in the case of image-based collections) in the Digitization Unit's holding space, as well as descriptive, technical, and rights metadata, and OCR files where applicable, from which the DLDC and ODS can take what they need; in the case of the DLDC this will be everything, since everything needs to be deposited in the Library Digital Repository (LDR).
 
 Here is an example of a bag from the article:
 
@@ -20,7 +20,7 @@ Here is an example of a bag from the article:
       Tag-File-Character-Encoding: UTF-8
 #+END_EXAMPLE
 
-We need to work out the organization for our own bags. It seems wise to begin by trying to have bags reflect the LDR's OCFL directory structure to the extent possible, but a balance needs to be struck between the effort to process at each end, the DPU and the DLDC. Also, we will probably want to design generic bags to the extent possible, e.g.,
+We need to work out the organization for our own bags. Also, we will want to design generic bags for any kinds of resources to the extent possible, e.g.,
 
 #+begin_example
 b2n88mp9vs7k/
