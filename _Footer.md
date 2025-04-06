@@ -1,1 +1,1 @@
-![Hobgoblin Brewery](https://www2.lib.uchicago.edu/~chas/images/UChicagoNode.jpg)
+![UChicagoNode](https://www2.lib.uchicago.edu/~chas/images/UChicagoNode.png)
