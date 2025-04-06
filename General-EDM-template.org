@@ -82,8 +82,7 @@ This may be the same URL as edm:isShownBy. ... This must be an image, even if it
 [2] Copyright metadata needs to be provided for every digital object submitted to Europeana and has to be mapped either to            
 edm:rights ... For additional copyright information dc:rights may be used.                                                            
 [[https://europeana.atlassian.net/wiki/spaces/EF/pages/1503756289/Providing+copyright+metadata+to+Europeana#Available-values][https://europeana.atlassian.net/wiki/spaces/EF/pages/1503756289/Providing+copyright+metadata+to+Europeana#Available-values]]
-Ideally [dc:rights] should be applied to the edm:WebResource or the edm:ProvidedCHO.
-[[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm:aggregatedCHO][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm:aggregatedCHO]]
+Ideally [dc:rights] should be applied to the edm:WebResource or the edm:ProvidedCHO. [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#dc%3Arights][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#dc%3Arights]]
 
 ** edm:ProvidedCHO
 The following are mandatory Europeana elements for the edm:ProvidedCHO. For local usage see also [[https://github.com/uchicago-library/UChicagoNode/wiki/Required-Elements][Required Elements]], which should be in agreement with what is stated here.
