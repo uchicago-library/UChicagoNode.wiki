@@ -44,7 +44,7 @@ The following are mandatory Europeana elements for the ore:Aggregation.
 
 + *edm:rights*
 
-By convention, we indicate edm:isShownAt by the URL of the mapping ARK identifier (for this terminology, see [[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy]]), and edm:isShownBy by appending ``/file.tif'', ``/file.wav'', etc. to the mapping ARK identifier if the file is going to be retrieved from the OCFL disk hierarchy; otherwise, it should have its own mapping ARK identifier, e.g., if it is going to be served by an external system such as Panopto. 
+By convention, we indicate edm:isShownAt by the URL of the mapping ARK identifier (for this terminology, see [[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy][[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy]]), and edm:isShownBy by appending ``/file.tif'', ``/file.wav'', etc. to the mapping ARK identifier if the file is going to be retrieved from the OCFL disk hierarchy; otherwise, it should have its own mapping ARK identifier, e.g., if it is going to be served by an external system such as Panopto. 
 
 Local usage also specifies the following:
 
@@ -73,17 +73,17 @@ ore:isDescribedBy <b9m865s34c01/rem> ;
 a ore:Aggregation .
 #+END_SRC
 
-The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). See [[][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AhasView]] for usage.
+The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). See [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AhasView][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AhasView]] for usage.
 
 [1] The URL of a representation of the CHO which will be used for generating previews for use in the Europeana portal.
 This may be the same URL as edm:isShownBy. ... This must be an image, even if it is for a sound object.
-[[][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3Aobject]]
+[[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3Aobject][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3Aobject]]
 
 [2] Copyright metadata needs to be provided for every digital object submitted to Europeana and has to be mapped either to            
 edm:rights ... For additional copyright information dc:rights may be used.                                                            
-[[][https://europeana.atlassian.net/wiki/spaces/EF/pages/1503756289/Providing+copyright+metadata+to+Europeana#Available-values]]
+[[https://europeana.atlassian.net/wiki/spaces/EF/pages/1503756289/Providing+copyright+metadata+to+Europeana#Available-values][https://europeana.atlassian.net/wiki/spaces/EF/pages/1503756289/Providing+copyright+metadata+to+Europeana#Available-values]]
 Ideally [dc:rights] should be applied to the edm:WebResource or the edm:ProvidedCHO.
-https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm:aggregatedCHO
+[[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm:aggregatedCHO][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm:aggregatedCHO]]
 
 ** edm:ProvidedCHO
 The following are mandatory Europeana elements for the edm:ProvidedCHO. For local usage see also [[https://github.com/uchicago-library/UChicagoNode/wiki/Required-Elements][Required Elements]], which should be in agreement with what is stated here.
@@ -92,7 +92,7 @@ The following are mandatory Europeana elements for the edm:ProvidedCHO. For loca
 
 + One or more the following: /dc:subject/, /_dc:type_/, /dc:coverage/, /dcterms:spatial/, /dcterms:temporal/. [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106294284/edm+ProvidedCHO#dc%3Asubject]["... if more than one of these properties is available, please provide them all."]]
 
-Local usage requires  _dc:type_. Values should be drawn from the [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/\#section-7][DCMI Type   Vocabulary]]. These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text.  ``Note that digital representations of, or surrogates for,   [PhysicalObject] should use Image, Text or one of the other types.''   
+Local usage requires  _dc:type_. Values should be drawn from the [[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/\#section-7][DCMI Type   Vocabulary]]. These are Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text.  ``Note that digital representations of, or surrogates for, [PhysicalObject] should use Image, Text or one of the other types.''   
 
 + /dc:language/ for TEXT objects. It is strongly recommended for other   object types if there is a language aspect. Language codes   conforming to ISO 639 are used as values.
 
@@ -116,7 +116,7 @@ Stories. ([[https://www.dublincore.org/groups/kernel/spec/#anchor3][https://www.
 
 + _erc:what_ The value is drawn from dc:title or   dc:description, in that order. 
 
-+ _erc:when_ String-literal values conforming to ISO 8601 or the   [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format Specification (EDTF)]] are used in that   order. If a date is not supplied, then use erc:when ``(:unkn)   unknown''.
++ _erc:when_ String-literal values conforming to ISO 8601 or the   [[https://www.loc.gov/standards/datetime/][Extended Date/Time Format Specification (EDTF)]] are used in that order. If a date is not supplied, then use erc:when ``(:unkn)   unknown''.
 
 + _erc:where_ The value is drawn from dc:identifier, which must be present.
 
