@@ -30,5 +30,5 @@ The DLDC will develop a facility to supply Dissemination Information Packages (D
 
 Abbreviations:
 
-ARK: Archival Resource Key
+ARK: Archival Resource Key +
 RDF: Resource Description Framework
