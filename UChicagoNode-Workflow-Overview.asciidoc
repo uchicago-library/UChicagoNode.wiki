@@ -26,7 +26,7 @@ The former will expand to a URL showing the resource on a website. In this examp
 
 The Digital Preservation Specialist will use the BagIt File Packaging Format to create a Submission Information Package (SIP) for ODS and the DLDC. For more information about this see https://github.com/uchicago-library/UChicagoNode/wiki/BagIT. ODS will take from the SIP what it needs, e.g., metadata and derivative (JPEG) images. The Digital Repository Manager will convert the SIPs into Archival Information Packages (AIPs), using the ARK identifier to arrange the resources in the LDR using the Oxford Common File Format (OCFL). The Migration Specialist will use the information in the SIP for data entry into OCHRE.
 
-The DLDC will develop a facility to supply Dissemination Information Packages (DIPs) from the LDR for those who want files from Node, and will operate an OAI-PMH provider for those who want bulk metadata downloads for items in Node. This will satisfy stipulations in the grant to the NEH.
+The DLDC will develop a facility to supply Dissemination Information Packages (DIPs) from the LDR for those who want files from Node, and will operate an OAI-PMH provider for those who want bulk metadata downloads for items in Node.
 
 Abbreviations:
 
