@@ -19,7 +19,7 @@ ODS will be responsible for populating the ARK resolver with a mapping between a
 
 This process would result in ODS's generating the following Europeana Data Model (EDM) RDF triples for Node:
 
-edm:isShownAt <b2729g19s04hk>
+edm:isShownAt <b2729g19s04hk> +
 edm:isShownBy <b2729g19s04hk/file.tif>
 
 The former will expand to a URL showing the resource on a website. In this example, the digital masterfile corresponding to the lower-resolution images in Luna will be available at the expanded form of the latter URL, or https://ark.lib.uchicago.edu/ark:61001/b2068c86fs72/file.tif.
