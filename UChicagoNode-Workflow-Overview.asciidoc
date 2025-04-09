@@ -17,7 +17,7 @@ The Digital Preservation Specialist will mint ARK identifiers. One copy will tra
 
 ODS will be responsible for populating the ARK resolver with a mapping between an ARK identifier and an actionable URL. For example, in the case of Speculum Romanae Magnificentiae, this might be b2729g19s04hk -> https://luna.lib.uchicago.edu/luna/servlet/view/search?q=_luna_media_exif_filename=speculum-0295.tif&cic=UCHICAGO~9~9.
 
-This process would result in ODS's generating the following Europeana Data Model (EDM) RDF triples for Node:
+This process would result in the generation of the following Europeana Data Model (EDM) RDF triples for Node:
 
 edm:isShownAt <b2729g19s04hk> +
 edm:isShownBy <b2729g19s04hk/file.tif>
