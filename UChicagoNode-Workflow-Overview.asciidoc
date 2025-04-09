@@ -13,7 +13,7 @@ We can represent the three units involved in creating metadata and data for UChi
                                      /               \
            OCHRE Data Service (ODS) X _______________ X Digital Library Development Center (DLDC)
 
-The Digital Preservation Specialist will mint ARK identifiers. One copy will travel to ODS and be embedded in the metadata in OCHRE (expressed as dcterms:identifier in the RDF triplestore). One copy will travel to the DLDC and form the basis of the OCFL filesystem hierarchy (a so-called pairtree) for that submission in the Library Digital Repository (LDR). The ARK identifier then serves, among other things, to link the description in OCHRE with the files in the LDR.
+The Digital Preservation Specialist will mint ARK identifiers. One copy will travel to ODS and be embedded in the metadata in OCHRE. One copy will travel to the DLDC and form the basis of the OCFL filesystem hierarchy (a so-called pairtree) for that submission in the Library Digital Repository (LDR). The ARK identifier then serves, among other things, to link the description in OCHRE with the files in the LDR.
 
 ODS will be responsible for populating the ARK resolver with a mapping between an ARK identifier and an actionable URL. For example, in the case of Speculum Romanae Magnificentiae, this might be b2729g19s04hk -> https://luna.lib.uchicago.edu/luna/servlet/view/search?q=_luna_media_exif_filename=speculum-0295.tif&cic=UCHICAGO~9~9.
 
