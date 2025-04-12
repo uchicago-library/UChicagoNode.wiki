@@ -1,6 +1,18 @@
-The following is with reference to [[https://en.wikipedia.org/wiki/BagIt][https://en.wikipedia.org/wiki/BagIt]]. See also [[https://datatracker.ietf.org/doc/html/rfc8493][https://datatracker.ietf.org/doc/html/rfc8493]].
+Unless stated, quoted text is from [[https://en.wikipedia.org/wiki/BagIt][https://en.wikipedia.org/wiki/BagIt]]; otherwise it is from [[https://datatracker.ietf.org/doc/html/rfc8493][https://datatracker.ietf.org/doc/html/rfc8493]], as stated.
 
-"A required tag file contains a manifest listing every file in the payload together with its corresponding checksum." We've only specified interest in SHA-512 checksums for digital masterfiles, but this requirement will include that. Note: "The particular checksum algorithm is included as part of the manifest filename. For instance, a manifest file with MD5 checksums is named 'manifest-md5.txt.'" While computing SHA-512 checksums is relatively expensive compare to MD5, it shouldn't be that time-consuming for smaller files.
+"A required tag file contains a manifest listing every file in the payload together with its corresponding checksum." We've only specified interest in SHA-512 checksums for digital masterfiles, but this requirement will include that. Note: "The particular checksum algorithm is included as part of the manifest filename. For instance, a manifest file with MD5 checksums is named 'manifest-md5.txt.'" While computing SHA-512 checksums is relatively expensive compare to MD5, it shouldn't be that time-consuming for smaller files. Note:
+
+#+BEGIN_QUOTE
+   Starting with BagIt 1.0, bag creation and validation tools MUST
+   support the SHA-256 and SHA-512 algorithms [RFC6234] and SHOULD
+   enable SHA-512 by default when creating new bags.  For backwards
+   compatibility, implementers SHOULD support MD5 [RFC1321] and SHA-1
+   [RFC3174].  Implementers are encouraged to simplify the process of
+   adding additional manifests using new algorithms to streamline the
+   process of in-place upgrades.
+#+END_QUOTE
+
+[[https://datatracker.ietf.org/doc/html/rfc8493#page-13][https://datatracker.ietf.org/doc/html/rfc8493#page-13]]
 
 "A bag can specify payload content indirectly via a 'fetch.txt' file that lists URLs for content that can be fetched over the network to complete the bag..." This suggests the following workflow. Bags for the Digital Library Development Center (DLDC) and the OCHRE Data Service (ODS) will point to digital masterfiles and derivative images (in the case of image-based collections) in the Digitization Unit's staging area, as well as descriptive, technical, and rights metadata, and OCR files where applicable, from which the DLDC and ODS can take what they need; in the case of the DLDC this will be everything, since everything needs to be deposited in the Library Digital Repository (LDR).
 
