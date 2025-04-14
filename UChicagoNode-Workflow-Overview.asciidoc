@@ -5,7 +5,7 @@ We can represent the three units involved in creating metadata and data for UChi
                                              X
                                             / \
                                            /   \
-              (DPU) [Metadata Specialist]       O Digital Preservation Specialist (DPU)
+              (DPU) [Metadata Specialist] /     O Digital Preservation Specialist (DPU)
                                          /       \
                                         /         \
             (ODS) Migration Specialist O           O Digital Repository Manager (DLDC)
