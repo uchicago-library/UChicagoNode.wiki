@@ -5,7 +5,7 @@ A number of Library divisions will be involved in the UChicagoNode workflow. The
                                              X
                                             / \
                                            /   \
-              (DPU) [Metadata Specialist] ?     O Digital Preservation Specialist (DU)
+               (DU) [Metadata Specialist] ?     O Digital Preservation Specialist (DU)
                                          /       \
                                         /         \
             (ODS) Migration Specialist O           O Digital Repository Manager (DLDC)
