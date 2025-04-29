@@ -19,7 +19,7 @@ ODS will be responsible for populating the ARK resolver with a mapping between a
 
 This process would result in the generation of the following Europeana Data Model (EDM) RDF triples for Node:
 
-edm:isShownAt <b2729g19s04hk>
+edm:isShownAt <b2729g19s04hk> +
 edm:isShownBy <b2729g19s04hk/file.tif>
 
 The former will expand to a URL showing the resource on a website. The latter, in this example, represents the web-accessible location of a digital masterfile corresponding to the lower-resolution image in OCHRE.
