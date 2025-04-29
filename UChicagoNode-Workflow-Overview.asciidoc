@@ -15,14 +15,14 @@ A number of Library divisions will be involved in the UChicagoNode workflow. The
 
 The Digital Preservation Specialist will mint ARK identifiers. One copy will travel to ODS and be embedded in the metadata in OCHRE. One copy will travel to the DLDC and form the basis of the OCFL filesystem hierarchy (a so-called pairtree) for that submission in the Library Digital Repository (LDR). The ARK identifier then serves, among other things, to link the description in OCHRE with the files in the LDR.
 
-ODS will be responsible for populating the ARK resolver with a mapping between an ARK identifier and an actionable URL. For example, in the case of Speculum Romanae Magnificentiae, this might be b2729g19s04hk -> https://luna.lib.uchicago.edu/luna/servlet/view/search?q=_luna_media_exif_filename=speculum-0295.tif&cic=UCHICAGO~9~9.
+ODS will be responsible for populating the ARK resolver with a mapping between an ARK identifier and an actionable URL. This will be the location of the information resource in a website.
 
 This process would result in the generation of the following Europeana Data Model (EDM) RDF triples for Node:
 
 edm:isShownAt <b2729g19s04hk>
 edm:isShownBy <b2729g19s04hk/file.tif>
 
-The former will expand to a URL showing the resource on a website. The latter, in this example, represents the web-accessible location of the digital masterfile corresponding to the lower-resolution images in Luna, which will be available at the expanded form of the latter URL, or https://ark.lib.uchicago.edu/ark:61001/b2068c86fs72/file.tif.
+The former will expand to a URL showing the resource on a website. The latter, in this example, represents the web-accessible location of a digital masterfile corresponding to the lower-resolution image in OCHRE.
 
 The Digital Preservation Specialist will use the BagIt File Packaging Format to create a Submission Information Package (SIP) for ODS and the DLDC. For more information about this see https://github.com/uchicago-library/UChicagoNode/wiki/BagIT. ODS will take from the SIP what it needs, e.g., metadata and derivative (JPEG) images. The Digital Repository Manager will convert the SIPs into Archival Information Packages (AIPs), using the ARK identifier to arrange the resources in the LDR using the Oxford Common File Format (OCFL). The Migration Specialist will use the information in the SIP for data entry into OCHRE.
 
