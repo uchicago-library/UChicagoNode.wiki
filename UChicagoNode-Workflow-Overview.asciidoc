@@ -1,11 +1,11 @@
-We can represent the three units involved in creating metadata and data for UChicagoNode as follows.
+A number of Library divisions will be involved in the UChicagoNode workflow. These include Collections & Access, Research & Learning, and Digital Strategy & Services. In addition, the OCHRE Data Service of the Forum for Digital Culture in the Division of the Arts & Humanities will be involved. The diagram below is an outline of the workflow between the OCHRE Data Service and the Digitization Unit, between the Digitization Unit and the Digital Library Development Center, and the Digital Library Development Center and the OCHRE Data Service. We can represent the workflow between each of these three units as it involves the flow of metadata and data for UChicagoNode as follows.
 
 
-                       Digitization Preservation/Processing/Production Unit (DPU)
+                                 Digitization Unit (DU)
                                              X
                                             / \
                                            /   \
-              (DPU) [Metadata Specialist]       O Digital Preservation Specialist (DPU)
+              (DPU) [Metadata Specialist] ?     O Digital Preservation Specialist (DU)
                                          /       \
                                         /         \
             (ODS) Migration Specialist O           O Digital Repository Manager (DLDC)
@@ -19,7 +19,7 @@ ODS will be responsible for populating the ARK resolver with a mapping between a
 
 This process would result in the generation of the following Europeana Data Model (EDM) RDF triples for Node:
 
-edm:isShownAt <b2729g19s04hk> +
+edm:isShownAt <b2729g19s04hk>
 edm:isShownBy <b2729g19s04hk/file.tif>
 
 The former will expand to a URL showing the resource on a website. The latter, in this example, represents the web-accessible location of the digital masterfile corresponding to the lower-resolution images in Luna, which will be available at the expanded form of the latter URL, or https://ark.lib.uchicago.edu/ark:61001/b2068c86fs72/file.tif.
