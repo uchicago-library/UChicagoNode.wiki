@@ -1,6 +1,6 @@
-A number of Library divisions will participate in the UChicagoNode workflow. These include Collections & Access, Research & Learning, and Digital Strategy & Services (DSS), which will provide content selection, guidance in metadata creation, input on rights and permissions, and facilitate discovery and access. The work involved in doing that is not described here. In addition to these Library divisions, the OCHRE Data Service of the Forum for Digital Culture in the Division of the Arts & Humanities will participate in the workflow.
+Several Library divisions will participate in the UChicagoNode workflow. These include Collections & Access, Research & Learning, and Digital Strategy & Services. They will provide content selection, guidance in descriptive and rights and permissions metadata creation (administrative, structural, and technical metadata will be produced by the Digitization Unit), and facilitate discovery and access. The work involved in doing that is not described here, but is a topic for further discussion. In addition to these Library divisions, the OCHRE Data Service of the Forum for Digital Culture in the Division of the Arts & Humanities will participate in the workflow.
 
-This document outlines the workflow between the OCHRE Data Service and the Digitization Unit (DSS), between the Digitization Unit and the Digital Library Development Center (DSS), and the Digital Library Development Center and the OCHRE Data Service. We can represent the workflow between each of these three units as it involves the flow of metadata and data for UChicagoNode as follows.
+This document outlines the workflow between the OCHRE Data Service and the Digitization Unit (DU), between the Digitization Unit and the Digital Library Development Center (DLDC), and the Digital Library Development Center and the OCHRE Data Service (ODS). We can represent the workflow between each of these three units as it involves the flow of metadata and data for UChicagoNode as follows.
 
 
                                  Digitization Unit (DU)
@@ -15,18 +15,19 @@ This document outlines the workflow between the OCHRE Data Service and the Digit
                                      /               \
            OCHRE Data Service (ODS) X _______________ X Digital Library Development Center (DLDC)
 
-The Digital Preservation Specialist will mint ARK identifiers. One copy will travel to ODS and be embedded in the metadata in OCHRE. One copy will travel to the DLDC and form the basis of the OCFL filesystem hierarchy (a so-called pairtree) for that submission in the Library Digital Repository (LDR). The ARK identifier then serves, among other things, to link the description in OCHRE with the files in the LDR.
 
-ODS will be responsible for populating the ARK resolver with a mapping between an ARK identifier and an actionable URL. This will be the location of the information resource in a website.
+The Digital Preservation Specialist will use the BagIt File Packaging Format to create a Submission Information Package (SIP) for ODS and the DLDC. For more information about BagIT see https://github.com/uchicago-library/UChicagoNode/wiki/BagIT. The Digital Preservation Specialist will mint an ARK identifier for each bag. One copy will travel to ODS and be embedded in the metadata in OCHRE. One copy will travel to the DLDC and form the basis of the OCFL filesystem hierarchy (a so-called pairtree) for that submission in the Library Digital Repository (LDR). The ARK identifier then serves, among other things, to link the description in OCHRE with the files in the LDR.
 
-This process would result in the generation of the following Europeana Data Model (EDM) RDF triples for Node:
+ODS will take from the SIP what it needs, e.g., metadata and derivative (JPEG) images. The Migration Specialist will use the information in the SIP for data entry into OCHRE.
+
+The Digital Repository Manager will convert the SIPs into Archival Information Packages (AIPs), using the ARK identifier to arrange the resources in the LDR using the Oxford Common File Format (OCFL). 
+
+ODS will be responsible for populating the ARK resolver with a mapping between an ARK identifier and an actionable URL. This will be the location of the information resource in a website. This process will result in the generation of the following Europeana Data Model (EDM) RDF triples for Node:
 
 edm:isShownAt <b2729g19s04hk> +
 edm:isShownBy <b2729g19s04hk/file.tif>
 
 The former will expand to a URL showing the resource on a website. The latter, in this example, represents the web-accessible location of a digital masterfile corresponding to the lower-resolution image in OCHRE.
-
-The Digital Preservation Specialist will use the BagIt File Packaging Format to create a Submission Information Package (SIP) for ODS and the DLDC. For more information about this see https://github.com/uchicago-library/UChicagoNode/wiki/BagIT. ODS will take from the SIP what it needs, e.g., metadata and derivative (JPEG) images. The Digital Repository Manager will convert the SIPs into Archival Information Packages (AIPs), using the ARK identifier to arrange the resources in the LDR using the Oxford Common File Format (OCFL). The Migration Specialist will use the information in the SIP for data entry into OCHRE.
 
 The DLDC will develop a facility to supply Dissemination Information Packages (DIPs) from the LDR for those who want files from Node, and will operate an OAI-PMH provider for those who want bulk metadata downloads for items in Node.
 
@@ -34,3 +35,5 @@ Abbreviations:
 
 ARK: Archival Resource Key +
 RDF: Resource Description Framework
+
+For SIPs, AIPs, and DIPs see OAIS Reference Model (ISO 14721): The fundamental standard for digital preservation, http://www.oais.info.
