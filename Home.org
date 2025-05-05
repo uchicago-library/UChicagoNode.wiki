@@ -3,6 +3,7 @@ Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/inde
 * Overview
 
 + [[https://github.com/uchicago-library/UChicagoNode/blob/main/narrative.pdf][Grant Narrative]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/Current-Collections-List][Current Collections List]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Original-Collections-List][Original Collections List]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Overview][UChicagoNode Overview]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]
