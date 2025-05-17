@@ -58,11 +58,11 @@ b2n88mp9vs7k/
 │           ├── du2025-0001_0002.txt
 │           └── ...
 |       \── du2025-0001.mets.xml       # METS file (preservation metadata)
-|        ── du2025-0001.pdf            # Multi-page access PDF, structured
-|        ── du2025-0001.dc.xml         # Dublin Core metadata
-|        ── du2025-0001.txt            # Full-book OCR (concatenated plaintext)
-|        ── du2025-0001.struct.txt     # Logical structure (e.g., TOC, reading order)
-|        ── manifest.json              # IIIF Presentation 3.0 manifest
+|       \── du2025-0001.pdf            # Multi-page access PDF, structured
+|       \── du2025-0001.dc.xml         # Dublin Core metadata
+|       \── du2025-0001.txt            # Full-book OCR (concatenated plaintext)
+|       \── du2025-0001.struct.txt     # Logical structure (e.g., TOC, reading order)
+|       \── manifest.json              # IIIF Presentation 3.0 manifest
 |-- manifest-SHA512.txt
 \-- bagit.txt
       BagIt-Version: 0.97
