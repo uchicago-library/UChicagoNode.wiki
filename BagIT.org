@@ -21,12 +21,12 @@ We need to work out the organization of our own bags. Also, we will want to desi
 #+begin_example
 b2n88mp9vs7k/
 |── manifest-sha512.txt
-     (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif)
-     (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0002.tif)
-     ...
+|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif)
+|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0002.tif)
+|    ...
 |── bagit.txt                           )
-     (BagIt-Version: 1.0)
-     (Tag-File-Character-Encoding: UTF-8)
+|    (BagIt-Version: 1.0)
+|    (Tag-File-Character-Encoding: UTF-8)
 |── data
 |       \── du2025-0001/masterfiles                # Archival master images (preservation)
 │           ├── du2025-0001_0001.tif
