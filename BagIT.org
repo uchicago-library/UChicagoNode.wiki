@@ -16,17 +16,27 @@ Unless stated, quoted text is from [[https://en.wikipedia.org/wiki/BagIt][https:
 
 "A bag can specify payload content indirectly via a 'fetch.txt' file that lists URLs for content that can be fetched over the network to complete the bag..." This suggests the following workflow. Bags for the Digital Library Development Center (DLDC) and the OCHRE Data Service (ODS) will point to digital masterfiles and derivative images (in the case of image-based collections) in the Digitization Unit's staging area, as well as descriptive, technical, and rights metadata, and OCR files where applicable, from which the DLDC and ODS can take what they need; in the case of the DLDC this will be everything, since everything needs to be deposited in the Library Digital Repository (LDR).
 
-We need to work out the organization of our own bags. Also, we will want to design generic bags for any kind of resource to the extent possible, for example, and with reference to the RFC:
+We need to work out the organization of our own bags, for example, and with reference to the RFC:
 
 #+begin_example
 b2n88mp9vs7k/
-|── manifest-sha512.txt
-|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif)
-|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0002.tif)
-|    ...
 |── bagit.txt                           )
 |    (BagIt-Version: 1.0)
 |    (Tag-File-Character-Encoding: UTF-8)
+|
+|── manifest-sha512.txt
+|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif )
+|
+|    fetch.txt
+|     (https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/masterfiles/du2025-0001_0001.tif
+|         216951362 data/du2025-0001/masterfiles/du2025-0001_0001.tif                     )
+|                               
+|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0002.tif)
+|         219868123 data/du2025-0002/masterfiles/du2025-0001_0002.tif                     )
+|    ...
+
+What follows is an indication of how to continue with the above.
+
 |── data
 |       \── du2025-0001/masterfiles                # Archival master images (preservation)
 │           ├── du2025-0001_0001.tif
@@ -54,6 +64,11 @@ b2n88mp9vs7k/
 |       \── du2025-0001/du2025-0001.txt            # Full-book OCR (concatenated plaintext)
 |       \── du2025-0001/du2025-0001.struct.txt     # Logical structure (e.g., TOC, reading order)
 |       \── du2025-0001/manifest.json              # IIIF Presentation 3.0 manifest
+
+Figure out if and how to use the following.
+
+|   bag-info.txt
+
 #+end_example
 
 Here is a previously produced bag for a deposit for one of our digital collections which has not yet been moved into the OCFL file hierarchy in the LDR:
