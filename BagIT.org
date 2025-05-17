@@ -34,7 +34,7 @@ b2n88mp9vs7k/
 |    (49afbd86a1ca9f34b677a3f09655123a data/du2025-0001/masterfiles/du2025-0001_0002.tif  )
 |       
 |    fetch.txt                        
-|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0002.tif  )
+|     (https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/masterfiles/du2025-0001_0002.tif )
 |         219868123 data/du2025-0002/masterfiles/du2025-0001_0002.tif                     )
 |    ...
 
