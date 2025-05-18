@@ -27,24 +27,23 @@ We need to work out the organization of our own bags, for example, and with refe
 #+begin_example
 b2n88mp9vs7k/
 |── bagit.txt                                                                             
-|    (BagIt-Version: 1.0                                                                  )
-|    (Tag-File-Character-Encoding: UTF-8                                                  )
+|    (BagIt-Version: 1.0)
+|    (Tag-File-Character-Encoding: UTF-8)
 |
 |── manifest-sha512.txt
-|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif  )
-|
-|    fetch.txt
+|    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif)
+|── manifest-sha512.txt
+|    (49afbd86a1ca9f34b677a3f09655123a data/du2025-0001/masterfiles/du2025-0001_0002.tif)
+|  
+|── fetch.txt
 |     (https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/masterfiles/du2025-0001_0001.tif
-|         216951362 data/du2025-0001/masterfiles/du2025-0001_0001.tif                     )
-|── manifest-sha512.txt
-|    (49afbd86a1ca9f34b677a3f09655123a data/du2025-0001/masterfiles/du2025-0001_0002.tif  )
-|       
-|    fetch.txt                        
-|     (https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/masterfiles/du2025-0001_0002.tif )
-|         219868123 data/du2025-0002/masterfiles/du2025-0001_0002.tif                     )
+|         216951362 data/du2025-0001/masterfiles/du2025-0001_0001.tif)       
+|── fetch.txt                        
+|     (https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/masterfiles/du2025-0001_0002.tif)
+|         219868123 data/du2025-0002/masterfiles/du2025-0001_0002.tif)
 |    ...
 
-What follows is an indication of how to continue with the above.
+What follows is an indication of how to fill out the above.
 
 |── data
 |       \── du2025-0001/masterfiles                # Archival master images (preservation)
@@ -77,7 +76,8 @@ What follows is an indication of how to continue with the above.
 Figure out if and how to use the following.
 
 |   bag-info.txt
-
+|    (Source-organization: University of Chicago Library, Digitization Unit)
+|    (Bag-date: 2025-08-15)
 #+end_example
 
 Here is a previously produced bag for a deposit for one of our digital collections which has not yet been moved into the OCFL file hierarchy in the LDR:
