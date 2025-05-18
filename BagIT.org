@@ -24,14 +24,10 @@ Note also:
 
 This suggests the following workflow. Bags for the Digital Library Development Center (DLDC) and the OCHRE Data Service (ODS) will point to digital masterfiles and derivative images (in the case of image-based collections) in the Digitization Unit's staging area, as well as descriptive, technical, and rights metadata, and OCR files where applicable, from which the DLDC and ODS can take what they need; in the case of the DLDC this will be everything, since everything needs to be deposited in the Library Digital Repository (LDR).
 
-Our bags might look like this; see, for example, [[http://www.ietf.org/internet-drafts/draft-kunze-bagit-04.txt][The BagIt File Packaging Format (V0.96)]].
+Our bags might look like this; see, for example, [[https://www.ietf.org/archive/id/draft-kunze-bagit-04.html][The BagIt File Packaging Format (V0.96)]].
 
 #+begin_example
 b2n88mp9vs7k/
-|── bagit.txt                                                                             
-|    (BagIt-Version: 1.0)
-|    (Tag-File-Character-Encoding: UTF-8)
-|
 |── manifest-sha512.txt
 |    (49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif)
 |    (49afbd86a1ca9f34b677a3f09655123a data/du2025-0001/masterfiles/du2025-0001_0002.tif)
@@ -76,6 +72,10 @@ What follows is an indication of how to fill out the above.
 |── bag-info.txt
 |    (Source-organization: University of Chicago Library, Digitization Unit)
 |    (Bag-date: 2025-08-15)
+|
+|── bagit.txt                                                                             
+|    (BagIt-Version: 1.0)
+|    (Tag-File-Character-Encoding: UTF-8)
 #+end_example
 
 Here is a previously produced bag for a deposit for one of our digital collections which has not yet been moved into the OCFL file hierarchy in the LDR:
