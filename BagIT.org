@@ -54,11 +54,11 @@ What follows is an indication of how to fill out the above.
 │           ├── du2025-0001_0001_thumb.jpg           (ODS Request)
 │           ├── du2025-0001_0002_thumb.jpg
 │           └── ...
-|       \── du2025-0001/ALTO                       # ALTO XML files (structured OCR per page)                  
+|       \── du2025-0001/ALTO                       # ALTO XML files (structured OCR per page)     
 │           ├── du2025-0001_0001.xml
 │           ├── du2025-0001_0002.xml
 │           └── ...
-|       \── du2025-0001/txt/                       # Plaintext OCR output (1 file per page, 
+|       \── du2025-0001/txt/                       # Plaintext OCR output (1 file per page,
 │           ├── du2025-0001_0001.txt                 for individual per page downloads)
 │           ├── du2025-0001_0002.txt
 │           └── ...
