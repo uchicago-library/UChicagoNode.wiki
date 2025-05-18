@@ -72,10 +72,8 @@ What follows is an indication of how to fill out the above.
 |       \── du2025-0001/du2025-0001.txt            # Full-book OCR (concatenated plaintext)
 |       \── du2025-0001/du2025-0001.struct.txt     # Logical structure (e.g., TOC, reading order)
 |       \── du2025-0001/manifest.json              # IIIF Presentation 3.0 manifest
-
-Figure out if and how to use the following.
-
-|   bag-info.txt
+|
+|── bag-info.txt
 |    (Source-organization: University of Chicago Library, Digitization Unit)
 |    (Bag-date: 2025-08-15)
 #+end_example
