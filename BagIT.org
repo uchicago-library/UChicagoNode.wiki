@@ -71,7 +71,7 @@ What follows is an indication of how to fill out the above.
 
 |── bag-info.txt
 |    (Source-organization: University of Chicago Library, Digitization Unit)
-|    (Bag-date: 2025-08-15)
+|    (Bagging-date: 2025-08-15)
 |
 |── bagit.txt                                                                             
 |    (BagIt-Version: 1.0)
