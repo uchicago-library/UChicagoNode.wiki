@@ -34,51 +34,51 @@ b2n88mp9vs7k/
 |    ...
 |  
 |── fetch.txt
-|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/masterfiles/du2025-0001_0001.tif
-|         216951362 data/du2025-0001/masterfiles/du2025-0001_0001.tif)                            
-|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/masterfiles/du2025-0001_0002.tif
-|         219868123 data/du2025-0002/masterfiles/du2025-0001_0002.tif
+|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0001a.tif
+|         216951362 data/du2025-0001/archival/du2025-0001_0001a.tif)                            
+|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0002a.tif
+|         219868123 data/du2025-0002/archival/du2025-0001_0002a.tif
 |    ...
 |
 |── media-type.txt
-|    image/tiff data/du2025-0001/masterfiles/du2025-0001_0001.tif
-|    image/tiff data/du2025-0001/masterfiles/du2025-0001_0002.tif
+|    image/tiff data/du2025-0001/archival/du2025-0001_0001a.tif
+|    image/tiff data/du2025-0001/archival/du2025-0001_0002a.tif
 |    ...
 
 What follows is an indication of how to fill out the above.
 
 |── data
 |    \── du2025-0001/
-|        \── archival                   # Archival master images (preservation)
-│            ├── du2025-0001_0001.tif
-│            ├── du2025-0001_0002.tif
+|        \── archival                     # Archival master images
+│            ├── du2025-0001_0001a.tif
+│            ├── du2025-0001_0002a.tif
 │            └── ...
-├         \── production/                   # Production TIFFs 
-│            ├── du2025-0001_0001.tif
-│            ├── du2025-0001_0002.tif
+├         \── production/                 # Production TIFF images
+│            ├── du2025-0001_0001p.tif
+│            ├── du2025-0001_0002p.tif
 │            └── ...
-|         \── du2025-0001/JPEGs                      # Access images (ODS Request)
+|         \── derivatives                 # Access PEG images (ODS Request)
 │            ├── du2025-0001_0001.jpg
 │            ├── du2025-0001_0002.jpg
 │            └── ...
-|         \── du2025-0001/thumbnails                 # Thumbnail images (typically small JPEGs or PNGs)
-│            ├── du2025-0001_0001_thumb.jpg           (ODS Request)
-│            ├── du2025-0001_0002_thumb.jpg
+|         \── thumbnails                  # Thumbnail images (typically small JPEGs or PNGs)
+│            ├── du2025-0001_0001t.jpg           
+│            ├── du2025-0001_0002t.jpg
 │            └── ...
-|          \── du2025-0001/ALTO                       # ALTO XML files (structured OCR per page)     
+|          \── ALTO                       # ALTO XML files (structured OCR per page)     
 │            ├── du2025-0001_0001.xml
 │            ├── du2025-0001_0002.xml
 │            └── ...
-|          \── du2025-0001/txt/                       # Plaintext OCR output (1 file per page,
-│            ├── du2025-0001_0001.txt                 for individual per page downloads)
+|          \── TEXT                       # Plaintext OCR output (1 file per page, for individual per page downloads)
+│            ├── du2025-0001_0001.txt                 
 │            ├── du2025-0001_0002.txt
 │            └── ...
-|          \── du2025-0001/du2025-0001.mets.xml       # METS file (preservation metadata)
-|          \── du2025-0001/du2025-0001.pdf            # Multi-page access PDF, structured
-|          \── du2025-0001/du2025-0001.dc.xml         # Dublin Core metadata
-|          \── du2025-0001/du2025-0001.txt            # Full-book OCR (concatenated plaintext)
-|          \── du2025-0001/du2025-0001.struct.txt     # Logical structure (e.g., TOC, reading order)
-|          \── du2025-0001/manifest.json              # IIIF Presentation 3.0 manifest
+|          \── du2025-0001.mets.xml       # METS file (preservation metadata)
+|          \── du2025-0001.pdf            # Multi-page access PDF, structured
+|          \── du2025-0001.dc.xml         # Dublin Core metadata
+|          \── du2025-0001.txt            # Full-book OCR (concatenated plaintext)
+|          \── du2025-0001.struct.txt     # Logical structure (e.g., TOC, reading order)
+|          \── du2025-0001.manifest.json  # IIIF Presentation 3.0 manifest
 
 |── bag-info.txt
 |    (Source-organization: University of Chicago Library, Digitization Unit)
