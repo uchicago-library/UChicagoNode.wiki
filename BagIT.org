@@ -29,8 +29,8 @@ Our bags might look like this; see, for example, [[https://digitalpreservation.g
 #+begin_example
 b2n88mp9vs7k/
 |── manifest-sha512.txt
-|    49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/masterfiles/du2025-0001_0001.tif
-|    49afbd86a1ca9f34b677a3f09655123a data/du2025-0001/masterfiles/du2025-0001_0002.tif
+|    49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/archival/du2025-0001_0001a.tif
+|    49afbd86a1ca9f34b677a3f09655123a data/du2025-0001/archival/du2025-0001_0002a.tif
 |    ...
 |  
 |── fetch.txt
@@ -50,15 +50,15 @@ b2n88mp9vs7k/
 │            ├── du2025-0001_0001a.tif
 │            ├── du2025-0001_0002a.tif
 │            └── ...
-|         |── production/                 # Production TIFF images
+|         |── production                  # Production TIFF images
 │            ├── du2025-0001_0001p.tif
 │            ├── du2025-0001_0002p.tif
 │            └── ...
-|         |── derivatives                 # Access PEG images (ODS Request)
+|         |── access                      # Access PEG images (ODS Request)
 │            ├── du2025-0001_0001.jpg
 │            ├── du2025-0001_0002.jpg
 │            └── ...
-|         |── thumbnails                  # Thumbnail images (typically small JPEGs or PNGs)
+|         |── thumbnail                   # Thumbnail images (typically small JPEGs or PNGs)
 │            ├── du2025-0001_0001t.jpg           
 │            ├── du2025-0001_0002t.jpg
 │            └── ...
