@@ -44,29 +44,29 @@ b2n88mp9vs7k/
 |    image/tiff data/du2025-0001/archival/du2025-0001_0001a.tif
 |    image/tiff data/du2025-0001/archival/du2025-0001_0002a.tif
 |    ...
-|── data
-|    |── du2025-0001/
-|        |── archival                     # Archival master images
+\── data/
+|    \── du2025-0001/
+|        \── archival/                    # Archival master images
 │            ├── du2025-0001_0001a.tif
 │            ├── du2025-0001_0002a.tif
 │            └── ...
-|         |── production                  # Production TIFF images
+|         \── production/                 # Production TIFF images
 │            ├── du2025-0001_0001p.tif
 │            ├── du2025-0001_0002p.tif
 │            └── ...
-|         |── access                      # Access PEG images (ODS Request)
+|         \── access/                     # Access PEG images (ODS Request)
 │            ├── du2025-0001_0001.jpg
 │            ├── du2025-0001_0002.jpg
 │            └── ...
-|         |── thumbnail                   # Thumbnail images (typically small JPEGs or PNGs)
+|         \── thumbnails/                 # Thumbnail images (typically small JPEGs or PNGs)
 │            ├── du2025-0001_0001t.jpg           
 │            ├── du2025-0001_0002t.jpg
 │            └── ...
-|          |── ALTO                       # ALTO XML files (structured OCR per page)     
+|          \── ALTO\                      # ALTO XML files (structured OCR per page)     
 │            ├── du2025-0001_0001.xml
 │            ├── du2025-0001_0002.xml
 │            └── ...
-|          |── TEXT                       # Plaintext OCR output (1 file per page, for individual per page downloads)
+|          \── text/                      # Plaintext OCR output (1 file per page, for individual per page downloads)
 │            ├── du2025-0001_0001.txt                 
 │            ├── du2025-0001_0002.txt
 │            └── ...
