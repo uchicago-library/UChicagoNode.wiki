@@ -54,9 +54,7 @@ In addition to _uchicago:inCollection "http://lib.uchicago.edu/node"_, which loc
 
 + uchicago:inCollection "http://lib.uchicago.edu/node"
 + uchicago:inCollection "http://lib.uchicago.edu/mlc"
-+ uchicago:inCollection "http://lib.uchicago.edu/cailla"
-+ uchicago:inCollection "http://lib.uchicago.edu/mcmca"
-+ uchicago:inCollection "http://lib.uchicago.edu/ola"
++ uchicago:inCollection "http://lib.uchicago.edu/cailla" OR "http://lib.uchicago.edu/mcmca" OR "http://lib.uchicago.edu/ola"
 
 The following is an example of an ore:Aggregation.
 
@@ -69,7 +67,7 @@ edm:isShownBy <b20x2w73r321/file.wav> ;
 edm:object "https://www.lib.uchicago.edu/dl/images/audio.jpg" ;[1]                                                                        
 edm:provider "University of Chicago Library" ;                                                                                        
 edm:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;[2]                                                                      
-uchicago:inCollection "http://lib.uchicago.edu/node", "http://lib.uchicago.edu/mlc, "http://lib.uchicago.edu/cailla, http://lib.uchicago.edu/mcmca, http://lib.uchicago.edu/ola" ;                                                                               
+uchicago:inCollection "http://lib.uchicago.edu/node", "http://lib.uchicago.edu/mlc", "http://lib.uchicago.edu/ola" ;                                       
 ore:isDescribedBy <b9m865s34c01/rem> ;                                                                                                
 a ore:Aggregation .
 #+END_SRC
