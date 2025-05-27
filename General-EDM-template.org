@@ -48,14 +48,14 @@ By convention, we indicate edm:isShownAt by the URL of the mapping ARK identifie
 
 Local usage also specifies the following:
 
-+ uchicago:collection [ "http://lib.uchicago.edu/mlc" | "cailla" | "dma" | "mcmca" | "http://lib.uchicago.edu/chopin" | ... ]
++ uchicago:inCollection [ "http://lib.uchicago.edu/mlc" | "cailla" | "dma" | "mcmca" | "http://lib.uchicago.edu/chopin" | ... ]
 
-The element uchicago:collection is required for UChicagoNode in order to distinguish among collections /in addition to/ the named graph into which the RDF triples are loaded. A named graph may be thought of as the label on an envelope or a box into which we put the triples. If we remove the triples from the envelope or the box, we do not know to which collection the triples belong. Therefore, we need to label them. In general, uchicago:collection will mimic the named graph. So, for example, triples which will be loaded into the named graph http://lib.uchicago.edu/mlc for the Mesoamerican Languages Collection will include the element uchicago:collection "http://lib.uchicago.edu/mlc". However, in the particular case of the Mesoamerican Languages Collection (MLC), one will also need to distinguish the source of the metadata, whether CAILLA, DMA, or MCMCA, hence some of the examples of uchicago:collection element values in the above. In the case of MLC, the uchicago:collection element will repeat, for example:
+The element uchicago:inCollection is required for UChicagoNode in order to distinguish among collections /in addition to/ the named graph into which the RDF triples are loaded. A named graph may be thought of as the label on an envelope or a box into which we put the triples. If we remove the triples from the envelope or the box, we do not know to which collection the triples belong. Therefore, we need to label them. In general, uchicago:inCollection will mimic the named graph. So, for example, triples which will be loaded into the named graph http://lib.uchicago.edu/mlc for the Mesoamerican Languages Collection will include the element uchicago:inCollection "http://lib.uchicago.edu/mlc". However, in the particular case of the Mesoamerican Languages Collection (MLC), one will also need to distinguish the source of the metadata, whether CAILLA, DMA, or MCMCA, hence some of the examples of uchicago:inCollection element values in the above. In the case of MLC, the uchicago:inCollection element will repeat, for example:
 
-+ uchicago:collection "http://lib.uchicago.edu/mlc"
-+ uchicago:collection "cailla"
++ uchicago:inCollection "http://lib.uchicago.edu/mlc"
++ uchicago:inCollection "cailla"
 
-uchicago:collection is one of the XPath query functions; no other standard seems to define an element for collection in the sense in which it is being used here. Since documents may belong to more than one uchicago:collection, applying uchicago:collection more than once to an ore:Aggregation in UChicagoNode is not anomalous.
+uchicago:inCollection is one of the XPath query functions; no other standard seems to define an element for collection in the sense in which it is being used here. Since documents may belong to more than one uchicago:inCollection, applying uchicago:inCollection more than once to an ore:Aggregation in UChicagoNode is not anomalous.
 
 The following is an example of an ore:Aggregation.
 
@@ -68,7 +68,7 @@ edm:isShownBy <b20x2w73r321/file.wav> ;
 edm:object "https://www.lib.uchicago.edu/dl/images/audio.jpg" ;[1]                                                                        
 edm:provider "University of Chicago Library" ;                                                                                        
 edm:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;[2]                                                                      
-uchicago:collection "http://lib.uchicago.edu/mlc", "cailla" ;                                                                               
+uchicago:inCollection "http://lib.uchicago.edu/mlc", "cailla" ;                                                                               
 ore:isDescribedBy <b9m865s34c01/rem> ;                                                                                                
 a ore:Aggregation .
 #+END_SRC
