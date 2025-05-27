@@ -44,7 +44,7 @@ The following are mandatory Europeana elements for the ore:Aggregation.
 
 + *edm:rights*
 
-By convention, we indicate edm:isShownAt by the URL of the mapping ARK identifier (for this terminology, see [[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy][[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy]]), and edm:isShownBy by appending ``/file.tif'', ``/file.wav'', etc. to the mapping ARK identifier if the file is going to be retrieved from the OCFL disk hierarchy; otherwise, it should have its own mapping ARK identifier, e.g., if it is going to be served by an external system such as Panopto. 
+By convention, we indicate edm:isShownAt by the URL of the mapping ARK identifier (for this terminology, see [[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy][https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#name-ark-anatomy]]), and edm:isShownBy by appending ``/file.tif'', ``/file.wav'', etc. to the mapping ARK identifier if the file is going to be retrieved from the OCFL disk hierarchy; otherwise, it should have its own mapping ARK identifier, e.g., if it is going to be served by an external system such as Panopto. 
 
 Local usage also specifies the following:
 
