@@ -48,13 +48,13 @@ By convention, we indicate edm:isShownAt by the URL of the mapping ARK identifie
 
 Local usage specifies the following:
 
-+ _uchicago:inCollection "http://lib.uchicago.edu/node"_
+: uchicago:inCollection <http://lib.uchicago.edu/node>
 
-In addition to _uchicago:inCollection "http://lib.uchicago.edu/node"_, which local usage requires for the edm:ProvidedCHO, one or more additional uchicago:inCollection predicates should be specified, for example, "http://lib.uchicago.edu/chopin" in the case of Chopin Early Editions. In the case of the Mesoamerican Languages Collection, triples will include "http://lib.uchicago.edu/mlc". However, in this case one will also want to distinguish the source of the metadata, whether CAILLA, MCMCA, or OLA. In the case of MLC, the result will be as follows:
+In addition to uchicago:inCollection =<http://lib.uchicago.edu/node>=, which local usage requires for the edm:ProvidedCHO, one or more additional uchicago:inCollection predicates should be specified, for example, =<http://lib.uchicago.edu/chopin>= in the case of Chopin Early Editions. In the case of the Mesoamerican Languages Collection, triples will include =<http://lib.uchicago.edu/mlc>=. However, in this case one will also want to distinguish the source of the metadata, whether CAILLA, MCMCA, or OLA. In this case, then, the result will be as follows:
 
-+ uchicago:inCollection "http://lib.uchicago.edu/node"
-+ uchicago:inCollection "http://lib.uchicago.edu/mlc"
-+ uchicago:inCollection "http://lib.uchicago.edu/cailla" OR "http://lib.uchicago.edu/mcmca" OR "http://lib.uchicago.edu/ola"
+: uchicago:inCollection <http://lib.uchicago.edu/node>
+: uchicago:inCollection <http://lib.uchicago.edu/mlc>
+: uchicago:inCollection <http://lib.uchicago.edu/cailla> OR <http://lib.uchicago.edu/mcmca> OR <http://lib.uchicago.edu/ola>
 
 The following is an example of an ore:Aggregation.
 
@@ -67,7 +67,7 @@ edm:isShownBy <b20x2w73r321/file.wav> ;
 edm:object "https://www.lib.uchicago.edu/dl/images/audio.jpg" ;[1]                                                                        
 edm:provider "University of Chicago Library" ;                                                                                        
 edm:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;[2]                                                                      
-uchicago:inCollection "http://lib.uchicago.edu/node", "http://lib.uchicago.edu/mlc", "http://lib.uchicago.edu/ola" ;                                       
+uchicago:inCollection <http://lib.uchicago.edu/node>, <http://lib.uchicago.edu/mlc>, <http://lib.uchicago.edu/ola> ;                                       
 ore:isDescribedBy <b9m865s34c01/rem> ;                                                                                                
 a ore:Aggregation .
 #+END_SRC
