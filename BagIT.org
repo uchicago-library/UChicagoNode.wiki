@@ -44,6 +44,7 @@ b2n88mp9vs7k/
 |    image/tiff data/du2025-0001/archival/du2025-0001_0001a.tif
 |    image/tiff data/du2025-0001/archival/du2025-0001_0002a.tif
 |    ...
+|
 \── data/
 |    \── du2025-0001/
 |        \── archival/                    # Archival master images
@@ -51,8 +52,8 @@ b2n88mp9vs7k/
 │            ├── du2025-0001_0002a.tif
 │            └── ...
 |         \── production/                 # Production TIFF images
-│            ├── du2025-0001_0001p.tif
-│            ├── du2025-0001_0002p.tif
+│            ├── du2025-0001_0001.tif
+│            ├── du2025-0001_0002.tif
 │            └── ...
 |         \── access/                     # Access PEG images (ODS Request)
 │            ├── du2025-0001_0001.jpg
