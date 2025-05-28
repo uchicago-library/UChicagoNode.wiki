@@ -34,32 +34,32 @@ b2n88mp9vs7k/
 |    ...
 |  
 |── fetch.txt
-|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0001a.tif
-|         216951362 data/du2025-0001/archival/du2025-0001_0001a.tif)                            
-|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0002a.tif
-|         219868123 data/du2025-0002/archival/du2025-0001_0002a.tif
+|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0001.tif
+|         216951362 data/du2025-0001/archival/du2025-0001_0001.tif)                            
+|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0002.tif
+|         219868123 data/du2025-0002/archival/du2025-0001_0002.tif
 |    ...
 |
 |── media-type.txt
-|    image/tiff data/du2025-0001/archival/du2025-0001_0001a.tif
-|    image/tiff data/du2025-0001/archival/du2025-0001_0002a.tif
+|    image/tiff data/du2025-0001/archival/du2025-0001_0001.tif
+|    image/tiff data/du2025-0001/archival/du2025-0001_0002.tif
 |    ...
 |
 \── data/
 |    \── du2025-0001/
-|        \── archival/                    # Archival master images
-│            ├── du2025-0001_0001a.tif
-│            ├── du2025-0001_0002a.tif
-│            └── ...
-|         \── production/                 # Production TIFF images
+|        \── archival/                    # Archival copies
 │            ├── du2025-0001_0001.tif
 │            ├── du2025-0001_0002.tif
 │            └── ...
-|         \── access/                     # Access PEG images (ODS Request)
+|         \── production/                 # Production copies
+│            ├── du2025-0001_0001.jp2
+│            ├── du2025-0001_0002.jp2
+│            └── ...
+|         \── access/                     # Access copies 
 │            ├── du2025-0001_0001.jpg
 │            ├── du2025-0001_0002.jpg
 │            └── ...
-|         \── thumbnails/                 # Thumbnail images (typically small JPEGs or PNGs)
+|         \── thumbnails/                 # Thumbnail images
 │            ├── du2025-0001_0001t.jpg           
 │            ├── du2025-0001_0002t.jpg
 │            └── ...
