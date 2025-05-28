@@ -53,7 +53,7 @@ b2n88mp9vs7k/
 │            └── ...
 |         \── production/                 # Production copies
 │            ├── du2025-0001_0001.jp(g)2
-│            ├── du2025-0001_0002.jp)g)2
+│            ├── du2025-0001_0002.jp(g)2
 │            └── ...
 |         \── access/                     # Access copies 
 │            ├── du2025-0001_0001.jpg
