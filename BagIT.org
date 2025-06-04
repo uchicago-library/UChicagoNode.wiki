@@ -24,7 +24,7 @@ Note also:
 
 This suggests the following workflow. Bags for the Digital Library Development Center (DLDC) and the OCHRE Data Service (ODS) will point to digital masterfiles and derivative images (in the case of image-based collections) in the Digitization Unit's staging area, as well as descriptive, technical, and rights metadata, and OCR files where applicable, from which the DLDC and ODS can take what they need; in the case of the DLDC this will be everything, since everything needs to be deposited in the Library Digital Repository (LDR).
 
-Our bags might look like this; see, for example, [[https://digitalpreservation.gov/documents/bagitspec.pdf][The BagIt File Packaging Format (V0.97)]].
+Our bags might look like this.
 
 #+begin_example
 b2n88mp9vs7k/
