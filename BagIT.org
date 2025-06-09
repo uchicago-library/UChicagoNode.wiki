@@ -45,38 +45,38 @@ b2n88mp9vs7k/
 |    image/tiff data/du2025-0001/archival/du2025-0001_0002.tif
 |    ...
 |
-\── data/
-|    \── du2025-0001/
-|        \── archival/                    # Archival copies
-│            ├── du2025-0001_0001.tif
-│            ├── du2025-0001_0002.tif
-│            └── ...
-|         \── production/                 # Production copies
-│            ├── du2025-0001_0001.jp(g)2
-│            ├── du2025-0001_0002.jp(g)2
-│            └── ...
-|         \── access/                     # Access copies 
-│            ├── du2025-0001_0001.jpg
-│            ├── du2025-0001_0002.jpg
-│            └── ...
-|         \── thumbnails/                 # Thumbnail images
-│            ├── du2025-0001_0001t.jpg           
-│            ├── du2025-0001_0002t.jpg
-│            └── ...
-|          \── ALTO\                      # ALTO XML files (structured OCR per page)     
-│            ├── du2025-0001_0001.xml
-│            ├── du2025-0001_0002.xml
-│            └── ...
-|          \── text/                      # Plaintext OCR output (1 file per page, for individual per page downloads)
-│            ├── du2025-0001_0001.txt                 
-│            ├── du2025-0001_0002.txt
-│            └── ...
-|          |── du2025-0001.mets.xml       # METS file (preservation metadata)
-|          |── du2025-0001.pdf            # Multi-page access PDF, structured
-|          |── du2025-0001.dc.xml         # Dublin Core metadata
-|          |── du2025-0001.txt            # Full-book OCR (concatenated plaintext)
-|          |── du2025-0001.struct.txt     # Logical structure (e.g., TOC, reading order)
-|          |── du2025-0001.manifest.json  # IIIF Presentation 3.0 manifest
+data/
+└── pres2025-0001/
+    ├── preservation/         # Preservation files (TIFF)
+    │   ├── pres2025-0001_0001.pf.tif
+    │   ├── pres2025-0001_0002.pf.tif
+    │   └── ...
+    ├── viewer/               # Viewer Access Files (TIFF or JP2)
+    │   ├── pres2025-0001_0001.vaf.jp2
+    │   ├── pres2025-0001_0002.vaf.jp2
+    │   └── ...
+    ├── access/               # Access Copies JPEGs for ODS
+    │   ├── pres2025-0001_0001.ac.jpg
+    │   ├── pres2025-0001_0002.ac.jpg
+    │   └── ...
+    ├── thumbnails/           # Thumbnails
+    │   ├── pres2025-0001_0001.t.jpg
+    │   ├── pres2025-0001_0002.t.jpg
+    │   └── ...
+    ├── alto/                 # ALTO XML (Analyzed Layout and Text Object)
+    │   ├── pres2025-0001_0001.xml
+    │   ├── pres2025-0001_0002.xml
+    │   └── ...
+    ├── text/                 # Plaintext OCR (per-page)
+    │   ├── pres2025-0001_0001.txt
+    │   ├── pres2025-0001_0002.txt
+    │   └── ...
+    ├── pres2025-0001.mets.xml          # METS file (preservation metadata)
+    ├── pres2025-0001.dc.xml            # Dublin Core metadata
+    ├── pres2025-0001.struct.txt        # Logical structure (e.g., TOC, reading order)
+    ├── pres2025-0001.txt               # Full-book OCR
+    ├── pres2025-0001.pdf               # Access PDF
+    └── pres2025-0001.manifest.json     # IIIF Presentation 3.0          |── du2025-0001.manifest.json  # IIIF Presentation 3.0 manifest
 |
 |── bag-info.txt
 |    (Source-organization: University of Chicago Library, Digitization Unit)
