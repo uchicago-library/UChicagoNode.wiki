@@ -20,25 +20,8 @@ Note: Collections not needing customized interfaces will not need the creation o
 
 *Define Actions for Interface Elements*
 
-All actions on the interface (actions include searches, browses, and clicking on links for item or series pages) need to be identified. For each action, inputs and outputs should be indicated. For example:
-
-#+BEGIN_SRC
-getResultsByCreator
-input(s)
-                        dcterms:contributor
-                        OPTIONAL dcterms:creator
-output(s)
-                        dc:title
-                        dcterms:contributor
-                        OPTIONAL dcterms:creator
-                        dc:language
-                        dcterms:spatial
-                        dc:date
-                        bf:content
-                        dcterms:accessRights
-#+END_SRC
-
-Note: Collections not needing customized interfaces will not need the creation of action definitions. The specification above is written in terms of SPARQL queries, which are not being used for the public interface, but can serve conceptually.
+All actions on the interface (actions include searches, browses, and clicking on links for item or series pages) need to be identified. 
+Collections not needing customized interfaces will not need the creation of action definitions. They will use the core definitions.
 
 *Code the Interface*
 
