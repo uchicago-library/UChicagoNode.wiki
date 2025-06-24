@@ -7,7 +7,7 @@ This document outlines the workflow between the OCHRE Data Service and the Digit
                                              X
                                             / \
                                            /   \
-               (DU) [Metadata Specialist] ?     O Digital Preservation Specialist (DU)
+       (Technical Services) Thomas Dousa  O     O Digital Preservation Specialist (DU)
                                          /       \
                                         /         \
             (ODS) Migration Specialist O           O Digital Repository Manager (DLDC)
