@@ -29,20 +29,20 @@ Our bags might look like this.
 #+begin_example
 b2n88mp9vs7k/
 |── manifest-sha512.txt
-|    49afbd86a1ca9f34b677a3f09655eae9 data/du2025-0001/archival/du2025-0001_0001a.tif
-|    49afbd86a1ca9f34b677a3f09655123a data/du2025-0001/archival/du2025-0001_0002a.tif
+|    49afbd86a1ca9f34b677a3f09655eae9 data/pres2025-0001/preservation/pres2025-0001_0001.pf.tif
+|    49afbd86a1ca9f34b677a3f09655123a data/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
 |    ...
 |  
 |── fetch.txt
-|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0001.tif
-|         216951362 data/du2025-0001/archival/du2025-0001_0001.tif)                            
-|    https://s4.lib.uchicago.edu/pres-xfer/du2025-0001/archival/du2025-0001_0002.tif
-|         219868123 data/du2025-0002/archival/du2025-0001_0002.tif
+|    https://s4.lib.uchicago.edu/pres-xfer/pres2025-0001/preservation/pres2025-0001_0001.pf.tif
+|         216951362 data/pres2025-0001/preservation/pres2025-0001_0001.pf.tif                           
+|    https://s4.lib.uchicago.edu/pres-xfer/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
+|         219868123 data/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
 |    ...
 |
 |── media-type.txt
-|    image/tiff data/du2025-0001/archival/du2025-0001_0001.tif
-|    image/tiff data/du2025-0001/archival/du2025-0001_0002.tif
+|    image/tiff data/pres2025-0001/preservation/pres2025-0001_0001.pf.tif
+|    image/tiff data/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
 |    ...
 |
 data/
