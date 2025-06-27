@@ -6,6 +6,7 @@ Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/inde
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Current-Collections-List][Current Collections List]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Original-Collections-List][Original Collections List]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Overview][UChicagoNode Overview]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Architecture2026][UChicagoNode Architecture 2026]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]
 
 * Workflow
