@@ -4,7 +4,7 @@ ISAC: (B2C) Crosswalk simple Dublin Core to denormalized semi-structured metadat
 
 EAD: (B2C) Crosswalk EAD-encoded finding aids to denormalized semi-structured metadata and (B2B) EDM RDF triples (XML).
 
-B2B /must/ deliver simple Dublin Core (stipulated in OAI-PMH). This can be derived from EDM RDF, which includes simple Dublin Core. It /may/ also deliver EDM RDF as XML (stipulated in the grant proposal for digital collections).
+B2B /must/ deliver simple Dublin Core (stipulated by OAI-PMH). This can be derived from EDM RDF, which includes simple Dublin Core. B2B /may/ also deliver EDM RDF as XML (stipulated in the grant proposal for originally envisioned digital collections).
 
 
 
