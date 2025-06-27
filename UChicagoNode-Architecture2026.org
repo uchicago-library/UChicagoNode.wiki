@@ -1,1 +1,11 @@
+OCHRE. (B2C) Export OCHRE metadata as denormalized semi-structured metadata (XML) and (B2B) EDM RDF triples (XML).
+
+ISAC: (B2C) Crosswalk simple Dublin Core to denormalized semi-structured metadata. (B2B) Leave as simple Dublin Core.
+
+EAD: (B2C) Crosswalk EAD-encoded finding aids to denormalized semi-structured metadata and (B2B) EDM RDF triples (XML).
+
+B2B /must/ deliver simple Dublin Core (stipulated in OAI-PMH). This can be derived from EDM RDF, which includes simple Dublin Core. It /may/ also deliver EDM RDF as XML (stipulated in the grant proposal for digital collections).
+
+
+
 [[https://www2.lib.uchicago.edu/~chas/xfer/MickeyMouse.png][https://github.com/uchicago-library/UChicagoNode/blob/main/architecture2026.jpg]]
