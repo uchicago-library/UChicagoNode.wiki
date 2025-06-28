@@ -1,3 +1,5 @@
+Note: The technical jargon used in this document reflects prior conversations among the principals involved in Node architecture. It is used here for the sake of brevity.
+
 OCHRE 
 - B2C: Export OCHRE metadata as denormalized semi-structured XML metadata.
 - B2B: Export OCHRE metadata as EDM RDF XML triples.
