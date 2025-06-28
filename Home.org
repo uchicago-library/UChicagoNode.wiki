@@ -33,7 +33,7 @@ Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/inde
 
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/General-Metadata-Considerations][General Metadata Considerations]]
 + [[https://github.com/uchicago-library/UChicagoNode/blob/main/MARCtoTriples.tsv][MARC to DC Mapping]]
-+ [[https://github.com/uchicago-library/UChicagoNode/wiki/Loading-Metadata-into-MarkLogic][Loading Metadata into MarkLogic]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/Loading-Metadata-into-MarkLogic:-Some-OAI-PMH-Considerations][Loading Metadata into MarkLogic: Some OAI-PMH Considerations]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Rights-Statements][Europeana Rights Statements]]
 
 * OCHRE
