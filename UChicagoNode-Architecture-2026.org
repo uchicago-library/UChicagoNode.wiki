@@ -1,4 +1,4 @@
-Note: The technical jargon used in this document reflects prior conversations among the principals involved in Node architecture. It is used here for the sake of brevity.
+The technical jargon used in this document reflects prior conversations among the principals involved in Node architecture. It is used here for the sake of brevity.
 
 OCHRE 
 - B2C: Export OCHRE metadata as denormalized semi-structured XML metadata.
@@ -19,6 +19,6 @@ The EDM RDF triplestore will also serve as the database of record for materials 
 
 There will be three EAD workflows: (1) workflows from the University Archives; (2) workflows from Digital Special Collections; (3) workflows from the Digitization Unit for the digital masterfiles (edm:isShownBy) for digitized materials the access copies of which are pointed to (edm:isShownAt) by the EAD-encoded finding aids produced by the University Archives (1). These will have to be devised.
 
-Staffing is needed to write crosswalks for the EAD and ISAC workflows. Staffing will be needed to write crosswalks from any new metadata sources if existing crosswalks cannot be reused, because they present new forms of metadata.
+Staffing is needed to write crosswalks for the EAD and ISAC workflows. Staffing will be needed to write crosswalks from any new metadata sources if existing crosswalks cannot be reused because they present new forms of metadata.
 
 [[https://www2.lib.uchicago.edu/~chas/xfer/MickeyMouse.png][https://github.com/uchicago-library/UChicagoNode/blob/main/architecture2026.jpg]]
