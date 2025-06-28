@@ -1,4 +1,4 @@
-To support the University of Chicago Library's [[https://oai.lib.uchicago.edu/?verb=Identify][OAI-PMH provider]], metadata need to be loaded into MarkLogic as Europeana Data Model (EDM) triples. Because EDM is, in a manner of speaking, an application profile of RDF, and since the canonical expression of RDF is XML, we express EDM/RDF as XML "records" for the sake of efficiency: it is far more performant to retrieve EDM/RDF as XML from MarkLogic than to assemble what are effectively metadata records from RDF triples. Here is an example of an EDM/RDF record expressed as XML:
+To support the University of Chicago Library's [[https://oai.lib.uchicago.edu/?verb=Identify][OAI-PMH provider]], metadata need to be loaded into MarkLogic as Europeana Data Model (EDM) triples. Because EDM is, in a manner of speaking, an application profile of RDF, and since the canonical expression of RDF is XML, we may express EDM/RDF as XML "records" for the sake of efficiency: it is far more performant to retrieve EDM/RDF as XML from MarkLogic than to assemble what are effectively metadata records from RDF triples. Here is an example of an EDM/RDF record expressed as XML:
 
 #+BEGIN_SRC
 <?xml version="1.0" encoding="utf-8"?>
@@ -128,7 +128,13 @@ If it is asked to return results as EDM, a requirement for UChicagoNode, it will
         </record>
 #+END_SRC
 
-Sets in OAI-PMH correspond to collections (fn:collection in XQuery, or in the ordinary sense of "collection" as used in the Library), so we take care to load EDM/RDF into MarkLogic using all of the sets that apply. 
+Sets in OAI-PMH will be identified by the value of the uchicago:inCollection predicate in the ore:Aggregation. Values may include the following:
+
+#+BEGIN_SRC
+uchicago:inCollection <http://lib.uchicago.edu/node>
+uchicago:inCollection <http://lib.uchicago.edu/mlc>
+uchicago:inCollection <http://lib.uchicago.edu/cailla> OR <http://lib.uchicago.edu/mcmca> OR <http://lib.uchicago.edu/ola>
+#+END_SRC
 
 We also need to support SPARQL queries against the same data, so we load them also as RDF, either as RDF/XML or as Turtle. While the preceding supports GetRecord and ListRecords, the following supports ListIdentifiers:
 
