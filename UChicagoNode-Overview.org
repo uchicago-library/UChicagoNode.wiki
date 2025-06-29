@@ -1,3 +1,5 @@
+See [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Architecture-2026][UChicagoNode Architecture 2026]] for an updated diagram.
+
 [[https://www2.lib.uchicago.edu/~chas/xfer/MickeyMouse.png][https://github.com/uchicago-library/UChicagoNode/blob/main/node14.png]]
 
 OCLC: WorldCat Digital Collection Gateway (proposed). The diagram does not include the Online Publication Service (OPS), peer-reviewed digital volumes supported by potentially large datasets of images, GIS, or other data, nor the Library Digital Repository.
