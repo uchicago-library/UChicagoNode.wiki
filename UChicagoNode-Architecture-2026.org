@@ -21,4 +21,4 @@ There will be three EAD workflows: (1) metadata workflows from the University Ar
 
 Staffing is needed to write crosswalks for the EAD and ISAC workflows. Staffing will be needed to write crosswalks from any new metadata sources if existing crosswalks cannot be reused because they present new forms of metadata.
 
-[[https://www2.lib.uchicago.edu/~chas/xfer/MickeyMouse.png][https://github.com/uchicago-library/UChicagoNode/blob/main/architecture2026.jpg]]
+[[https://github.com/uchicago-library/UChicagoNode/blob/main/architecture2026.png]]
