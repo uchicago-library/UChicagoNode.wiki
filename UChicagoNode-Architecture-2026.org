@@ -17,7 +17,7 @@ B2B /may/ also deliver EDM RDF (as stipulated in the grant proposal for original
 
 The EDM RDF triplestore will also serve as the database of record for materials ingested into the Library Digital Repository. This will happen automatically for workflows into OCHRE. This will have to be devised for workflows from EAD. This is not of concern for workflows from ISAC.
 
-There will be three EAD workflows: (1) metadata workflows from the University Archives; (2) data and metadata workflows from Digital Special Collections; (3) data workflows from the Digitization Unit for the digital masterfiles (edm:isShownBy) for digitized materials the access copies of which are pointed to (edm:isShownAt) by the EAD-encoded finding aids produced by the University Archives (1). These will have to be devised.
+There will be three EAD workflows: (1) metadata workflows from the University Archives; (2) data and metadata workflows from Digital Special Collections; (3) data workflows from the Digitization Unit for the digital masterfiles (edm:isShownBy) for digitized materials the access copies of which are pointed to (edm:isShownAt) by the EAD-encoded finding aids produced by the University Archives (1). Metadata from (2) will be included in the existing EAD interface (see 1). These workflows will have to be devised.
 
 Staffing is needed to write crosswalks for the EAD and ISAC workflows. Staffing will be needed to write crosswalks from any new metadata sources if existing crosswalks cannot be reused because they present new forms of metadata.
 
