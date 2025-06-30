@@ -6,7 +6,6 @@ Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/inde
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Current-Collections-List][Current Collections List]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Original-Collections-List][Original Collections List]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Overview][UChicagoNode Overview]]
-+ *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Architecture-2026][UChicagoNode Architecture 2026]]*
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Milestones][UChicagoNode Milestones]]
 
 * Workflow
@@ -14,6 +13,7 @@ Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/inde
 + [[https://docs.google.com/document/d/1kICROUz6fii0Ixk18xUFctMPEUCNJa6GYkL4Ku-uJcM/edit?usp=sharing][Digital Collections Project Workflow (HIVE documentation)]]
 
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]*
++ *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Architecture-2026][UChicagoNode Architecture 2026]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Overview][UChicagoNode Workflow Overview]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt]]*
 
