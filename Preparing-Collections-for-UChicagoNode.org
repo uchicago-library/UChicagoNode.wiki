@@ -15,7 +15,7 @@ Before starting, see [[https://uchicago.app.box.com/file/1394471757312][Digital 
 | Digital Preservation Specialist | Generate information for WebResource RDF triples | Digitization Unit |
 | Digital Preservation Specialist | Create IIIF manifests if applicable | Digitization Unit |
 | Digital Preservation Specialist | Generate ARK identifiers for digitized materials (data) | Digitization Unit | 
-| Digital Preservation Specialist | Create Submission Information Packages (SIPs) from data and metadata for the OCHRE Data Service and the Digital Library Development Center| Digitization Unit |
+| Digital Preservation Specialist | Create Submission Information Packages (SIPs) using [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt]] from data and metadata for the OCHRE Data Service and the Digital Library Development Center| Digitization Unit |
 
 | Migration Specialist | Create table of ARK identifiers and URLs they point to | OCHRE Data Service |
 | Migration Specialist | Update ARK identifier table | OCHRE Data Service |
