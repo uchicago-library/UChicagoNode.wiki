@@ -2,7 +2,7 @@
 
 #+BEGIN_SRC
 =================
-By 2025-06-30
+First in line
 -----------------
 Guerrilla Television: Video
 Mapping Chicagoland: Maps (IIIF Map Viewer)
