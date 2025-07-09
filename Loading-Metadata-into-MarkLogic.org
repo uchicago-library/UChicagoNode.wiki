@@ -131,7 +131,7 @@ If it is asked to return results as EDM, a requirement for UChicagoNode, it will
 Sets in OAI-PMH will be identified by the value of the uchicago:inCollection predicate in the ore:Aggregation. Values may include the following:
 
 #+BEGIN_SRC
-uchicago:inCollection <http://lib.uchicago.edu/node>
+uchicago:inCollection <http://lib.uchicago.edu/uchicagonode>
 uchicago:inCollection <http://lib.uchicago.edu/mlc>
 uchicago:inCollection <http://lib.uchicago.edu/cailla> OR <http://lib.uchicago.edu/mcmca> OR <http://lib.uchicago.edu/ola>
 #+END_SRC
