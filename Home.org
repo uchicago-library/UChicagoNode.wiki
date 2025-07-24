@@ -15,6 +15,7 @@ Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/inde
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Architecture-2026][UChicagoNode Architecture 2026]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Overview][UChicagoNode Workflow Overview]]*
++ *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagNode-Workflow-Notes][UChicagoNode Workflow Notes]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt]]*
 
 * Linked Data
