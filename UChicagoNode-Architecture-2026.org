@@ -18,4 +18,4 @@ B2B /must/ deliver simple Dublin Core (as stipulated by OAI-PMH). This can be ex
 B2B /may/ also deliver EDM RDF (as stipulated in the grant proposal for originally envisioned digital collections).
 
 
-[[https://github.com/uchicago-library/UChicagoNode/blob/main/architecture2026.jpg]]
+[[https://github.com/uchicago-library/UChicagoNode/blob/main/architecture2026_a.jpg]]
