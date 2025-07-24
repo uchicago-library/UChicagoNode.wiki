@@ -1,7 +1,11 @@
-Data Workflow.
+Some IIIF-related workflow actions prior to publication
 
-1. Library: Load image into IIIF image server
-2. ODS: Create IIIF manifest from OCHRE metadadata and put it where the Library can retrieve it (pull) or sends it to the Library (push)
-3. Library: Load IIIF manifest into IIIF manifest server
+- Library: Create viewer access images
+- Library: Load images into IIIF image server
+- ODS: Create IIIF manifests from OCHRE metadadata and put them where the Library can pull them or push them to the Library somewhere
+- Library: Load IIIF manifests into IIIF manifest server
+- Library: Update ARK resolver
 
-1-3 are prerequisites for ODS to publish the metadata from OCHRE
+The above are prerequisites for ODS to publish the metadata from OCHRE
+
+Persistent URLs look like this: https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01. Updating the ARK resolver is a prerequisite for those links to be actionable, that is, to take the user somewhere, in this case, to a IIIF delivery/display mechanism.
