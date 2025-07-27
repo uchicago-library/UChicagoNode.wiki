@@ -1,6 +1,23 @@
-Some IIIF-related workflow actions prior to publication
+Some IIIF-related workflow actions prior to publication.
+: DPI: Digital Preservation and Imaging
+: DLDC: Digital Library Development Center
+: ODS: OCHRE Data Service
+: DPS: Digital Preservation Specialist (DPI)
+: LDR: Library Digital Repository 
+: LDRM: Library Digital Repository Manager (DLDC)
 
-- Library: Create viewer access images
+- DPI: Creates Preservation Files, Viewer Access Files (VAFs), etc.
+- DPS: Generates ARK identifiers for resources and records them to avoid collisions.
+- DPS: Bags the Preservation Files, VAFs, etc., using the ARK identifier to root (anchor) the tree. Deposits bags in a bag repository (TBD).
+
+- LDRM: Retrieves bags from the bag repository to ingest what DPI has created into the LDR. Updates the bags in the bag repository with the new locations for everything ingested from the bags. This will include the Preservation Copies (the objects of edm:isShownBy) and the VAFs (the objects of edm:isShownAt; the meanings of edm:isShownBy and edm:isShownAt are defined elsewhere in this wiki).
+
+At this point the VAFs will be available to the IIIF image server, since the server works directly off the VAFs stored in the LDR. (The LDR is not a dark archive, unless items are embargoed. It is a "light" or "bright" archive. Because the primary location is fast spinning disk on a fast network in an IT Services data center, latency should be minimal. Also, this kind of access assists in the goal of preservation, since things can't break and stay broken for very long before users begin to notice.)
+
+At this point we can consider these resources available for viewing. A viewer in the Node core interface will click on a link for a resource of interest: edm:isShownAt <z9m865s34c01>; this is how I'm notating it, not what the user will see. This expands to https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01. The DPS will already have mapped z9m865s34c01 to an actual URL of the form https://ocfl.lib.uchicago.edu/ark:/61001/z9m865s34c01
+
+Digital Preates bags, which will include pointers to viewer access images
+- DLDC LDRM: Uses bags to populate LDR OCFL
 - Library: Load images into IIIF image server
 - ODS: Create IIIF manifests from OCHRE metadadata and put them where the Library can pull them or push them to the Library somewhere
 - Library: Load IIIF manifests into IIIF manifest server
