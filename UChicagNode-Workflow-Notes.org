@@ -8,7 +8,7 @@ Some IIIF-related workflow actions prior to publication.
 
 - DPI: Creates Preservation Files, Viewer Access Files (VAFs), etc.
 - DPS: Generates ARK identifiers for resources and records them to avoid collisions.
-- DPS: Bags the Preservation Files, VAFs, etc., using the ARK identifier to root (anchor) the tree. Deposits bags in a bag repository (TBD).
+- DPS: [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][Bags]] the Preservation Files, VAFs, etc., using the ARK identifier to root (anchor) the tree. Deposits bags in a bag repository (TBD).
 
 - LDRM: Retrieves bags from the bag repository to ingest what DPI has created into the LDR. Updates the bags in the bag repository with the new locations for everything ingested from the bags. This will include the Preservation Copies (the objects of edm:isShownBy) and the VAFs (the objects of edm:isShownAt; the meanings of edm:isShownBy and edm:isShownAt are defined elsewhere in this wiki).
 
