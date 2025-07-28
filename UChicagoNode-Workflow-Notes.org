@@ -23,7 +23,8 @@ N.B. Persistent URLs look like this: https://ark.lib.uchicago.edu/ark:61001/z9m8
 The user will be presented with a link in a search result corresponding to edm:isShownAt <z9m865s34c01>, which expands to https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01.
 
 The DPS will have created a table of mappings of the following form:
-: z9m865s34c01<TAB>https://iiif-presentation.lib.uchicago.edu/ark:/61001/z9m865s34c01. CB will have loaded this table into the ARK resolver. (We can automate this in future.) This allows the edm:isShownAt URL to point to a IIIF manifest.
+: z9m865s34c01<TAB>https://iiif-presentation.lib.uchicago.edu/ark:/61001/z9m865s34c01.
+CB will have loaded this table into the ARK resolver. (We can automate this in future.) This allows the edm:isShownAt URL to point to a IIIF manifest.
 
 The manifest server will generate the manifest JSON on the fly and include a pointer to the image for the image server to retrieve from the LDR, e.g., https://ocfl.lib.uchicago.edu/ark:61001/z9m865s34c01/file.tif.
 
