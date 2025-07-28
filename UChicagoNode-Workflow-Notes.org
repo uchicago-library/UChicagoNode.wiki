@@ -29,7 +29,7 @@ CB will have loaded this table into the ARK resolver. (We can automate this in f
 
 The presentation server pulls metadata for edm:aggregatedCHO <z9m865s34c01> from the Node B2C publication database.
 The presentation server computes a manifest on the fly. This takes the place of the precomputed
-=manifestId: "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/z9m865s34c01.json"= The manifest will contain the following, precomputed on the basis of the ARK ID it is given:
+=manifestId: "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/z9m865s34c01.json"=. The manifest will contain the following, precomputed on the basis of the ARK ID it is given:
 
 #+BEGIN_SRC
  "service": [
@@ -42,3 +42,5 @@ The presentation server computes a manifest on the fly. This takes the place of 
 #+END_SRC
 
 The IIIF image viewer now has the information it needs to combine data (image) and metadata (the information the manifest contains).
+
+Note: ARK IDs minted by the Library begin "b2". For illustrative purposes, "zm" was used in the examples.
