@@ -44,3 +44,5 @@ The presentation server computes a manifest on the fly. This takes the place of 
 The IIIF image viewer now has the information it needs to combine data (image) and metadata (the information the manifest contains).
 
 Notes: (1) ARK IDs minted by the Library begin "b2". For illustrative purposes, "zm" was used in the examples. (2) We might want to consider higher than level 2 for the image API. (3) IIIF manifests also indicate structure. We need to see what we can get out of the B2C publication database before we can say that we can create the whole manifest on the fly with OCHRE metadata. It might be the case that the manifest server uses structural metadata created by the DU and combines it with metadata from the publication database to produce the manifest. The actual process remains to be determined, after seeing what a B2C resource record looks like.
+
+[[https://github.com/uchicago-library/UChicagoNode/blob/main/iiif.jpg]]
