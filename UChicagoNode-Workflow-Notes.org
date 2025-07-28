@@ -26,7 +26,7 @@ The DPS will have created a table of mappings of the following form:
 : z9m865s34c01<TAB>https://iiif-presentation.lib.uchicago.edu/ark:/61001/z9m865s34c01.
 CB will have loaded this table into the ARK resolver. (We can automate this in future.) This allows the edm:isShownAt URL to point to a IIIF manifest.
 
-The manifest server will generate the manifest JSON on the fly and include a pointer to the image for the image server to retrieve from the LDR, e.g., https://ocfl.lib.uchicago.edu/ark:61001/z9m865s34c01/file.tif.
+The manifest server will generate the manifest JSON on the fly and include a pointer to the image for the image server to retrieve from the LDR, e.g., https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fz9m865s34c01.
 
 The presentation server pulls metadata for edm:aggregatedCHO <z9m865s34c01> from the Node B2C publication database.
 The presentation server computes a manifest on the fly. This takes the place of the precomputed
