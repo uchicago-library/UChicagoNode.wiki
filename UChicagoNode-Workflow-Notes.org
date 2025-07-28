@@ -43,4 +43,4 @@ The presentation server computes a manifest on the fly. This takes the place of 
 
 The IIIF image viewer now has the information it needs to combine data (image) and metadata (the information the manifest contains).
 
-Note: ARK IDs minted by the Library begin "b2". For illustrative purposes, "zm" was used in the examples.
+Note: ARK IDs minted by the Library begin "b2". For illustrative purposes, "zm" was used in the examples. Also, we may want to consider higher than level 2.
