@@ -16,24 +16,11 @@ This document outlines the workflow between the OCHRE Data Service and the Digit
            OCHRE Data Service (ODS) X _______________ X Digital Library Development Center (DLDC)
 
 
-The Digital Preservation Specialist will use the BagIt File Packaging Format to create a Submission Information Package (SIP) for ODS and the DLDC. For more information about BagIT see https://github.com/uchicago-library/UChicagoNode/wiki/BagIT. The Digital Preservation Specialist will mint an ARK identifier for each bag. One copy will travel to ODS and be embedded in the metadata in OCHRE. One copy will travel to the DLDC and form the basis of the OCFL filesystem hierarchy (a so-called pairtree) for that submission in the Library Digital Repository (LDR). The ARK identifier then serves, among other things, to link the description in OCHRE with the files in the LDR.
-
-ODS will take from the SIP what it needs, e.g., metadata and derivative (JPEG) images. The Migration Specialist will use the information in the SIP for data entry into OCHRE.
-
-The Digital Repository Manager will convert the SIPs into Archival Information Packages (AIPs), using the ARK identifier to arrange the resources in the LDR using the Oxford Common File Format (OCFL). 
-
-ODS will be responsible for populating the ARK resolver with a mapping between an ARK identifier and an actionable URL. This will be the location of the information resource in a website. This process will result in the generation of the following Europeana Data Model (EDM) RDF triples for Node:
-
-edm:isShownAt <b2729g19s04hk> +
-edm:isShownBy <b2729g19s04hk/file.tif>
-
-The former will expand to a URL showing the resource on a website. The latter, in this example, represents the web-accessible location of a digital masterfile corresponding to the lower-resolution image in OCHRE.
-
-The DLDC will develop a facility to supply Dissemination Information Packages (DIPs) from the LDR for those who want files from Node, and will operate an OAI-PMH provider for those who want bulk metadata downloads for items in Node.
+The Digital Preservation Specialist will use the BagIt File Packaging Format to create a Submission Information Package (SIP) for ODS and the DLDC. For more information about BagIT see https://github.com/uchicago-library/UChicagoNode/wiki/BagIT. The Digital Preservation Specialist will mint an ARK identifier for each bag. The bag will constitute an OAIS Submission Information Package (SIP). The Digital Repository Manager will ingest the contents of the SIP into the OCFL filesystem hierarchy of the Library Digital Repository (LDR) and then create a new bag for ODS with links to the resources in the LDR.  The ARK identifier then serves, among other things, to link the description in OCHRE with the files in the LDR.
 
 Abbreviations:
 
 ARK: Archival Resource Key +
 RDF: Resource Description Framework
 
-For SIPs, AIPs, and DIPs see OAIS Reference Model (ISO 14721): The fundamental standard for digital preservation, http://www.oais.info.
+For SIPs, see OAIS Reference Model (ISO 14721): The fundamental standard for digital preservation, http://www.oais.info.
