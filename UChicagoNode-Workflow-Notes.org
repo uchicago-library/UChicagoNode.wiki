@@ -6,44 +6,5 @@ Some IIIF-related workflow actions prior to publication.
 : LDR: Library Digital Repository 
 : LDRM: Library Digital Repository Manager (DLDC)
 
-- DPI: Creates Preservation Files, Viewer Access Files (VAFs), etc.
-- DPS: Generates ARK identifiers for resources and records them to avoid collisions.
-- DPS: [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][Bags]] the Preservation Files, VAFs, etc., using the ARK identifier to root (anchor) the tree. Deposits bags in a bag repository (TBD).
-
-- LDRM: Retrieves bags from the bag repository to ingest what DPI has created into the LDR. Updates the bags in the bag repository with the new locations for everything ingested from the bags. This will include the Preservation Copies (the objects of edm:isShownBy) and the VAFs (the objects of edm:isShownAt; the meanings of edm:isShownBy and edm:isShownAt are defined elsewhere in this wiki).
-
-At this point the VAFs will be available to the IIIF image server, since the server works directly off the VAFs stored in the LDR. (The LDR is not a dark archive, unless items are embargoed. It is a "light" or "bright" archive. Because the primary location is fast spinning disk on a fast network in an IT Services data center, latency should be minimal. Also, this kind of access assists in the goal of preservation, since things can't break and stay broken for very long before users begin to notice.)
-
-At this point we can consider these resources available for viewing. A viewer in the Node core interface will click on a link for a resource of interest: edm:isShownAt <z9m865s34c01>; this is how CB is notating it, not what the user will see. This expands to https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01. In the current implementation this redirects to the manifest server with this syntax; https://iiif-collection.lib.uchicago.edu/object/ark:/61001/z9m865s34c01. The current implementation is pre-populated with manifests derived from descriptive metadata. However, since ODS is creating descriptive metadata for collections described at the item level, we propose the following change in a UChicagoNode context: create a new server, https://iiif-presentation.lib.uchicago.edu/, leaving the https://iiif-collection.lib.uchicago.edu/ in place to handle existing requests. Newly minted ARK identifiers for objects with item-level description in Node will be redirected by the ARK resolver to this new server. It will pull metadata directly from the Node publication database which supports user-searching. This means that, if that metadata is updated, the presentation (manifest) server is always pulling up-to-date information: what the user sees as the result of a search will be the same as what the user sees when being presented with the resource for viewing. /This requires new code to be written/, to map the denormalized OCHRE metadata used in the Node B2C publication database (B2B is EDM RDF triples; see elsewhere in this wiki for clarification of this terminology). Manifests contain pointers to the VAFs which the image server will deliver.
-
-N.B. Persistent URLs look like this: https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01. Updating the ARK resolver is a prerequisite for those links to be actionable, that is, to take the user somewhere, in this case, to a IIIF delivery/display mechanism.
-
-/Summary outline./
-
-The user will be presented with a link in a search result corresponding to edm:isShownAt <z9m865s34c01>, which expands to https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01.
-
-The DPS will have created a table of mappings of the following form:
-: z9m865s34c01<TAB>https://iiif-presentation.lib.uchicago.edu/ark:/61001/z9m865s34c01.
-CB will have loaded this table into the ARK resolver. (We can automate this in future.) This allows the edm:isShownAt URL to point to a IIIF manifest.
-
-The presentation server pulls metadata for edm:aggregatedCHO <z9m865s34c01> from the Node B2C publication database.
-The presentation server computes a manifest on the fly. This takes the place of the precomputed
-=manifestId: "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/z9m865s34c01.json"=. The manifest will contain the following, precomputed on the basis of the ARK ID it is given:
-
-#+BEGIN_SRC
- "service": [
-                                    {
-                                        "@id": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fz9m865s34c01",
-                                        "@type": "ImageService2",
-                                        "profile": "http://iiif.io/api/image/2/level2.json"
-                                    }
-                                ],
-#+END_SRC
-
-The image server will retrieve the data from the LDR. The IIIF image viewer now has the information it needs to combine data (in this case an image) and metadata (the information the manifest contains).
-
-Notes: (1) ARK IDs minted by the Library begin "b2". For illustrative purposes, "zm" was used in the examples. (2) We might want to consider higher than level 2 for the image API. (3) IIIF manifests also indicate structure. We need to see what we can get out of the B2C publication database before we can say that we can create the whole manifest on the fly with OCHRE metadata. It might be the case that the manifest server uses structural metadata created by the DU and combines it with metadata from the publication database to produce the manifest. The actual process remains to be determined, after seeing what a B2C resource record looks like.
-
-
 
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/iiif.jpg]]
