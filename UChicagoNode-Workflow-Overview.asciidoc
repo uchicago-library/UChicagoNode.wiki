@@ -23,4 +23,4 @@ Abbreviations:
 ARK: Archival Resource Key +
 RDF: Resource Description Framework
 
-For SIPs, see OAIS Reference Model (ISO 14721): The fundamental standard for digital preservation, http://www.oais.info.
+For SIPs, see OAIS Reference Model (ISO 14721), http://www.oais.info.
