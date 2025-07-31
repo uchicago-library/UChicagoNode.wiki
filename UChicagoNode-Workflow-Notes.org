@@ -1,8 +1,9 @@
 IIIF workflow overview.
 
+: DLDC: Digital Library Development Center
 : DPI: Digital Preservation and Imaging
-: ODS: OCHRE Data Service
 : LDR: Library Digital Repository 
+: ODS: OCHRE Data Service
 
 
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/iiif.jpg]]
