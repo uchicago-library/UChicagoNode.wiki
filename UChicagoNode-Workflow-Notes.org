@@ -7,3 +7,5 @@ IIIF workflow overview.
 
 
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/iiif.jpg]]
+
+We can consider V1 manifests as pre-production and V2 manifests as production. If we then add annotations or otherwise enhance our manifests, we can consider these as V3 ("post-production") manifests. The LDR supports versioning. A manifest published as "https://ark.lib.uchicago.edu/ark:61001/[NOID]/manifest" will by default return the latest version of the manifest.
