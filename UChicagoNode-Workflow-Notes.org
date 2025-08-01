@@ -9,3 +9,5 @@ IIIF workflow overview.
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/iiif.jpg]]
 
 We can consider V1 manifests as pre-production and V2 manifests as production. If we then add annotations or otherwise enhance our manifests, we can consider these as V3 ("post-production") manifests. The LDR supports versioning. A manifest published as "https://ark.lib.uchicago.edu/ark:61001/[NOID]/manifest" will by default return the latest version of the manifest.
+
+/https://ark.lib.uchicago.edu/ark:61001/[NOID]/ should point to /https://iiif-viewer.lib.uchicago.edu/. This will be a IIIF viewer-enabled website that passes NOID as input to /https://iiif-manifests.lib.uchicago.edu/. Manifests pass NOID as input to /https://iiif-files.uchicago.edu/, e.g., /https://iiif-files.lib.uchicago.edu/ark%3A61001%2Fb2582kx99q6q/. These names are deliberately different from what we have now so as not to interfere with production. Eventually this will supersede what we have once legacy IIIF-enabled collections are ported to UChicagoNode, when the former implementations can be retired from service.
