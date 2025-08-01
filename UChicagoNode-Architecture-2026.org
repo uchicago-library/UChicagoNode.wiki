@@ -17,5 +17,6 @@ It remains as an option to derive one of the EAD or one of the ISAC crosswalks f
 B2B /must/ deliver simple Dublin Core (as stipulated by OAI-PMH). This can be extracted from the simple Dublin Core elements included in the edm:providedCHO. \\
 B2B /may/ also deliver EDM RDF (as stipulated in the grant proposal for originally envisioned digital collections).
 
+Metadata is still unsettled at the time of writing.
 
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/architecture2026.jpg]]
