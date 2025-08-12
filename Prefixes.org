@@ -28,7 +28,6 @@ In triples.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix tgn: <http://vocab.getty.edu/tgn/> .
 @prefix uchicago: <http://lib.uchicago.edu/> .
-@prefix ucla: <http://lib.uchicago.edu/ucla/> .
 @prefix vra: <http://purl.org/vra/> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -61,7 +60,6 @@ prefix role: <http://id.loc.gov/vocabulary/relators/>
 prefix skos: <http://www.w3.org/2004/02/skos/core#>
 prefix tgn: <http://vocab.getty.edu/tgn/>
 prefix uchicago: <http://lib.uchicago.edu/>
-prefix ucla: <http://lib.uchicago.edu/ucla/>
 prefix vra: <http://purl.org/vra/>
 prefix xml: <http://www.w3.org/XML/1998/namespace>
 prefix xsd: <http://www.w3.org/2001/XMLSchema#>
@@ -94,7 +92,6 @@ declare namespace role="http://id.loc.gov/vocabulary/relators/" ;
 declare namespace skos="http://www.w3.org/2004/02/skos/core#" ;
 declare namespace tgn="http://vocab.getty.edu/tgn/" ;
 declare namespace uchicago="http://lib.uchicago.edu/" ;
-declare namespace ucla="http://lib.uchicago.edu/ucla/" ;
 declare namespace vra="http://purl.org/vra/" ;
 declare namespace xml="http://www.w3.org/XML/1998/namespace" ;
 declare namespace xsd="http://www.w3.org/2001/XMLSchema#" ;
