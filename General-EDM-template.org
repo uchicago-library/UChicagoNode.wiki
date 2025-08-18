@@ -56,7 +56,7 @@ In addition to uchicago:inCollection =<http://lib.uchicago.edu/uchicagonode>=, w
 : uchicago:inCollection <http://lib.uchicago.edu/mlc>
 : uchicago:inCollection <http://lib.uchicago.edu/cailla> OR <http://lib.uchicago.edu/mcmca> OR <http://lib.uchicago.edu/ola>
 
-The following is an example of an ore:Aggregation.
+The following is an example of an ore:Aggregation. The order is specified by [[https://europeana.atlassian.net/wiki/x/IICHfQ][Europeana's documentation]].
 
 #+BEGIN_SRC
 <b20x2w73r321/aggregation>                                                                                                            
