@@ -160,7 +160,7 @@ Note that when an ore:ResourceMap is being created, the values of dcterms:create
 
 ** edm:WebResource
 
-The following are required for an edm:WebResource. The requirements are indicated by example. For _dcterms:format_, string-literal values conforming to Internet Media Types (MIME) are used ([[http://www.iana.org/assignments/media-types/][http://www.iana.org/assignments/media-types/]]).
+The following are required for an edm:WebResource. The requirements are indicated by example.
 
 #+BEGIN_SRC
 <b20x2w73r321/file.wav>                                                                                                               
