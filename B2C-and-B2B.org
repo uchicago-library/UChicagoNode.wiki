@@ -1,0 +1,3 @@
+: https://node.uchicago.edu/collection/mapping-chicagoland (B2C)
+: OAI-PMH set: mapping-chicagoland (B2B)
+: named graph: http://lib.uchicago.edu/mapping-chicagoland (map OAI-PMH set to this)
