@@ -1,4 +1,4 @@
-See also the [[https://github.com/uchicago-library/IIIF/wiki][IIIF]] documentation. Older documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/index.html][Library Digital Repository]].
+See also the [[https://github.com/uchicago-library/IIIF/wiki][IIIF]] documentation. Other documentation is located at [[https://dldc.lib.uchicago.edu/local/ldr/index.html][Library Digital Repository]].
 
 * Overview
 
