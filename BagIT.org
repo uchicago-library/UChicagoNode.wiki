@@ -68,7 +68,7 @@ data/
     ├── pres2025-0001.struct.txt        # Logical structure (e.g., TOC, reading order)
     ├── pres2025-0001.txt               # Full-book OCR
     ├── pres2025-0001.pdf               # Access PDF
-    └── pres2025-0001.manifest.json     # IIIF Presentation 3.0 manifest [1]
+    └── pres2025-0001.manifest.json     # IIIF Presentation 3.0 manifest
 |
 |── bag-info.txt
 |    (Source-organization: University of Chicago Library, Digitization Unit)
@@ -78,8 +78,6 @@ data/
 |    (BagIt-Version: 1.0)
 |    (Tag-File-Character-Encoding: UTF-8)
 #+end_example
-
-[1] If it cannot be generated directly from OCHRE.
 
 Here is a previously produced bag for a deposit for one of our digital collections which has not yet been moved into the OCFL file hierarchy in the LDR:
 #+begin_example
