@@ -1,7 +1,7 @@
 Before starting, see [[https://uchicago.app.box.com/file/1394471757312][Digital Collections Working Group: Project Proposal Form]].
 
 
-The following will require some revision in parts. For example, we need to make sure that all collections added to UChicagoNode also appear on [[https://www.lib.uchicago.edu/collex/?digital=on&view=collections][Collections and Exhibits]], that View This Collection on those collection pages points to the appropriate collection page in Node, and that the description of the collection is being pulled from OCHRE. Rights assessment is not wholly the job of a rights assessment librarian, since Special Collections might have worked out other Terms of Use with donors.
+The following will require some revision in parts. For example, we need to make sure that all collections added to UChicagoNode also appear on [[https://www.lib.uchicago.edu/collex/?digital=on&view=collections][Collections and Exhibits]], that View This Collection on those collection pages points to the appropriate collection page in Node, and that the description of the collection is being pulled from OCHRE. Rights assessment is not wholly the job of a rights assessment librarian, since Special Collections might have worked out other Terms of Use with donors. We also need an [alias].lib.uchicago.edu for each collection.
 
 * Overview
 
