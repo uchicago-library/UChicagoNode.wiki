@@ -7,6 +7,7 @@ _Responsibilities_
 The Library Digital Repository (LDR) Manager will
 
 - use Submission Information  Packages (SIPs) in [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIT]] format from the Digitization Unit to create Archival Information Packages (AIPs) using the [[https://ocfl.io/][OCFL]] file structure for the Library Digital Repository (LDR)
+- create RDF triples for each [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template#edmwebresource][EDM Web Resource]] deposited in the LDR
 - create support for OCFL v2 content in the LDR
 - develop a lookup facility for content in the LDR
 - develop a facility to screen requests for preservation TIFF images and other content in the LDR with respect to any constraints on their dissemination
