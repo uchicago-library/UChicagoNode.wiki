@@ -13,7 +13,6 @@ See also the [[https://github.com/uchicago-library/IIIF/wiki][IIIF]] documentati
 + [[https://docs.google.com/document/d/1kICROUz6fii0Ixk18xUFctMPEUCNJa6GYkL4Ku-uJcM/edit?usp=sharing][Digital Collections Project Workflow (HIVE documentation)]]
 
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]*
-+ *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Architecture-2026][UChicagoNode Architecture 2026]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Overview][UChicagoNode Workflow Overview]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Notes][UChicagoNode Workflow Notes]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt]]*
