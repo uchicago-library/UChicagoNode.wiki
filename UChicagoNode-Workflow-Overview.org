@@ -1,0 +1,17 @@
+This document outlines the workflow between the Digitization Unit (DU) and the Digital Library Development Center (DLDC), and the DU and the OCHRE Data Service (ODS) in the transfer of data and metadata for UChicagoNode.
+
+#+BEGIN_SRC
+                           (DU) Digital Preservation Specialist
+                                             X
+                                            / \
+                                           /   \
+                                          /     \ 
+                                         /       \
+                                        /         \
+                                       /           \ 
+                                      /             \
+                                     /               \
+         (ODS) Migration Specialist X _______________ X (DLDC) Digital Repository Manager
+#+END_SRC
+
+The Digital Preservation Specialist will use the [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt File Packaging Format]] to create a Submission Information Package (SIP) for ODS and the DLDC. The Digital Preservation Specialist will mint an [[https://arks.org/][ARK]] identifier for each bag. The bag will constitute an [[https://www2.archivists.org/groups/standards-committee/open-archival-information-system-oais][OAIS]] Submission Information Package (SIP) for the Library Digital Repository (LDR). The Digital Repository Manager will ingest the contents of the SIP into the [[https://ocfl.io/][OCFL]] filesystem hierarchy of the LDR. The bag will also be shared with ODS, from which it will extract what information it needs. The ARK identifier will serve, among other things, to link the description in OCHRE with the files in the LDR. This diagram does not indicate where in the process the Library Technical Services Metadata Specialist will be involved.
