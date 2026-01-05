@@ -16,7 +16,7 @@ See also the [[https://github.com/uchicago-library/IIIF/wiki][IIIF]] documentati
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Overview][UChicagoNode Workflow Overview]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Notes][UChicagoNode Workflow Notes]]*
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt]]*
-+ [[https://github.com/uchicago-library/UChicagoNode/wiki/B2CandB2B][B2C and B2B]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/B2C-and-B2B][B2C and B2B]]
 
 * Linked Data
 
