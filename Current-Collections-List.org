@@ -1,30 +1,21 @@
-2025-08-12
-
+2026-01-05
 #+BEGIN_SRC
-=================
-First in line
------------------
-Guerrilla Television: Video
-Mapping Chicagoland: Maps (IIIF Map Viewer)
-Online Language Archive: Audio (Panopto)
-Islamic Lithographs: IIIF
-Middle East Photograph Archive: Image
-Social Scientists Map Chicago: Luna (MARC XML)
-=================
-Next in line
------------------
+Guerrilla Television
+Mapping Chicagoland
+Online Language Archive
+Islamic Lithographs
+Middle East Photograph Archive
+Social Scientists Map Chicago
 Yerkes Logbooks
-Gregorian Chant Manuscripts (MARC XML)
-Bengali Song (by the end of the summer)
-Papanek
-Patricia Houghton Clarke Photograph Images
+Gregorian Chant Manuscripts
+Bengali Song
+Hanna Papanek Photographic Collection
 Mesoamerican Languages Collection
-=================
-In the queue
------------------
 Chopin Early Editions
 Speculum Romanae Magnificentiae
 Goodspeed Manuscript Collection
 Campus Publications
-The Chicagoan
-Rose and Chess
+The Chicagoan (do not have permission to disseminate TIFF images directly)
+Rose and Chess (have not secured permissions from JHU for disseminating the TIFF images directly)
+Patricia Houghton Clarke Collection (on hold)
+#+END_SRC
