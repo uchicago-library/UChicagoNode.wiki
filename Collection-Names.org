@@ -1,0 +1,11 @@
+Middle East Photograph Archive
+: Website:      https://node.uchicago.edu/middle-east-photograph-archive
+: Email alias:  middle-east-photograph-archive@lib.uchicago.edu
+: Bag location: /data/digital_collections_bags/middle-east-photograph-archive/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/middle-east-photograph-archive>
+
+Social Scientists Map Chicago
+: Website:      https://node.uchicago.edu/social-scientists-map-chicago
+: Email alias:  social-scientists-map-chicago@lib.uchicago.edu
+: Bag Location: /data/digital_collections_bags/social-scientists-map-chicago/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
