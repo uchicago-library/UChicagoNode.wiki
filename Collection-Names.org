@@ -1,11 +1,28 @@
+Guerrilla Television
+: Website:       https://node.uchicago.edu/guerrilla-television/
+: Email alias:   guerrilla-television@lib.uchicago.edu
+
+Mapping Chicagoland
+: Website:       https://node-staging.uchicago.edu/collection/mapping-chicagoland
+: Email alias:   mapping-chicagoland@lib.uchicago.edu
+
 Middle East Photograph Archive
-: Website:      https://node.uchicago.edu/middle-east-photograph-archive
+: Website:      https://node.uchicago.edu/middle-east-photograph-archive/
 : Email alias:  middle-east-photograph-archive@lib.uchicago.edu
 : Bag location: /data/digital_collections_bags/middle-east-photograph-archive/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/middle-east-photograph-archive>
 
+Modern Bengali Song
+: Website:      https://node-staging.uchicago.edu/collection/bengali-song
+: Email alias:  bengali-song@lib.uchicago.edu
+
 Social Scientists Map Chicago
-: Website:      https://node.uchicago.edu/social-scientists-map-chicago
+: Website:      https://node.uchicago.edu/social-scientists-map-chicago/
 : Email alias:  social-scientists-map-chicago@lib.uchicago.edu
 : Bag Location: /data/digital_collections_bags/social-scientists-map-chicago/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
+
+Yerkes Observatory Historical Collection
+: Website:      https://node-staging.uchicago.edu/collection/yerkesplates
+: Email alias:  yerkesplates@uchicago.edu
+
