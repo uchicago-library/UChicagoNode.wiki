@@ -1,10 +1,10 @@
 Guerrilla Television
-: Website:       https://node.uchicago.edu/guerrilla-television/
-: Email alias:   guerrilla-television@lib.uchicago.edu
+: Website:      https://node.uchicago.edu/guerrilla-television/
+: Email alias:  guerrilla-television@lib.uchicago.edu
 
 Mapping Chicagoland
-: Website:       https://node-staging.uchicago.edu/collection/mapping-chicagoland
-: Email alias:   mapping-chicagoland@lib.uchicago.edu
+: Website:      https://node-staging.uchicago.edu/collection/mapping-chicagoland
+: Email alias:  mapping-chicagoland@lib.uchicago.edu
 
 Middle East Photograph Archive
 : Website:      https://node.uchicago.edu/middle-east-photograph-archive/
@@ -23,6 +23,9 @@ Social Scientists Map Chicago
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
 
 Yerkes Observatory Historical Collection
-: Website:      https://node-staging.uchicago.edu/collection/yerkesplates
-: Email alias:  yerkesplates@uchicago.edu
+: Website:      https://node.uchicago.edu/yerkes-observatory-historical-collection/
+: Email alias:  yerkes-observatory-historical-collection@lib.uchicago.edu
+: Bag location: /data/digital_collections_bags/yerkes-observatory-historical-collection/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-historical-collection>
+
 
