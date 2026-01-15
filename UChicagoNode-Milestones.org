@@ -1,8 +1,8 @@
 In January 2026 there is a year and a half left on the original project timeline. Here is what we might hope to accomplish in 2026.
 
-1. Use Luna IIIF manifests to pull distinctive Luna collections into Node seamlessly. (Talk to Bridget Madden.)
-2. Implement leveraging TGN and Glottolog to search TGN and Glottolog codes for metadata in OCHRE using the various ways in which geographical locations and languages can be named, effectively internationalizing the search. (Charles Blair had written a proof of concept of the former; the latter has been discussed in the Mesoamerican Languages Collection project.)
-3. Include some EAD-described special collections. (Talk to Angela Solis.)
+1. Investigate the use Luna IIIF manifests to pull distinctive Luna collections into Node seamlessly. (Charles, Fred, Bridget, Luna.)
+2. Implement leveraging TGN and Glottolog to search TGN and Glottolog codes for metadata in OCHRE using the various ways in which geographical locations and languages can be named, effectively internationalizing the search. (OCHRE)
+3. Include some EAD-described special collections. (Charles Blair, Angela Solis.)
 4. Implement semantic search. (Charles has had a conversation with a MarkLogic consultant.)
 
 --------------------------------------------------------------------------------------------------------------
