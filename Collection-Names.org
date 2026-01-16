@@ -3,7 +3,7 @@ Guerrilla Television
 : Email alias:  guerrilla-television@lib.uchicago.edu
 
 Mapping Chicagoland
-: Website:      https://node-staging.uchicago.edu/collection/mapping-chicagoland
+: Website:      https://node.uchicago.edu/collection/mapping-chicagoland
 : Email alias:  mapping-chicagoland@lib.uchicago.edu
 
 Middle East Photograph Archive
@@ -13,7 +13,7 @@ Middle East Photograph Archive
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/middle-east-photograph-archive>
 
 Modern Bengali Song
-: Website:      https://node-staging.uchicago.edu/collection/bengali-song
+: Website:      https://node.uchicago.edu/collection/bengali-song
 : Email alias:  bengali-song@lib.uchicago.edu
 
 Social Scientists Map Chicago
