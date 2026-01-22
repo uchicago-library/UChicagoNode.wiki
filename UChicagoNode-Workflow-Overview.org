@@ -15,8 +15,9 @@ This document outlines the workflow between the Digitization Unit (DU) and the D
 #+END_SRC
 
 The [[https://github.com/uchicago-library/UChicagoNode/wiki/Digital-Preservation-Specialist][Digital Preservation Specialist]] will use the [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt File Packaging Format]] to create a Submission Information Package (SIP) for ODS and the DLDC. The Digital Preservation Specialist will mint an [[https://arks.org/][ARK]] identifier for each bag. The bag will constitute an [[https://www2.archivists.org/groups/standards-committee/open-archival-information-system-oais][OAIS]] Submission Information Package (SIP) for the Library Digital Repository (LDR). The [[https://github.com/uchicago-library/UChicagoNode/wiki/Library-Digital-Repository-Manager][Library Digital Repository Manager]] will ingest the contents of the SIP into the [[https://ocfl.io/][OCFL]] filesystem hierarchy of the LDR. Corresponding [[https://github.com/uchicago-library/IIIF/wiki/IIIF-Manifest-Basic-Requirements][IIIF manifests]], where applicable, will be shared with ODS. Before publication, ODS will provide the DLDC with 
-1. a two-column tab-delimited file with an ARK identifier (e.g., b2pn7x13894b) in column one and the corresponding URL for the resource on the web (e.g., https://node.uchicago.edu/collection/mapping-chicagoland/item/a995841d-b4d5-4da4-83b4-2754079aa14f) in column two
-2. [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][RDF EDM]] triples for each resource
-3. updated IIIF manifests, if applicable
+- a two-column tab-delimited file with an ARK identifier (e.g., b2pn7x13894b) in column one and the corresponding URL for the resource on the web (e.g., https://node.uchicago.edu/collection/mapping-chicagoland/item/a995841d-b4d5-4da4-83b4-2754079aa14f) in column two
+- updated IIIF manifests, if applicable
+
+The DLDC will extract [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][RDF EDM]] triples for each resource from OCHRE.
 
 The diagram does not indicate where in the process the Library Technical Services Metadata Specialist will be involved.
