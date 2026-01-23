@@ -107,6 +107,8 @@ In addition to what is specified above, the following is also required by local 
 + _dc:identifier_. String-literal values for locally-created ARK identifiers are used, e.g.,
   "https://ark.lib.uchicago.edu/ark:61001/z9m865s34c01". 
 
++ _uchicago:identifier_. String-literal values assigned by the Digitization Unit are used, e.g., "G4104-C6-1933-U5-a".
+
 For the following, see ``DCMI Kernel Metadata Community: Kernel Metadata and Electronic Resource Citations (ERCs)'', Section 3, Kernel
 Stories. ([[https://www.dublincore.org/groups/kernel/spec/#anchor3][https://www.dublincore.org/groups/kernel/spec/#anchor3]]) They will support responses to queries about the metadata when the appropriate syntax is provided to an ARK resolver: ``ARK resolvers must support the `?info' inflection for requesting metadata.'' ([[https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2][https://datatracker.ietf.org/doc/html/draft-kunze-ark-28#section-1.2]]) See further in that document for the ?info inflection and the use of Electronic Resource Citations [ERCs].)
 
@@ -134,8 +136,9 @@ dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
 dc:identifier "https://ark.lib.uchicago.edu/ark:61001/b20x2w73r321" ;                                                                 
 dc:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;                                                                          
 dcterms:spatial "7005600" ;                                                                                                           
-dc:type "Sound";                                                                                                                      
-edm:type "SOUND" ;                                                                                                                    
+dc:type "Sound";
+edm:type "SOUND" ;  
+uchicago:identifier "G4104-C6-1933-U5-a";                                                                                                                                                                                                                                        
 erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant" ;                                                    
 erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;                                                            
 erc:when "1979" ;                                                                                                                     
