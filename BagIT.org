@@ -70,12 +70,21 @@ data/
     └── pres2025-0001.manifest.json     # IIIF Presentation 3.0 manifest
 |
 |── bag-info.txt
-|    (Source-organization: University of Chicago Library, Digitization Unit)
-|    (Bagging-date: 2025-08-15)
+|    Bag-Software-Agent: bagit.py v1.9.0 <https://github.com/LibraryOfCongress/bagit-python>
+|    Bagging-Date: 2026-01-22
+|    Collection-Name: social-scientists-map-chicago
+|    External-Identifier: info:b2gg00s0zd8p
+|    Internal-Sender-Identifier: G4104-C6-1933-U5-a                                 [this name/value pair must be included]
+|    Resource-Title: Map of Chicago, showing original subdivisions, 1830 to 1843    [omit this name/value pair if the value is unavailable]
+|    Resource-Date: 1932?                                                           [omit this name/value pair if the value is unavailable]
+|    Resource-Description:                                                          [omit this name/value pair if the value is unavailable]
+|    Resource-Constraints: http://creativecommons.org/licenses/by-nc/4.0/
+|    Payload-Oxum: 112556347.5
+|    Source-Organization: University of Chicago Library, Digitization Unit
 |
 |── bagit.txt                                                                             
-|    (BagIt-Version: 1.0)
-|    (Tag-File-Character-Encoding: UTF-8)
+|    BagIt-Version: 1.0
+|    Tag-File-Character-Encoding: UTF-8
 #+end_example
 
 The preceding is for objects which are multipart. For objects which are not multipart, we would simplify the filename, for example:
