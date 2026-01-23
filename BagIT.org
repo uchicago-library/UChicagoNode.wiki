@@ -64,7 +64,6 @@ data/
     │   ├── pres2025-0001_0002.txt
     │   └── ...
     ├── pres2025-0001.mets.xml          # METS file (preservation metadata)
-    ├── pres2025-0001.dc.xml            # Dublin Core metadata
     ├── pres2025-0001.struct.txt        # Logical structure (e.g., TOC, reading order)
     ├── pres2025-0001.txt               # Full-book OCR
     ├── pres2025-0001.pdf               # Access PDF
@@ -78,6 +77,20 @@ data/
 |    (BagIt-Version: 1.0)
 |    (Tag-File-Character-Encoding: UTF-8)
 #+end_example
+
+The preceding is for objects which are multipart. For objects which are not multipart, we would simplify the filename, for example:
+#+begin_example
+└── pres2025-0001/
+    ├── preservation/                   # Preservation files (TIFF)
+    │   ├── pres2025-0001.pf.tif   
+    ├── viewer/                         # Viewer Access Files (Tiled Pyramidal TIFF)
+    │   ├── pres2025-0001.vaf.tif  
+    ├── alto/                           # ALTO XML (Analyzed Layout and Text Object)
+    │   ├── pres2025-0001.xml      
+    ├── text/                           # Plaintext OCR (per-page)
+    │   ├── pres2025-0001.txt      
+#+end_example
+In these examples, the first "0001" after "pres2025" is part of the DU identifier. The second "0001", "0002", etc. is to indicate the structure of the object (part 1, part 2, etc.)
 
 Here is a previously produced bag for a deposit for one of our digital collections which has not yet been moved into the OCFL file hierarchy in the LDR:
 #+begin_example
