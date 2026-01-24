@@ -111,6 +111,7 @@ See [[http://libraryofcongress.github.io/bagit-python/][http://libraryofcongress
 
 For OCFL:
 #+begin_example
+[object root]
 ...
 ├─ inventory.json
 ├─ inventory.json.sha512
