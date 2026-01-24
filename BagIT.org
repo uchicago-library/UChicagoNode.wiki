@@ -108,3 +108,16 @@ bag-info.txt            bagit.txt               data                    manifest
 #+end_example
 
 See [[http://libraryofcongress.github.io/bagit-python/][http://libraryofcongress.github.io/bagit-python/]].
+
+For OCFL:
+#+begin_example
+...
+├─ inventory.json
+├─ inventory.json.sha512
+├─ v1/
+│   └─ content/
+│        ├─ file.tif
+│        └─ bag-info.txt
+#+end_example
+
+Here bag-info.txt replaces file.dc.xml.
