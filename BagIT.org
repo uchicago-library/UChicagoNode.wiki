@@ -118,7 +118,7 @@ For OCFL:
 ├─ v1/
 │   └─ content/
 │        ├─ file.tif
-│        └─ bag-info.txt
+│        └─ file.info.txt
 #+end_example
 
-Here bag-info.txt replaces file.dc.xml.
+Here file.info.txt, which is a copy of bag-info.txt, replaces file.dc.xml.
