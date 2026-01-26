@@ -117,8 +117,9 @@ For OCFL:
 ├─ inventory.json.sha512
 ├─ v1/
 │   └─ content/
-│        ├─ file.tif
+│        ├─ file.pf.tif
 │        └─ file.info.txt
+│        └─ ...
 #+end_example
 
 Here file.info.txt, which is a copy of bag-info.txt, replaces file.dc.xml.
