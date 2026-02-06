@@ -1,3 +1,5 @@
+Collection names should be established at the start of any project. This has been the traditional practice in the Library. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Spaces should be replaced by hyphens. Some example are listed below.
+
 Guerrilla Television
 : Website:      https://node.uchicago.edu/collection/guerrilla-television/
 : Email alias:  guerrilla-television@lib.uchicago.edu
@@ -17,6 +19,7 @@ Modern Bengali Song
 : Email alias:  bengali-song@lib.uchicago.edu
 
 Social Scientists Map Chicago
+: bag-info.txt: Collection-Name: social-scientists-map-chicago
 : Website:      https://node.uchicago.edu/collection/social-scientists-map-chicago/
 : Email alias:  social-scientists-map-chicago@lib.uchicago.edu
 : Bag Location: /data/digital_collections_bags/social-scientists-map-chicago/
