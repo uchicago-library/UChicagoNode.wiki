@@ -1,25 +1,26 @@
 Collection names should be established at the start of any project. This has been the traditional practice in the Library. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Spaces should be replaced by hyphens. Some example are listed below.
 
-Guerrilla Television
+*Guerrilla Television: guerrilla-television*
 : Website:      https://node.uchicago.edu/collection/guerrilla-television/
 : Email alias:  guerrilla-television@lib.uchicago.edu
 
-Mapping Chicagoland
+*Mapping Chicagoland: mapping-chicagoland*
 : Website:      https://node.uchicago.edu/collection/mapping-chicagoland
 : Email alias:  mapping-chicagoland@lib.uchicago.edu
 
-Middle East Photograph Archive
+*Middle East Photograph Archive: middle-east-photograph-archive*
+: bag-info.txt: Collection-Name: middle-east-photograph-archive
 : Website:      https://node.uchicago.edu/collection/middle-east-photograph-archive/
 : Email alias:  middle-east-photograph-archive@lib.uchicago.edu
 : Bag location: /data/digital_collections_bags/middle-east-photograph-archive/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/middle-east-photograph-archive>
 : OAI-PMH:      <setSpec>middle-east-photograph-archive</setSpec>
 
-Modern Bengali Song
+*Modern Bengali Song: bengali-song*
 : Website:      https://node.uchicago.edu/collection/bengali-song
 : Email alias:  bengali-song@lib.uchicago.edu
 
-Social Scientists Map Chicago
+*Social Scientists Map Chicago: social-scientists-map-chicago*
 : bag-info.txt: Collection-Name: social-scientists-map-chicago
 : Website:      https://node.uchicago.edu/collection/social-scientists-map-chicago/
 : Email alias:  social-scientists-map-chicago@lib.uchicago.edu
@@ -27,7 +28,7 @@ Social Scientists Map Chicago
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
 : OAI-PMH:      <setSpec>social-scientists-map-chicago</setSpec>
 
-Yerkes Observatory Historical Collection
+*Yerkes Observatory Historical Collection: yerkes-observatory-historical-collection*
 : bag-info.txt: Collection-Name: yerkes-observatory-historical-collection
 : Website:      https://node.uchicago.edu/collection/yerkes-observatory-historical-collection/
 : Email alias:  yerkes-observatory-historical-collection@lib.uchicago.edu
