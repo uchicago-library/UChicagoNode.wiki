@@ -28,6 +28,7 @@ Social Scientists Map Chicago
 : OAI-PMH:      <setSpec>social-scientists-map-chicago</setSpec>
 
 Yerkes Observatory Historical Collection
+: bag-info.txt: Collection-Name: yerkes-observatory-historical-collection
 : Website:      https://node.uchicago.edu/collection/yerkes-observatory-historical-collection/
 : Email alias:  yerkes-observatory-historical-collection@lib.uchicago.edu
 : Bag location: /data/digital_collections_bags/yerkes-observatory-historical-collection/
