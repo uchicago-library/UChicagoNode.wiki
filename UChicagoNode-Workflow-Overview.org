@@ -18,7 +18,7 @@ The [[https://github.com/uchicago-library/UChicagoNode/wiki/Digital-Preservation
 
 The DU will give ODS a collection name, e.g., social-scientists-map-chicago,[1] and the corresponding ARK identifiers. This will provide the information needed for work in OCHRE to begin.
 
-Before publishing a collection, ODS will provide the DU with a spreadsheet of descriptive information needed for enhancing the initial IIIF manifests, which the DU will have created for the original bags (above). Once the DU enhances these manifests with the provided descriptive information and validates them, the DU will bag them for the DLDC to deposit in the LDR.
+Before publishing an image-based collection, the DU will extract from OCHRE the descriptive information needed for enhancing the initial IIIF manifests, which the DU will have created for the original bags (above). Once enhanced and validated, the DU will bag them for deposit in the LDR.
 
 After a collection is published the DLDC will extract [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][RDF EDM]] triples for each resource from OCHRE.
 
