@@ -19,7 +19,7 @@ This document outlines the workflow between the Digitization Unit (DU) and the D
 
 (1) Fallback workflow. Where metadata needs to be created or enhanced, and processing needs to begin, the DU will create provisional IIIF manifests for each item in an image-based collection, which the Digital Preservation Specialist will bag, together with, at minimum, preservation TIFF images and viewer access files (pyramidal TIFF images). The Digital Preservation Specialist will mint an ARK identifier for each bag. These bags will serve as SIPs for the LDR. When metadata work has been completed, final manifests will be generated from OCHRE, which will be validated and bagged in a second round of submission for the LDR.
 
-(2) In either workflow, once the SIP has been transferred from the DU to the DLDC, the [[https://github.com/uchicago-library/UChicagoNode/wiki/Library-Digital-Repository-Manager][Library Digital Repository Manager]] will ingest the contents of the SIP into the [[https://ocfl.io/][OCFL]] filesystem hierarchy of the LDR. In either workflow, a collection name, e.g., social-scientists-map-chicago,[1] must be included with the contents of a bag.
+(2) In either workflow, a collection name, e.g., social-scientists-map-chicago,[1] must be included with the contents of a bag. Once the SIP has been transferred from the DU to the DLDC, the [[https://github.com/uchicago-library/UChicagoNode/wiki/Library-Digital-Repository-Manager][Library Digital Repository Manager]] will ingest the contents of the SIP into the [[https://ocfl.io/][OCFL]] filesystem hierarchy of the LDR.
 
 (3) After a collection is published the DLDC will extract [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][RDF EDM]] triples for each resource from OCHRE.
 
