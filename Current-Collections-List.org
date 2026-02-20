@@ -1,21 +1,38 @@
-2026-01-05
+Updated 2026-02-19
+
+In Node:
 #+BEGIN_SRC
 Guerrilla Television
 Mapping Chicagoland
-Online Language Archive
-Islamic Lithographs
 Middle East Photograph Archive
+Modern Bengali Song
 Social Scientists Map Chicago
-Yerkes Logbooks
+#+END_SRC
+
+In Progress:
+#+BEGIN_SRC
 Gregorian Chant Manuscripts
-Bengali Song
-Hanna Papanek Photographic Collection
+Hanna Papanek Photograph Collection
+Islamic Lithographs
 Mesoamerican Languages Collection
+Online Language Archive
+Rose and Chess
+Yerkes Observatory Historical Collection
+#+END_SRC
+
+In the wings:
+#+BEGIN_SRC
 Chopin Early Editions
 Speculum Romanae Magnificentiae
 Goodspeed Manuscript Collection
+The Chicagoan
 Campus Publications
-The Chicagoan (do not have permission to disseminate TIFF images directly)
-Rose and Chess (have not secured permissions from JHU for disseminating the TIFF images directly)
-Patricia Houghton Clarke Collection (on hold)
+The University of Chicago Photographic Archive
+ISAC (collections already in OCHRE include ISAC Demotic Ostraca, CEDAR Book of the Dead, CRANE, Tell Tayinat)
+#+END_SRC
+
+In Luna:
+#+BEGIN_SRC
+The University of Chicago Map Collection
+North Korean Stamp Collection 
 #+END_SRC
