@@ -1,3 +1,7 @@
+2026-02-20
+
+We leave what follows as originally written but note that due to licensing restrictions Korean Postcards are not a candidate for inclusion in UChicagoNode.
+
 2024-08-29
 
 What follows is a list of digital collections that have appeared on several previous compilations with the purpose of identifying collections for inclusion in Node. It has tried to be as exhaustive as possible, but excludes web pages on the Library's website, for example, a list of links to PDF files, such as [[https://www.lib.uchicago.edu/collex/collections/chicago-shimpo/][Chicago Shimpo]], or stand-alone sites that are not digital collections, e.g., [[https://klutznick.lib.uchicago.edu/][Philip M. Klutznick]].
