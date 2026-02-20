@@ -36,3 +36,10 @@ In Luna:
 The University of Chicago Map Collection
 North Korean Stamp Collection 
 #+END_SRC
+
+In Contemplation:
+#+BEGIN_SRC
+South Side Home Movie Project
+Learning Yucatec Maya
+Marathi Online
+#+END_SRC
