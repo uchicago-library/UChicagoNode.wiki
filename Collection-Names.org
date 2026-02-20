@@ -7,6 +7,8 @@ Collection names should be established at the start of any project. This has bee
 *Mapping Chicagoland: mapping-chicagoland*
 : Website:      https://node.uchicago.edu/collection/mapping-chicagoland
 : Email alias:  mapping-chicagoland@lib.uchicago.edu
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/mapping-chicagoland>
+: OAI-PMH:      <setSpec>mapping-chicagoland</setSpec>
 
 *Middle East Photograph Archive: middle-east-photograph-archive*
 : bag-info.txt: Collection-Name: middle-east-photograph-archive
