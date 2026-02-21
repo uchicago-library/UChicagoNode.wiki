@@ -20,15 +20,21 @@ Rose and Chess
 Yerkes Observatory Historical Collection
 #+END_SRC
 
-In the wings:
+On legacy platforms:
 #+BEGIN_SRC
-Chopin Early Editions
-Speculum Romanae Magnificentiae
-Goodspeed Manuscript Collection
-The Chicagoan
-Campus Publications
-The University of Chicago Photographic Archive
-ISAC (collections already in OCHRE include ISAC Demotic Ostraca, CEDAR Book of the Dead, CRANE, Tell Tayinat)
+Chopin Early Editions (Greenstone)
+Speculum Romanae Magnificentiae (Loris/Universal Viewer)
+Goodspeed Manuscript Collection (Loris/Universal Viewer)
+The Chicagoan (XTF)
+Campus Publications (XTF)
+#+END_SRC
+
+In OCHRE:
+#+BEGIN_SRC
+ISAC Demotic Ostraca
+CEDAR Book of the Dead
+CRANE
+Tell Tayinat
 #+END_SRC
 
 In Luna:
@@ -37,9 +43,10 @@ The University of Chicago Map Collection
 North Korean Stamp Collection 
 #+END_SRC
 
-In Contemplation:
+To be considered:
 #+BEGIN_SRC
-Sir Nicholas Bacon Collection of English Court and Manorial Documents circa 1200-1785
+The University of Chicago Photographic Archive (MS Access/MarkLogic)
+Sir Nicholas Bacon Collection of English Court and Manorial Documents circa 1200-1785 (SCRC Finding Aid with digitized content)
 South Side Home Movie Project
 Learning Yucatec Maya
 Marathi Online
