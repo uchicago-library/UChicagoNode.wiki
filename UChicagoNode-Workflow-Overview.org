@@ -1,26 +1,13 @@
-This document outlines the workflow between the Digitization Unit (DU) and the Digital Library Development Center (DLDC), the DU and the OCHRE Data Service (ODS), and ODS and the DLDC in the transfer of data and metadata for UChicagoNode.
+This document outlines the workflow between Digitization and the Digital Library Development Center (DLDC), the OCHRE Data Service (ODS) and Digitization, and ODS and the DLDC in the transfer of information for UChicagoNode.
 
-#+BEGIN_SRC
-                           (DU) Digital Preservation Specialist
-                                             X
-                                            / \
-                                           /   \
-                                          /     \ 
-                                   (1)   /       \  (2)
-                                        /         \
-                                       /           \ 
-                                      /             \
-                                     /               \
-    (ODS) Node Migration Specialist X _______________ X (DLDC) Library Digital Repository Manager
-                                             (3)
-#+END_SRC
+[[https://github.com/uchicago-library/UChicagoNode/blob/main/triangle.png]]
 
-(1) Preferred Workflow. Ideally, metadata, e.g., existing MARC records, will be made available to ODS before the DU starts processing materials. The metadata will be input into OCHRE, after which ODS will prepare IIIF manifests for image-based collections according to a template supplied for each collection by the DU. ODS will mint an [[https://arks.org/][ARK]] identifier for each item in a collection and convey the manifests to the DU, along with the collection name, e.g., social-scientists-map-chicago.[1] The DU will validate the manifests. The [[https://github.com/uchicago-library/UChicagoNode/wiki/Digital-Preservation-Specialist][Digital Preservation Specialist]] will use the [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt File Packaging Format]] to bag them together with preservation TIFF images, viewer access files (pyramidal TIFF images), METS files, ALTO files, OCR files, and any other related files. The bag will constitute an [[https://www2.archivists.org/groups/standards-committee/open-archival-information-system-oais][OAIS]] Submission Information Package (SIP) for the Library Digital Repository (LDR).  
+Preferred Workflow. Ideally, metadata, e.g., MARC records or EAD-encoded Special Collections finding aids, will be made available to ODS before Digitization starts processing materials. The metadata will be input into OCHRE, after which ODS will prepare IIIF manifests for image-based collections according to a template supplied for each collection by Digitization. ODS will mint an [[https://arks.org/][ARK]] identifier for each item in a collection and convey the manifests to Digitization, along with the collection name, e.g., social-scientists-map-chicago.[1] Digitization will validate the manifests. The [[https://github.com/uchicago-library/UChicagoNode/wiki/Digital-Preservation-Specialist][Digital Preservation Specialist]] will use the [[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt File Packaging Format]] to bag them together with preservation TIFF images, viewer access files (pyramidal TIFF images), METS files, ALTO files, OCR files, and any other related files. The bag will constitute an [[https://www2.archivists.org/groups/standards-committee/open-archival-information-system-oais][OAIS]] Submission Information Package (SIP) for the Library Digital Repository (LDR).  
 
-(1) Fallback workflow. Where metadata needs to be created or enhanced, and processing needs to begin, the DU will create provisional IIIF manifests for each item in an image-based collection, which the Digital Preservation Specialist will bag, together with, at minimum, preservation TIFF images and viewer access files (pyramidal TIFF images). The Digital Preservation Specialist will mint an ARK identifier for each bag. These bags will serve as SIPs for the LDR. When metadata work has been completed, final manifests will be generated from OCHRE, which will be validated and bagged in a second round of submission for the LDR.
+Fallback workflow. Where metadata needs to be created or enhanced, but processing needs to begin, Digitization will create provisional IIIF manifests for each item in an image-based collection, which the Digital Preservation Specialist will bag, together with, at minimum, preservation TIFF images and viewer access files (pyramidal TIFF images). The Digital Preservation Specialist will mint an ARK identifier for each bag. These bags will serve as SIPs for the LDR. When metadata work has been completed, final manifests will be generated from OCHRE, which will be validated and bagged in a second round of submission to the LDR.
 
-(2) In either workflow, a collection name, e.g., social-scientists-map-chicago,[1] must be included with the contents of a bag. Once the SIP has been transferred from the DU to the DLDC, the [[https://github.com/uchicago-library/UChicagoNode/wiki/Library-Digital-Repository-Manager][Library Digital Repository Manager]] will ingest the contents of the SIP into the [[https://ocfl.io/][OCFL]] filesystem hierarchy of the LDR.
+In either workflow, a collection name, e.g., social-scientists-map-chicago,[1] must be included with the contents of a bag. Once the SIP has been transferred from Digitization to the DLDC, the [[https://github.com/uchicago-library/UChicagoNode/wiki/Library-Digital-Repository-Manager][Library Digital Repository Manager]] will ingest the contents of the SIP into the [[https://ocfl.io/][OCFL]] filesystem hierarchy of the LDR.This is a necessary condition for ODS to publish a collection.
 
-(3) After a collection is published the DLDC will extract [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][RDF EDM]] triples for each resource from OCHRE.
+After ODS has published a collection, the DLDC will extract [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][RDF EDM]] triples for each resource from OCHRE.
 
 [1] [[https://github.com/uchicago-library/UChicagoNode/wiki/Collection-Names][Collection Names]].
