@@ -1,0 +1,4 @@
+2026-02-19
+
+[[https://github.com/uchicago-library/UChicagoNode/blob/main/iiif2.png]]
+
