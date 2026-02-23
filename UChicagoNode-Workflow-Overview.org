@@ -10,3 +10,5 @@ In either workflow, a collection name, e.g., social-scientists-map-chicago (see 
 
 When ODS has published a collection, the DLDC will extract [[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][RDF EDM]] triples for each resource from OCHRE.
 
+This document does not indicate how metadata will flow into ODS for OCHRE.
+
