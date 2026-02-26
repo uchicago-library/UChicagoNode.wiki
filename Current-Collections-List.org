@@ -20,7 +20,7 @@ Rose and Chess
 Yerkes Observatory Historical Collection
 #+END_SRC
 
-On legacy platforms:
+On older or duplicative platforms:
 #+BEGIN_SRC
 Chopin Early Editions (Greenstone)
 Speculum Romanae Magnificentiae (Loris/Universal Viewer)
