@@ -41,7 +41,6 @@ In Luna:
 #+BEGIN_SRC
 The University of Chicago Map Collection
 North Korean Stamp Collection 
-Japanese Woodcut Prints
 #+END_SRC
 
 To be considered:
@@ -49,6 +48,4 @@ To be considered:
 The University of Chicago Photographic Archive (MS Access/MarkLogic)
 Sir Nicholas Bacon Collection of English Court and Manorial Documents circa 1200-1785 (SCRC Finding Aid with digitized content)
 South Side Home Movie Project
-Learning Yucatec Maya
-Marathi Online
 #+END_SRC
