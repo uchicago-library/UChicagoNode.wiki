@@ -122,4 +122,29 @@ For OCFL:
 │        └─ ...
 #+end_example
 
-Here file.info.txt, which is a copy of bag-info.txt, replaces file.dc.xml.
+In the above, file.info.txt, which is a copy of bag-info.txt, is used instead of file.dc.xml or in addition to it, where it exists. Below is an example where both exist.
+
+#+begin_example
+|── bag-info.txt
+|    Bag-Software-Agent: bagit.py v1.9.0 <https://github.com/LibraryOfCongress/bagit-python>
+|    Bagging-Date: YYYY-MM-DD
+|    Collection-Name: university-of-chicago-convocation-programs
+|    External-Identifier: info:b2gg00s0zd8p
+|    Internal-Sender-Identifier: mvol-0447-2024-0601                                
+|    Resource-Title: University of Chicago Convocation Programs      
+|    Resource-Date: 2024-06-01                                                           
+|    Resource-Description: Programs for the University of Chicago's quarterly convocations. List names, honors, and degrees of graduates.                                                      
+|    Resource-Constraints: http://creativecommons.org/licenses/by-nc/4.0/
+|    Payload-Oxum: 123456789.0
+|    Source-Organization: University of Chicago Library, Digitization Unit
+#+end_example
+
+#+begin_example
+<?xml version="1.0"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dc:title>University of Chicago Convocation Programs</dc:title>
+<dc:date>2024-06-01</dc:date>
+<dc:identifier>b2gg00s0zd8p</dc:identifier>
+<dc:description>Programs for the University of Chicago's quarterly convocations. List names, honors, and degrees of graduates.</dc:description>
+#+end_example
+
