@@ -1,0 +1,17 @@
+#+BEGIN_EXAMPLE
+CB/MY get one manifest working to serve as a template
+MY notes changes in the working manifest and communicates that to CM
+CM communicate said changes to ODS
+ODS delivers new batch of 45 SSMC IIIF Manifests to Digitization
+MY creates a test bag for b2a1b2c3d4e5 and sends to SG
+SG unpacks
+CB tests
+If all clear 
+       then
+MY re-bags SSMC bags with updated manifests
+MY sends new bags to SG
+MY updates GitHub IIIF manifest documentation
+SG communicates to MA that new manifests are in place in OCFL
+MA communicates that to ODS
+      else GOTO top
+#+END_EXAMPLE
