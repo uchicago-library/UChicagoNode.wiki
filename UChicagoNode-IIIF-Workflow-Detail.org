@@ -1,17 +1,32 @@
 #+BEGIN_EXAMPLE
-CB/MY get one manifest working to serve as a template
-MY notes changes in the working manifest and communicates that to CM
-CM communicate said changes to ODS
-ODS delivers new batch of 45 SSMC IIIF Manifests to Digitization
-MY creates a test bag for b2a1b2c3d4e5 and sends to SG
-SG unpacks
-CB tests
-If all clear 
-       then
-MY re-bags SSMC bags with updated manifests
-MY sends new bags to SG
-MY updates GitHub IIIF manifest documentation
-SG communicates to MA that new manifests are in place in OCFL
-MA communicates that to ODS
-      else GOTO top
+1. CM creates a manifest template
+   CB tests it
+   If OK 
+       then
+   CM sends manifest to ODS
+       else return to 1
+
+2. ODS generates manifests on the basis of the template with descriptive metadata from OCHRE and sends to CM
+   MY creates a test bag with one of these for b2a1b2c3d4e5 and sends to SG
+   SG unpacks
+   CB tests
+   If OK
+    then go to 3
+    else 
+         CB communicates not OK to MY
+         CM communicates not OK to ODS
+         return to 2
+
+3. MY creates complete set of bags and sends to SG
+   SG unpacks
+   SG communicates to MA that new manifests are in place in OCFL
+   MA communicates that to ODS
+#+END_EXAMPLE
+
+#+BEGIN_EXAMPLE
+CB: Charles Blair (Director, Digital Library Development Center)
+CM: Christina Miranda (Head of Digitization)
+MA: Madeline Alft (UChicagoNode Project Manager)
+MY: Matt Yang (Digital Preservation Specialist)
+SG: Shawn Goodwin (Digital Repository Manager)
 #+END_EXAMPLE
