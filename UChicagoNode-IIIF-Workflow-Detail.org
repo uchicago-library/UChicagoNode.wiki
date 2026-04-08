@@ -2,9 +2,9 @@
 1. CM creates a manifest template
    CB tests it
    If OK 
-       then
+    then
    CM sends manifest to ODS
-       else return to 1
+    else return to 1
 
 2. ODS generates manifests on the basis of the template with descriptive metadata from OCHRE and sends to CM
 
@@ -22,9 +22,11 @@
    SG unpacks one bag
    CB tests the manifest
    If OK
-    then continue
-    else go to 4
-   SG communicates to MA and SS that new manifests are in place in OCFL
+    then 
+   SG unpacks the rest of the bags
+   SG communicates to MA and SS copying CB that new manifests are in place in OCFL
+    else return to 4
+   
 #+END_EXAMPLE
 
 #+BEGIN_EXAMPLE
