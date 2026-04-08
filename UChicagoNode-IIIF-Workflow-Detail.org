@@ -19,9 +19,12 @@
          begin again with 2
 
 4. MY creates complete set of bags and sends to SG
-   SG unpacks
-   SG communicates to MA that new manifests are in place in OCFL
-   MA communicates that to ODS
+   SG unpacks one bag
+   CB tests the manifest
+   If OK
+    then continue
+    else go to 4
+   SG communicates to MA and SS that new manifests are in place in OCFL
 #+END_EXAMPLE
 
 #+BEGIN_EXAMPLE
@@ -30,4 +33,5 @@ CM: Christina Miranda (Head of Digitization)
 MA: Madeline Alft (UChicagoNode Project Manager)
 MY: Matt Yang (Digital Preservation Specialist)
 SG: Shawn Goodwin (Digital Repository Manager)
+SS: Sandy Schloen (Manager, OCHRE Data Service)
 #+END_EXAMPLE
