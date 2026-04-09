@@ -24,7 +24,7 @@
    If OK
     then 
    SG unpacks the rest of the bags
-   SG emails MA and SS copying CB that new manifests are in place in OCFL
+   SG emails MA and SS copying CB and ML that new manifests are in place in OCFL
     else return to 4
    
 #+END_EXAMPLE
@@ -33,6 +33,7 @@
 CB: Charles Blair (Director, Digital Library Development Center)
 CM: Christina Miranda (Head of Digitization)
 MA: Madeline Alft (UChicagoNode Project Manager)
+ML: Molly Laumakis (UChicagoNode Data Migration Specialist)
 MY: Matt Yang (Digital Preservation Specialist)
 SG: Shawn Goodwin (Digital Repository Manager)
 SS: Sandy Schloen (Manager, OCHRE Data Service)
