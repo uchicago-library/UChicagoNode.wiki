@@ -73,6 +73,7 @@ data/
 |    Bag-Software-Agent: bagit.py v1.9.0 <https://github.com/LibraryOfCongress/bagit-python>
 |    Bagging-Date: 2026-01-22
 |    Collection-Name: social-scientists-map-chicago
+|    Constraints: CC BY-SA 4
 |    External-Identifier: info:b2gg00s0zd8p
 |    Internal-Sender-Identifier: G4104-C6-1933-U5-a                                 [this name/value pair must be included]
 |    Resource-Title: Map of Chicago, showing original subdivisions, 1830 to 1843    [omit this name/value pair if the value is unavailable]
