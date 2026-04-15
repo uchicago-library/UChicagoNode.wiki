@@ -130,7 +130,8 @@ In the above, file.info.txt, which is a copy of bag-info.txt, is used instead of
 |    Bag-Software-Agent: bagit.py v1.9.0 <https://github.com/LibraryOfCongress/bagit-python>
 |    Bagging-Date: YYYY-MM-DD
 |    Collection-Name: university-of-chicago-convocation-programs
-|    Constraints: https://rightsstatements.org/page/InC-NC/1.0/
+|    Constraints: For programs from 1893-1988: https://rightsstatements.org/page/NoC-US/1.0/
+|                 For programs from 1989-present: https://rightsstatements.org/page/InC-NC/1.0/
 |    External-Identifier: info:b2gg00s0zd8p
 |    Internal-Sender-Identifier: mvol-0447-2024-0601                                
 |    Resource-Title: University of Chicago Convocation Programs      
