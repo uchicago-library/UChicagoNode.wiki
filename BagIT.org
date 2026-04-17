@@ -134,8 +134,7 @@ In the above, file.info.txt, which is a copy of bag-info.txt, is used instead of
 |    Resource-Title: University of Chicago Convocation Programs      
 |    Resource-Date: 2024-06-01                                                           
 |    Resource-Description: Programs for the University of Chicago's quarterly convocations. List names, honors, and degrees of graduates.                                                      
-|    Resource-Constraints: For programs from 1893-1988: https://rightsstatements.org/page/NoC-US/1.0/
-|                          For programs from 1989-present: https://rightsstatements.org/page/InC-NC/1.0/
+|    Resource-Constraints: For programs from 1893-1988: https://rightsstatements.org/page/NoC-US/1.0/. For programs from 1989-present: https://rightsstatements.org/page/InC-NC/1.0/.
 |    Payload-Oxum: 123456789.0
 |    Source-Organization: University of Chicago Library, Digitization Unit
 #+end_example
