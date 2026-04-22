@@ -16,3 +16,22 @@ the Rights Statements Consortium should be used.
 #+END_QUOTE
 
 See the rest of the document at the URL above for important related information.
+
+Here are examples of usage in UChicagoNode.
+
+: These items are not in copyright in the United States and are free to use.
+: Link: https://rightsstatements.org/page/NoC-US/1.0/
+
+: These items are in copyright but free to use for non-commercial purposes.
+: Link: https://rightsstatements.org/page/InC-NC/1.0/
+
+: These items are free to use with attribution under CC BY-SA 4.
+: Link: https://creativecommons.org/licenses/by-sa/4.0/
+
+: This item has no known copyright.
+: Link: https://creativecommons.org/licenses/by-sa/4.0/
+
+: This work is in copyright. Non-commercial [Link: http://rightsstatements.org/vocab/InC-NC/1.0/] and educational [Link: http://rightsstatements.org/vocab/InC-EDU/1.0/] use are permitted.
+
+
+
