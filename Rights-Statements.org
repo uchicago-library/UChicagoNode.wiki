@@ -29,7 +29,7 @@ Here are examples of usage in UChicagoNode.
 : Link: https://creativecommons.org/licenses/by-sa/4.0/
 
 : This item has no known copyright.
-: Link: https://creativecommons.org/licenses/by-sa/4.0/
+: Link: https://rightsstatements.org/page/NKC/1.0/
 
 : This work is in copyright. Non-commercial [Link: http://rightsstatements.org/vocab/InC-NC/1.0/] and educational [Link: http://rightsstatements.org/vocab/InC-EDU/1.0/] use are permitted.
 
