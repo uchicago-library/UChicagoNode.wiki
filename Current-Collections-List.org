@@ -1,4 +1,6 @@
-Updated 2026-02-21
+As of 2026-04-28 the current state of progress is recorded on [[https://dldc.slack.com/docs/T0L3UDCNQ/F0ARYQ462LC][https://dldc.slack.com/docs/T0L3UDCNQ/F0ARYQ462LC]].
+
+The following was updated 2026-02-21.
 
 In Node:
 #+BEGIN_SRC
