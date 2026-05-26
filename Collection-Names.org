@@ -1,5 +1,14 @@
 Collection names should be established at the start of any project. This has been the traditional practice in the Library. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Spaces should be replaced by hyphens. Some example are listed below.
 
+*Chopin Early Editions: chopin-early-editions*
+: Website:      https://node.uchicago.edu/collection/chopin-early-editions
+
+*Goodspeed Manuscript Collection: goodspeed-manuscript-collection*
+: Website:      https://node.uchicago.edu/collection/goodspeed-manuscript-collection
+
+*Gregorian Chant Manuscripts: gregorian-chant-manuscripts*
+: Website:      https://node.uchicago.edu/collection/gregorian-chant-manuscripts
+
 *Guerrilla Television: guerrilla-television*
 : Website:      https://node.uchicago.edu/collection/guerrilla-television/
 : Email alias:  guerrilla-television@lib.uchicago.edu
@@ -21,6 +30,9 @@ Collection names should be established at the start of any project. This has bee
 *Modern Bengali Song: bengali-song*
 : Website:      https://node.uchicago.edu/collection/bengali-song
 : Email alias:  bengali-song@lib.uchicago.edu
+
+*Rose and Chess: rose-and-chess*
+: Website:      https://node.uchicago.edu/collection/rose-and-chess
 
 *Social Scientists Map Chicago: social-scientists-map-chicago*
 : bag-info.txt: Collection-Name: social-scientists-map-chicago
