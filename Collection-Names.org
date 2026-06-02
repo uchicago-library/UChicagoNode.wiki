@@ -1,32 +1,34 @@
-Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Collection names should be lower-cased; spaces should be replaced by hyphens. 
+Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Collection names should be lower-cased; spaces should be replaced by hyphens.
+
+*Campus Publications*: See under individual Campus Publications below.
 
 *Chopin Early Editions: chopin-early-editions*
 : bag-info.txt: Collection-Name: chopin-early-editions
-: Website: https://node.uchicago.edu/collection/chopin-early-editions/
+: Website:      https://node.uchicago.edu/collection/chopin-early-editions/
 : Bag location: /data/digital_collections_bags/chopin-early-editions/
-: RDF EDM: uchicago:inCollection <http://lib.uchicago.edu/chopin-early-editions>
-: OAI-PMH: <setSpec>chopin-early-editions</setSpec>
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/chopin-early-editions>
+: OAI-PMH:      <setSpec>chopin-early-editions</setSpec>
 
 *Digital South Asia Library: digital-south-asia-library*
 : bag-info.txt: Collection-Name: digital-south-asia-library
-: Website: https://node.uchicago.edu/collection/digital-south-asia-library/
+: Website:      https://node.uchicago.edu/collection/digital-south-asia-library/
 : Bag location: /data/digital_collections_bags/digital-south-asia-library/
-: RDF EDM: uchicago:inCollection <http://lib.uchicago.edu/digital-south-asia-library>
-: OAI-PMH: <setSpec>digital-south-asia-library</setSpec>
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/digital-south-asia-library>
+: OAI-PMH:      <setSpec>digital-south-asia-library</setSpec>
 
 *Goodspeed Manuscript Collection: goodspeed-manuscript-collection*
 : bag-info.txt: Collection-Name: goodspeed-manuscript-collection
-: Website: https://node.uchicago.edu/collection/goodspeed-manuscript-collection/
+: Website:      https://node.uchicago.edu/collection/goodspeed-manuscript-collection/
 : Bag location: /data/digital_collections_bags/goodspeed-manuscript-collection/
-: RDF EDM: uchicago:inCollection <http://lib.uchicago.edu/goodspeed-manuscript-collection>
-: OAI-PMH: <setSpec>goodspeed-manuscript-collection</setSpec>
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/goodspeed-manuscript-collection>
+: OAI-PMH:      <setSpec>goodspeed-manuscript-collection</setSpec>
 
 *Gregorian Chant Manuscripts: gregorian-chant-manuscripts*
 : bag-info.txt: Collection-Name: gregorian-chant-manuscripts
-: Website: https://node.uchicago.edu/collection/gregorian-chant-manuscripts/
+: Website:      https://node.uchicago.edu/collection/gregorian-chant-manuscripts/
 : Bag location: /data/digital_collections_bags/gregorian-chant-manuscripts/
-: RDF EDM: uchicago:inCollection <http://lib.uchicago.edu/gregorian-chant-manuscripts>
-: OAI-PMH: <setSpec>gregorian-chant-manuscripts</setSpec>
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/gregorian-chant-manuscripts>
+: OAI-PMH:      <setSpec>gregorian-chant-manuscripts</setSpec>
 
 
 *Guerrilla Television: guerrilla-television*
@@ -53,10 +55,10 @@ Collection names should be established at the start of any project. It has the b
 
 *Rose and Chess: rose-and-chess*
 : bag-info.txt: Collection-Name: rose-and-chess
-: Website: https://node.uchicago.edu/collection/rose-and-chess/
+: Website:      https://node.uchicago.edu/collection/rose-and-chess/
 : Bag location: /data/digital_collections_bags/rose-and-chess/
-: RDF EDM: uchicago:inCollection <http://lib.uchicago.edu/rose-and-chess>
-: OAI-PMH: <setSpec>rose-and-chess</setSpec>
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/rose-and-chess>
+: OAI-PMH:      <setSpec>rose-and-chess</setSpec>
 
 
 *Social Scientists Map Chicago: social-scientists-map-chicago*
@@ -73,7 +75,9 @@ Collection names should be established at the start of any project. It has the b
 : Website:      https://node.uchicago.edu/collection/university-of-chicago-convocation-programs/
 : Email alias:  [NONE: SCRC does not want it. Use https://www.lib.uchicago.edu/scrc/visiting/contact/]
 : Bag location: /data/digital_collections_bags/university-of-chicago-convocation-programs/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/campus-publications>
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-convocation-programs>
+: OAI-PMH:      <setSpec>campus-publications</setSpec>
 : OAI-PMH:      <setSpec>university-of-chicago-convocation-programs</setSpec>
 
 *Yerkes Observatory Historical Collection: yerkes-observatory-historical-collection*
