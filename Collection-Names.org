@@ -1,4 +1,4 @@
-Collection names should be established at the start of any project. This has been the traditional practice in the Library. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Spaces should be replaced by hyphens. Some example are listed below.
+Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Spaces should be replaced by hyphens. 
 
 *Chopin Early Editions: chopin-early-editions*
 : bag-info.txt: Collection-Name: chopin-early-editions
@@ -6,6 +6,13 @@ Collection names should be established at the start of any project. This has bee
 : Bag location: /data/digital_collections_bags/chopin-early-editions/
 : RDF EDM: uchicago:inCollection <http://lib.uchicago.edu/chopin-early-editions>
 : OAI-PMH: <setSpec>chopin-early-editions</setSpec>
+
+*Digital South Asia Library: digital-south-asia-library*
+: bag-info.txt: Collection-Name: digital-south-asia-library
+: Website: https://node.uchicago.edu/collection/digital-south-asia-library/
+: Bag location: /data/digital_collections_bags/digital-south-asia-library/
+: RDF EDM: uchicago:inCollection <http://lib.uchicago.edu/digital-south-asia-library>
+: OAI-PMH: <setSpec>digital-south-asia-library</setSpec>
 
 *Goodspeed Manuscript Collection: goodspeed-manuscript-collection*
 : bag-info.txt: Collection-Name: goodspeed-manuscript-collection
