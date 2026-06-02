@@ -1,4 +1,4 @@
-Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Spaces should be replaced by hyphens. 
+Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Collection names should be lower-cased; spaces should be replaced by hyphens. 
 
 *Chopin Early Editions: chopin-early-editions*
 : bag-info.txt: Collection-Name: chopin-early-editions
