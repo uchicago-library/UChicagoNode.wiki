@@ -1,6 +1,6 @@
 Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Collection names should be lower-cased; spaces should be replaced by hyphens.
 
-*Campus Publications*: See under individual Campus Publications below.
+*Campus Publications*: See under University of Chicago Convocation Programs; [add additional Campus Publications here as they are added to UChicagoNode].
 
 *Chopin Early Editions: chopin-early-editions*
 : bag-info.txt: Collection-Name: chopin-early-editions
@@ -77,7 +77,6 @@ Collection names should be established at the start of any project. It has the b
 : Bag location: /data/digital_collections_bags/university-of-chicago-convocation-programs/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/campus-publications>
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-convocation-programs>
-: OAI-PMH:      <setSpec>campus-publications</setSpec>
 : OAI-PMH:      <setSpec>university-of-chicago-convocation-programs</setSpec>
 
 *Yerkes Observatory Historical Collection: yerkes-observatory-historical-collection*
