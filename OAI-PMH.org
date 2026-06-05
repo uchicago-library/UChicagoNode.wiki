@@ -1,4 +1,190 @@
-* This is a continuation of [[https://uchicago.box.com/s/9p1y0jqej1b4k0iuyfaa9ed251z0g184][OAI-PMH]] in Box.
+The following is with reference to The Open Archives Initiative Protocol for Metadata Harvesting. The University of Chicago Library has supported an OAI-PMH provider since 2005. For background, see Muriel Foulonneau, Timothy W. Cole, Charles Blair, Peter C. Gorman, Kat Hagedorn, and Jenn Riley, “The CIC metadata portal: A Collaborative Effort in the Area of Digital Libraries”, Science & Technology Libraries, Vol. 26, No. 3/4, 2006, 111-135. Some of the examples below are taken from this implementation. The present goal is two-fold: (1) to leverage the OCHRE RDF EDM publication database to supply metadata for the OAI-PMH provider; (2) to implement the facility to publish metadata not just as Dublin Core but also according to the EDM specification. Both of these are explored in what follows. 
+
+OAI-PMH supports six verbs: 
+
+: "Identify"  
+: "ListMetadataFormats" 
+: "ListSets" 
+: "GetRecord" 
+: "ListIdentifiers" 
+: "ListRecords"  
+ 
+
+1 Identify 
+
+This is static content coming from the OAI-PMH provider itself. 
+
+https://oai-lib.lib.uchicago.edu/?verb=Identify 
+
+Note the following in the output:   
+
+: <sampleIdentifier>https://ark.lib.uchicago.edu/ark:61001/b25p7648f44x</sampleIdentifier> 
+
+2 ListMetadataFormats 
+
+https://oai.lib.uchicago.edu/?verb=ListMetadataFormats 
+
+This is static content coming from the OAI-PMH provider itself. Currently we support oai_dc (unqualified Dublin Core). 
+
+#+BEGIN_SRC
+<metadataFormat> 
+  <metadataPrefix>oai_dc</metadataPrefix> 
+  <schema>http://www.openarchives.org/OAI/2.0/oai_dc.xsd</schema>  
+  <metadataNamespace>http://www.openarchives.org/OAI/2.0/oai_dc/</metadataNamespace> 
+</metadataFormat> 
+#+END_SRC
+
+We need to add a metadataFormat for edm, so:  
+
+#+BEGIN_SRC
+<metadataFormat>  
+  <metadataPrefix>edm</metadataPrefix>  
+  <schema>http://www.europeana.eu/schemas/edm/EDM.xsd </schema>   
+  <metadataNamespace>http://www.europeana.eu/schemas/edm/</metadataNamespace> 
+</metadataFormat> 
+#+END_SRC
+
+The values of the schema and metadataNamespace elements are taken from https://oai.bnportugal.gov.pt/servlet/OAIHandler (see below). 
+
+3 ListSets 
+
+https://oai.lib.uchicago.edu/?verb=ListSets 
+
+Let’s query the RDF EDM publication database for this and parse the results, for example: 
+
+SELECT * { GRAPH ?g {}  
+
+ 
+<http://lib.uchicago.edu/cailla> 
+
+<http://lib.uchicago.edu/chopin> 
+
+<http://lib.uchicago.edu/dma> 
+
+<http://lib.uchicago.edu/mcmca> 
+
+<http://lib.uchicago.edu/mepa> 
+<http://lib.uchicago.edu/mlc> 
+
+<http://lib.uchicago.edu/speculum> 
+[etc.] 
+
+ 
+
+Make sure that named graphs are included for all triples in all collections in the RDF EDM triplestore; the above shows the convention we’re using for named graphs in SPARQL queries. 
+
+Named graphs will correspond to what OAI-PMH calls “sets”. 
+
+“a setSpec – a colon [:] separated list indicating the path from the root of the set hierarchy to the respective node. Each element in the list is a string consisting of any valid URI unreserved characters, which must not contain any colons [:]. Since a setSpec forms a unique identifier for the set within the repository, it must be unique for each set. Flat set organizations have only sets with setSpec that do not contain any colons [:].” The Open Archives Initiative Protocol for Metadata Harvesting. 2.6 Set 
+
+In light of this, let us not only eliminate the colons but also simplify the naming, since everything after “lib.uchicago.edu” must be unique to avoid collisions in the triplestore. Therefore, let’s call our sets “cailla”, “mepa”, mlc”, etc., which is also in conformity with current practice (“gms”, “ucpa”).  
+
+ 
+
+1 Each of our collections currently has a brief description. It is an open question at the moment where these brief “collection records” should be stored. However, since brief collection records will feature in the interface, it is reasonable to imagine they will exist in OCHRE and be exposed to the XML publication database. What we might want to do is add a dcterms:isPartOf [collection] to each ProvidedCHO, and in turn add a dcterms:hasPart [providedCHO] to each collection record, which will contain its description in dc:description. (We can consider the collection as a providedCHO.)  Note, however, that https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets does not include setDescription. 
+
+2 It seems easiest for programming purposes to use fn:collection predicates added to the ore:Aggregation (see General EDM Template) to support ListSets. 
+
+                                                        
+
+4 GetRecord 
+
+Here is the example from The Open Archives Initiative Protocol for Metadata Harvesting. 4.1 GetRecord 
+
+http://arXiv.org/oai2?verb=GetRecord&identifier=oai:arXiv.org:cs/0112017&metadataPrefix=oai_dc 
+
+ 
+<?xml version="1.0" encoding="UTF-8"?>  
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"  
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ 
+         http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"> 
+  <responseDate>2002-02-08T08:55:46Z</responseDate> 
+  <request verb="GetRecord" identifier="oai:arXiv.org:cs/0112017" 
+           metadataPrefix="oai_dc">http://arXiv.org/oai2</request> 
+  <GetRecord> 
+   <record>  
+    <header> 
+      <identifier>oai:arXiv.org:cs/0112017</identifier>  
+      <datestamp>2001-12-14</datestamp> 
+      <setSpec>cs</setSpec>  
+      <setSpec>math</setSpec> 
+    </header> 
+    <metadata> 
+      <oai_dc:dc  
+         xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"  
+         xmlns:dc="http://purl.org/dc/elements/1.1/"  
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+     xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/  
+       http://www.openarchives.org/OAI/2.0/oai_dc.xsd"> 
+        <dc:title>Using Structural Metadata to Localize Experience of  
+                  Digital Content</dc:title>  
+        <dc:creator>Dushay, Naomi</dc:creator> 
+        <dc:subject>Digital Libraries</dc:subject>  
+        <dc:description>With the increasing technical sophistication of  
+            both information consumers and providers, there is  
+            increasing demand for more meaningful experiences of digital  
+            information. We present a framework that separates digital  
+            object experience, or rendering, from digital object storage  
+            and manipulation, so the rendering can be tailored to  
+            particular communities of users. 
+        </dc:description>  
+        <dc:description>Comment: 23 pages including 2 appendices,  
+            8 figures</dc:description>  
+        <dc:date>2001-12-14</dc:date> 
+      </oai_dc:dc> 
+    </metadata> 
+  </record> 
+</GetRecord> 
+</OAI-PMH> 
+ 
+
+1 We note that this record belongs to two sets. (If one clicks on the link above, there is now only one, but we’re following the documentation as written.) The question arises how to engineer this for collections such as MLC, where a record might belong both to cailla and mlc; we’ve documented using fn:collection in the ore:Aggregation (General EDM Template).  
+
+2 We also note that the identifier appears in the header of the record. For a dc:identifier such as https://www.lib.uchicago.edu/ark:61001/b2m029n2bp5k this could be oai:ark:61001/b2m029n2bp5k. 
+
+ 
+
+5 ListIdentifiers 
+
+https://oai.lib.uchicago.edu/?verb=ListIdentifiers&metadataPrefix=oai_dc 
+<header> 
+<identifier>oai:lib.uchicago.edu:apf7-04079-012</identifier> 
+<datestamp>2021-03-08T14:51:52Z</datestamp> 
+<setSpec>ucpa</setSpec> 
+</header> 
+
+The identifier in an EDM-based implementation could be something like oai:ark:61001/b2m029n2bp5k, extracting it from the value of dc:identifier. 
+
+ 
+
+6 ListRecords 
+
+https://oai.lib.uchicago.edu/?verb=ListRecords&metadataPrefix=oai_dc 
+
+The specification ad loc. indicates that one can include the two following optional arguments: 
+
+ 
+
+    from an optional argument with a UTCdatetime value, which specifies a lower bound for datestamp-based selective harvesting. 
+
+    until an optional argument with a UTCdatetime value, which specifies a upper bound for datestamp-based selective harvesting. 
+
+ 
+
+The current OAI-PMH provider supports these. To do this with a provider pulling data from the RDF EDM triplestore, let’s consider using the ore:ResourceMap: 
+
+<b9m865s34c01/rem> 
+dcterms:creator <https://dldc.lib.uchicago.edu/> ; 
+dcterms:created "2022-02-09T11:21:52-06:00"^^xsd:dateTime ; 
+dcterms:modified "2022-02-09T11:21:52-06:00"^^xsd:dateTime ; 
+ore:describes <b9m865s34c01/aggregation> ; 
+a ore:ResourceMap . 
+
+If triples are added or modified, change dcterms:modified. The OAI-PMH provider will then query the triplestore to see whether new records have been created or modified after a set date. 
+
+In the current implementation, there is a mismatch between identifiers in the header and the body of a record in the response:  
+the first is a local identifier; the second is a persistent identifier. We need to derive the former from the latter as discussed above under GetRecord and ListIdentifiers. 
 
 The following are the verbs which an OAI-PMH provider must support.
 
