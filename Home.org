@@ -13,7 +13,7 @@ See also the [[https://github.com/uchicago-library/IIIF/wiki][IIIF]] documentati
 * Workflow
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/BagIT][BagIt]]*
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/B2C-and-B2B][B2C and B2B]]
-+ [[https://github.com/uchicago-library/UChicagoNode/wiki/Collection-Names][Collection Names]]
++ *[[https://github.com/uchicago-library/UChicagoNode/wiki/Collection-Names][Collection Names]]*
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Digital-Collections-Development-Workflow-Overview][Digital Collections Development Workflow Overview]]
 + [[https://docs.google.com/document/d/1kICROUz6fii0Ixk18xUFctMPEUCNJa6GYkL4Ku-uJcM/edit?usp=sharing][Digital Collections Project Workflow (HIVE documentation)]]
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/Preparing-Collections-for-UChicagoNode][Preparing Collections for UChicagoNode]]*
