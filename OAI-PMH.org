@@ -1,4 +1,6 @@
-The following is with reference to The Open Archives Initiative Protocol for Metadata Harvesting. The University of Chicago Library has supported an OAI-PMH provider since 2005. For background, see Muriel Foulonneau, Timothy W. Cole, Charles Blair, Peter C. Gorman, Kat Hagedorn, and Jenn Riley, “The CIC metadata portal: A Collaborative Effort in the Area of Digital Libraries”, Science & Technology Libraries, Vol. 26, No. 3/4, 2006, 111-135. Some of the examples below are taken from this implementation. The present goal is two-fold: (1) to leverage the OCHRE RDF EDM publication database to supply metadata for the OAI-PMH provider; (2) to implement the facility to publish metadata not just as Dublin Core but also according to the EDM specification. Both of these are explored in what follows. 
+This provides background for the implementation summarized in the [[https://dldc.lib.uchicago.edu/local/programming/oai-pmh.html][OAI-PMH]] documentation.
+
+The following is with reference to the [[https://www.openarchives.org/pmh/][Open Archives Initiative Protocol for Metadata Harvesting]]. The University of Chicago Library has supported an OAI-PMH provider since 2005. For background, see Muriel Foulonneau, Timothy W. Cole, Charles Blair, Peter C. Gorman, Kat Hagedorn, and Jenn Riley, “The CIC metadata portal: A Collaborative Effort in the Area of Digital Libraries”, Science & Technology Libraries, Vol. 26, No. 3/4, 2006, 111-135. Some of the examples below are taken from this implementation. The goal of the current implementation is two-fold: (1) to leverage the OCHRE RDF EDM publication database to supply metadata for the OAI-PMH provider; (2) to implement the facility to publish metadata not just as Dublin Core but also according to the EDM specification. Both of these are explored in what follows. 
 
 OAI-PMH supports six verbs: 
 
@@ -14,7 +16,7 @@ OAI-PMH supports six verbs:
 
 This is static content coming from the OAI-PMH provider itself. 
 
-https://oai-lib.lib.uchicago.edu/?verb=Identify 
+https://oai-pmh.lib.uchicago.edu/?verb=Identify 
 
 Note the following in the output:   
 
@@ -22,9 +24,9 @@ Note the following in the output:
 
 2 ListMetadataFormats 
 
-https://oai.lib.uchicago.edu/?verb=ListMetadataFormats 
+https://oai-pmh.lib.uchicago.edu/?verb=ListMetadataFormats 
 
-This is static content coming from the OAI-PMH provider itself. Currently we support oai_dc (unqualified Dublin Core). 
+This is static content coming from the OAI-PMH provider itself. This implementation supports oai_dc ([[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3][unqualified Dublin Core]]), which the protocol requires, and edm ([[https://pro.europeana.eu/page/edm-documentation][Europeana Data Model]]). 
 
 #+BEGIN_SRC
 <metadataFormat> 
