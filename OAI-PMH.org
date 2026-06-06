@@ -76,9 +76,9 @@ Named graphs will correspond to what OAI-PMH calls “sets”.
 
 In light of this, let us not only eliminate the colons but also simplify the naming, since everything after “lib.uchicago.edu” must be unique to avoid collisions in the triplestore. Therefore, we shall follow the convention of UChicagoNode [[https://github.com/uchicago-library/UChicagoNode/wiki/Collection-Names][Collection Names]], as shown above.
 
-1 Each of our collections currently has a brief description. It is an open question at the moment where these brief “collection records” should be stored. However, since brief collection records will feature in the interface, it is reasonable to imagine they will exist in OCHRE and be exposed to the XML publication database. What we might want to do is add a dcterms:isPartOf [collection] to each ProvidedCHO, and in turn add a dcterms:hasPart [providedCHO] to each collection record, which will contain its description in dc:description. (We can consider the collection as a providedCHO.)  Note, however, that https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets does not include setDescription. 
+1 Each of our collections currently has a brief description. It is an open question at the moment where these brief “collection records” should be stored. However, since brief collection records will feature in the interface, it is reasonable to imagine they will exist in OCHRE and be exposed to the XML publication database. What we might want to do is add a dcterms:isPartOf [collection] to each ProvidedCHO, and in turn add a dcterms:hasPart [providedCHO] to each collection record, which will contain its description in dc:description. (We can consider the collection as a providedCHO.)  Note, however, that [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets][https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets]] does not include setDescription. 
 
-2 It seems easiest for programming purposes to use fn:collection predicates added to the ore:Aggregation (see General EDM Template) to support ListSets. 
+2 It seems easiest for programming purposes to use fn:inCollection predicates added to the ore:Aggregation (see General EDM Template) to support ListSets. 
 
                                                         
 
