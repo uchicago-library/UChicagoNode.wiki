@@ -14,7 +14,7 @@ OAI-PMH supports six verbs:
 
 1 Identify 
 
-https://oai-pmh.lib.uchicago.edu/?verb=Identify 
+[[https://oai-pmh.lib.uchicago.edu/?verb=Identify][https://oai-pmh.lib.uchicago.edu/?verb=Identify]]
 
 This is static content coming from the OAI-PMH provider itself. 
 
@@ -24,7 +24,7 @@ Note the following in the output:
 
 2 ListMetadataFormats 
 
-https://oai-pmh.lib.uchicago.edu/?verb=ListMetadataFormats 
+[[https://oai-pmh.lib.uchicago.edu/?verb=ListMetadataFormats][https://oai-pmh.lib.uchicago.edu/?verb=ListMetadataFormats]]
 
 This is static content coming from the OAI-PMH provider itself. This implementation supports oai_dc ([[https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3][unqualified Dublin Core]]), which the protocol requires, and edm ([[https://pro.europeana.eu/page/edm-documentation][Europeana Data Model]]). 
 
@@ -48,7 +48,7 @@ The values of the schema and metadataNamespace elements for edm are taken from h
 
 3 ListSets 
 
-https://oai-pmh.lib.uchicago.edu/?verb=ListSets 
+[[https://oai-pmh.lib.uchicago.edu/?verb=ListSets][https://oai-pmh.lib.uchicago.edu/?verb=ListSets]]
 
 Let us query the RDF EDM publication database for this and parse the results, for example: 
 
