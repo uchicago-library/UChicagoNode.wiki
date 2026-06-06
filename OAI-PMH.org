@@ -78,9 +78,9 @@ In light of this, let us not only eliminate the colons but also simplify the nam
 
 1 Each of our collections currently has a brief description. It is an open question at the moment where these brief “collection records” should be stored. However, since brief collection records will feature in the interface, it is reasonable to imagine they will exist in OCHRE and be exposed to the XML publication database. What we might want to do is add a dcterms:isPartOf [collection] to each ProvidedCHO, and in turn add a dcterms:hasPart [providedCHO] to each collection record, which will contain its description in dc:description. (We can consider the collection as a providedCHO.)  Note, however, that [[https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets][https://oai.bnportugal.gov.pt/servlet/OAIHandler?verb=ListSets]] does not include setDescription. 
 
-2 It seems easiest for programming purposes to use fn:inCollection predicates added to the ore:Aggregation (see General EDM Template) to support ListSets. 
+2 It seems easiest for programming purposes to use fn:inCollection predicates added to the ore:Aggregation (see General EDM Template) to support ListSets.
 
-                                                        
+3 Let this be static content coming from the OAI-PMH provider itself, using the convention for named graphs and fn:inCollection for setSpec, using their normal spelled out forms for setName, and the contents of the corresponding About pages in UChicagoNode for the setDescription.
 
 4 GetRecord 
 
