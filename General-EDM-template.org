@@ -50,11 +50,7 @@ Local usage specifies the following:
 
 : uchicago:inCollection <http://lib.uchicago.edu/uchicagonode>
 
-In addition to uchicago:inCollection =<http://lib.uchicago.edu/uchicagonode>=, which local usage requires for the edm:ProvidedCHO, one or more additional uchicago:inCollection predicates should be specified, for example, =<http://lib.uchicago.edu/chopin>= in the case of Chopin Early Editions. In the case of the Mesoamerican Languages Collection, triples will include =<http://lib.uchicago.edu/mlc>=. However, in this case one will also want to distinguish the source of the metadata, whether CAILLA, MCMCA, or OLA. In this case, then, the result will be as follows:
-
-: uchicago:inCollection <http://lib.uchicago.edu/uchicagonode>
-: uchicago:inCollection <http://lib.uchicago.edu/mlc>
-: uchicago:inCollection <http://lib.uchicago.edu/cailla> OR <http://lib.uchicago.edu/mcmca> OR <http://lib.uchicago.edu/ola>
+In addition to uchicago:inCollection =<http://lib.uchicago.edu/uchicagonode>=, which local usage requires for the edm:ProvidedCHO, one or more additional uchicago:inCollection predicates should be specified, for example, =<http://lib.uchicago.edu/chopin-early-editions>= in the case of Chopin Early Editions.
 
 The following is an example of an ore:Aggregation. The order is specified by [[https://europeana.atlassian.net/wiki/x/IICHfQ][Europeana's documentation]].
 
