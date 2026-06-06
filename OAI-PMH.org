@@ -86,9 +86,9 @@ In light of this, let us not only eliminate the colons but also simplify the nam
 
 Here is the example from The Open Archives Initiative Protocol for Metadata Harvesting. 4.1 GetRecord 
 
-http://arXiv.org/oai2?verb=GetRecord&identifier=oai:arXiv.org:cs/0112017&metadataPrefix=oai_dc 
+: http://arXiv.org/oai2?verb=GetRecord&identifier=oai:arXiv.org:cs/0112017&metadataPrefix=oai_dc 
 
- 
+#+BEGIN_SRC 
 <?xml version="1.0" encoding="UTF-8"?>  
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"  
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
@@ -132,13 +132,11 @@ http://arXiv.org/oai2?verb=GetRecord&identifier=oai:arXiv.org:cs/0112017&metadat
   </record> 
 </GetRecord> 
 </OAI-PMH> 
- 
+#+END_SRC 
 
-1 We note that this record belongs to two sets. (If one clicks on the link above, there is now only one, but we’re following the documentation as written.) The question arises how to engineer this for collections such as MLC, where a record might belong both to cailla and mlc; we’ve documented using fn:collection in the ore:Aggregation (General EDM Template).  
+1 We note that this record belongs to two sets. (If one clicks on the link above, there is now only one, but we are following the documentation as written.) The question arises how to engineer this for collections such as Campus Publications, where a record might belong both to Campus Publications and (e.g.) Convocation Programs. See Section 2.6 Set of [[https://www.openarchives.org/OAI/openarchivesprotocol.html#Set][The Open Archives Initiative Protocol for Metadata Harvesting]].
 
-2 We also note that the identifier appears in the header of the record. For a dc:identifier such as https://www.lib.uchicago.edu/ark:61001/b2m029n2bp5k this could be oai:ark:61001/b2m029n2bp5k. 
-
- 
+2 We also note that the identifier appears in the header of the record. For this implementation it could be a dc:identifier such as https://ark.lib.uchicago.edu/ark:61001/b2m029n2bp5k.
 
 5 ListIdentifiers 
 
