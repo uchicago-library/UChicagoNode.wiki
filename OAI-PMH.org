@@ -14,9 +14,9 @@ OAI-PMH supports six verbs:
 
 1 Identify 
 
-This is static content coming from the OAI-PMH provider itself. 
-
 https://oai-pmh.lib.uchicago.edu/?verb=Identify 
+
+This is static content coming from the OAI-PMH provider itself. 
 
 Note the following in the output:   
 
@@ -48,30 +48,27 @@ The values of the schema and metadataNamespace elements for edm are taken from h
 
 3 ListSets 
 
-https://oai.lib.uchicago.edu/?verb=ListSets 
+https://oai-pmh.lib.uchicago.edu/?verb=ListSets 
 
-Let’s query the RDF EDM publication database for this and parse the results, for example: 
+Let us query the RDF EDM publication database for this and parse the results, for example: 
 
+#+BEGIN_SRC
 SELECT * { GRAPH ?g {}  
 
- 
-<http://lib.uchicago.edu/cailla> 
+<http://lib.uchicago.edu/chopin-early-editions>
+<http://lib.uchicago.edu/digital-south-asia-library>
+<http://lib.uchicago.edu/goodspeed-manuscript-collection>
+<http://lib.uchicago.edu/gregorian-chant-manuscripts>
+<http://lib.uchicago.edu/mapping-chicagoland>
+<http://lib.uchicago.edu/middle-east-photograph-archive>
+<http://lib.uchicago.edu/rose-and-chess>
+<http://lib.uchicago.edu/social-scientists-map-chicago>
+<http://lib.uchicago.edu/speculum-romanae-magnifientiae>
+<http://lib.uchicago.edu/university-of-chicago-convocation-programs>
+<http://lib.uchicago.edu/yerkes-observatory-historical-collection>
+#+END_SRC
 
-<http://lib.uchicago.edu/chopin> 
-
-<http://lib.uchicago.edu/dma> 
-
-<http://lib.uchicago.edu/mcmca> 
-
-<http://lib.uchicago.edu/mepa> 
-<http://lib.uchicago.edu/mlc> 
-
-<http://lib.uchicago.edu/speculum> 
-[etc.] 
-
- 
-
-Make sure that named graphs are included for all triples in all collections in the RDF EDM triplestore; the above shows the convention we’re using for named graphs in SPARQL queries. 
+Make sure that named graphs are included for all triples in all collections in the RDF EDM triplestore; the above shows the convention used for named graphs in SPARQL queries. 
 
 Named graphs will correspond to what OAI-PMH calls “sets”. 
 
