@@ -1,6 +1,6 @@
 Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Collection names should be lower-cased; spaces should be replaced by hyphens.
 
-*Campus Publications*: See under University of Chicago Convocation Programs; [add additional Campus Publications here as they are added to UChicagoNode].
+*Campus Publications*: See University of Chicago Campus Publications.
 
 *Chopin Early Editions: chopin-early-editions*
 : bag-info.txt: Collection-Name: chopin-early-editions
@@ -60,7 +60,6 @@ Collection names should be established at the start of any project. It has the b
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/rose-and-chess>
 : OAI-PMH:      <setSpec>rose-and-chess</setSpec>
 
-
 *Social Scientists Map Chicago: social-scientists-map-chicago*
 : bag-info.txt: Collection-Name: social-scientists-map-chicago
 : Website:      https://node.uchicago.edu/collection/social-scientists-map-chicago/
@@ -69,6 +68,9 @@ Collection names should be established at the start of any project. It has the b
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
 : OAI-PMH:      <setSpec>social-scientists-map-chicago</setSpec>
 
+*University of Chicago Campus Publications: university-of-chicago-campus-publictions*
+
+See under University of Chicago Convocation Programs; [add additional Campus Publications here as they are added to UChicagoNode].
 
 *University of Chicago Convocation Programs: university-of-chicago-convocation-programs*
 : bag-info.txt: Collection-Name: university-of-chicago-convocation-programs
