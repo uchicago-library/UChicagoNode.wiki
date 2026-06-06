@@ -36,8 +36,6 @@ This is static content coming from the OAI-PMH provider itself. This implementat
 </metadataFormat> 
 #+END_SRC
 
-We need to add a metadataFormat for edm, so:  
-
 #+BEGIN_SRC
 <metadataFormat>  
   <metadataPrefix>edm</metadataPrefix>  
@@ -46,7 +44,7 @@ We need to add a metadataFormat for edm, so:
 </metadataFormat> 
 #+END_SRC
 
-The values of the schema and metadataNamespace elements are taken from https://oai.bnportugal.gov.pt/servlet/OAIHandler (see below). 
+The values of the schema and metadataNamespace elements for edm are taken from https://oai.bnportugal.gov.pt/servlet/OAIHandler (see below). 
 
 3 ListSets 
 
