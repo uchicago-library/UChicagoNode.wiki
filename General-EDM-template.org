@@ -63,7 +63,7 @@ edm:isShownBy <b20x2w73r321/file.wav> ;
 edm:object "https://www.lib.uchicago.edu/dl/images/audio.jpg" ;[1]                                                                        
 edm:provider "University of Chicago Library" ;                                                                                        
 edm:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;[2]                                                                      
-uchicago:inCollection <http://lib.uchicago.edu/uchicagonode>, <http://lib.uchicago.edu/mesoamerican-languages-collection>, <http://lib.uchicago.edu/online-language-archive> ;                                       
+uchicago:inCollection <lib.uchicago.edu/uchicagonode>, <lib.uchicago.edu/mesoamerican-languages-collection>, <lib.uchicago.edu/online-language-archive> ;                                       
 ore:isDescribedBy <b9m865s34c01/rem> ;                                                                                                
 a ore:Aggregation .
 #+END_SRC
