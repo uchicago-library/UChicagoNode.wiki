@@ -68,6 +68,8 @@ ore:isDescribedBy <b9m865s34c01/rem> ;
 a ore:Aggregation .
 #+END_SRC
 
+See also [[https://github.com/uchicago-library/UChicagoNode/wiki/Notes][https://github.com/uchicago-library/UChicagoNode/wiki/Notes]] for collections which may belong to more than one collection other than <lib.uchicago.edu/uchicagonode>.
+
 The ore:Aggregation may contain edm:hasView (the value is a link to edm:WebResource). See [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AhasView][https://europeana.atlassian.net/wiki/spaces/EF/pages/2106032160/ore+Aggregation#edm%3AhasView]] for usage.
 
 [1] The URL of a representation of the CHO which will be used for generating previews for use in the Europeana portal.
