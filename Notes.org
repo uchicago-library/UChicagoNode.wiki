@@ -1,3 +1,19 @@
 [[https://www.archivesportaleurope.net/uploads/files/2024_apeEAD2EDM.pdf][EAD to EDM crosswalk]]
 
 [[https://europeana.atlassian.net/wiki/spaces/EF/pages/2324463617/Dataset+download+and+OAI-PMH+service][Dataset download and OAI-PMH service]]
+
+Mark those MLC records coming from OLA as follows:
+
+: uchicago:inCollection <lib.uchicago.edu/uchicagonode>
+: uchicago:inCollection <lib.uchicago.edu/mesoamerican-languages-collection>
+: uchicago:inCollection <lib.uchicago.edu/online-language-archive>
+
+Those from CAILLA:
+: uchicago:inCollection <lib.uchicago.edu/uchicagonode>
+: uchicago:inCollection <lib.uchicago.edu/mesoamerican-languages-collection>
+: uchicago:inCollection <lib.uchicago.edu/chicago-archive-of-the-indigenous-languages-of-latin-america>
+
+Those from MCMA:
+: uchicago:inCollection <lib.uchicago.edu/uchicagonode>
+: uchicago:inCollection <lib.uchicago.edu/mesoamerican-languages-collection>
+: uchicago:inCollection <lib.uchicago.edu/microfilm-collection-of-manuscripts-on-cultural-anthropology>
