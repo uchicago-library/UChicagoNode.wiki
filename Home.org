@@ -23,14 +23,15 @@ See also the [[https://github.com/uchicago-library/IIIF/wiki][IIIF]] documentati
 
 * Linked Data
 
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/Blank-Nodes][Blank Nodes]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/OAI-PMH][EDM -> OAI-PMH]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Europeana-Data-Model-(EDM)][Europeana Data Model (EDM)]] 
 + *[[https://github.com/uchicago-library/UChicagoNode/wiki/General-EDM-template][General EDM template]]*
-+ *[[https://github.com/uchicago-library/UChicagoNode/wiki/Required-Elements][Required Elements for the ProvidedCHO]]*
-+ [[https://github.com/uchicago-library/UChicagoNode/wiki/OAI-PMH][EDM -> OAI-PMH]]
-+ [[https://github.com/uchicago-library/UChicagoNode/wiki/Blank-Nodes][Blank Nodes]]
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/Loading-Triples][Loading Triples into MarkLogic]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Prefixes][Name Space Definitions]]
-+ [[https://github.com/uchicago-library/UChicagoNode/wiki/Turtle-Example][Turtle Example]]
 + [[https://github.com/uchicago-library/UChicagoNode/wiki/Notes][Notes]]
++ *[[https://github.com/uchicago-library/UChicagoNode/wiki/Required-Elements][Required Elements for the ProvidedCHO]]*
++ [[https://github.com/uchicago-library/UChicagoNode/wiki/Turtle-Example][Turtle Example]]
 
 
 * Metadata
