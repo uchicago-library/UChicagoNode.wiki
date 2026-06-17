@@ -34,9 +34,9 @@ b2n88mp9vs7k/
 |    ...
 |  
 |── fetch.txt
-|    https://s4.lib.uchicago.edu/pres-xfer/pres2025-0001/preservation/pres2025-0001_0001.pf.tif
+|    https://s8.lib.uchicago.edu/pres-xfer/pres2025-0001/preservation/pres2025-0001_0001.pf.tif
 |         216951362 data/pres2025-0001/preservation/pres2025-0001_0001.pf.tif                           
-|    https://s4.lib.uchicago.edu/pres-xfer/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
+|    https://s8.lib.uchicago.edu/pres-xfer/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
 |         219868123 data/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
 |    ...
 |
@@ -103,7 +103,7 @@ In these examples, the first "0001" after "pres2025" is part of the DU identifie
 
 Here is a previously produced bag for a deposit for one of our digital collections which has not yet been moved into the OCFL file hierarchy in the LDR:
 #+begin_example
-s4:/data/digital_collections_bags/guerrilla_television/MB_123-146/MB_Backup_123
+s8:/data/digital_collections_bags/guerrilla_television/MB_123-146/MB_Backup_123
 bag-info.txt            bagit.txt               data                    manifest-sha512.txt     tagmanifest-sha512.txt
 #+end_example
 
