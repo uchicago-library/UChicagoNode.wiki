@@ -1,9 +1,9 @@
 #+BEGIN_EXAMPLE
 1. CM creates a manifest template
-   CB tests it
+   MY tests it
    If OK 
     then
-   CM sends manifest to ODS
+   CM or MY sends manifest to ODS
     else return to 1
 
 2. ODS generates manifests on the basis of the template with descriptive metadata from OCHRE and sends to CM
