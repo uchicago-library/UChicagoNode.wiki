@@ -68,10 +68,6 @@ Collection names should be established at the start of any project. It has the b
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
 : OAI-PMH:      <setSpec>social-scientists-map-chicago</setSpec>
 
-*University of Chicago Campus Publications: university-of-chicago-campus-publictions*
-
-See under University of Chicago Convocation Programs; [add additional Campus Publications here as they are added to UChicagoNode].
-
 *University of Chicago Convocation Programs: university-of-chicago-convocation-programs*
 : bag-info.txt: Collection-Name: university-of-chicago-convocation-programs
 : Website:      https://node.uchicago.edu/collection/university-of-chicago-convocation-programs/
