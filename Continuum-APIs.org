@@ -1,0 +1,6 @@
+: https://continuum.lib.uchicago.edu/file/b25p7648f44x/ This is a preservation file.
+: https://continuum.lib.uchicago.edu/file/b25p7648f44y/00000001 This is a preservation file, one page of a multi-part resource.
+: https://continuum.lib.uchicago.edu/file/b25p7648f44y/pdf This is a PDF file for a resource.
+: https://continuum.lib.uchicago.edu/file/b25p7648f44x/file.manifest.json This is a specific file (it has a file extension).
+
+These files are returned via API because in no case is the version known (Continuum is versioned), and in the case of preservation files permissions have to be looked up before a file can be delivered.
