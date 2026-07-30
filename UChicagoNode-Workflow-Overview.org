@@ -1,5 +1,3 @@
-This document outlines the workflow between Digitization and the Digital Library Development Center (DLDC), the OCHRE Data Service (ODS) and Digitization, and ODS and the DLDC in the transfer of information for UChicagoNode.
-
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/triangle.png]]
 
 
