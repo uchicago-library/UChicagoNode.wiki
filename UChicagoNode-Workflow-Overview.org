@@ -1,4 +1,4 @@
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/triangle.png]]
 
 
-Bags consist of IIIF manifests, preservation files, and derivative files. The B2C interface depends on the IIIF manifest and image servers which the DLDC maintains. The B2B interface depends on descriptive metadata from ODS and technical metadata from Continuum, which the DLDC maintainss.
+Bags consist of IIIF manifests, preservation files, and derivative files. The B2C interface depends on the IIIF manifest and image servers which the DLDC maintains. The B2B interface depends on descriptive metadata from ODS and technical metadata from the Continuum digital preservation repository, which the DLDC maintains.
