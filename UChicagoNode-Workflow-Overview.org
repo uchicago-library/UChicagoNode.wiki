@@ -3,3 +3,4 @@ This document outlines the workflow between Digitization and the Digital Library
 [[https://github.com/uchicago-library/UChicagoNode/blob/main/triangle.png]]
 
 
+Bags consist of IIIF manifests, preservation files, and derivatives. The triples ODS generates are for the edm:providedCHO.
