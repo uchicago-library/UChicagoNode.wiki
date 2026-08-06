@@ -1,4 +1,4 @@
-To download a preservation file from a single-part resource:
+To download a preservation file of a single-part resource:
 
 [[https://ark.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres][https://ark.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres]]
 
