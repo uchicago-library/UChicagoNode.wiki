@@ -1,8 +1,11 @@
-To download a preservation file from a single-part resource
-: https://ark.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres
+To download a preservation file from a single-part resource:
 
-To download a preservation file from a multi-part resource
-: https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/00000002/pres
+[[https://ark.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres][https://ark.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres]]
 
-To download a PDF file for a resource
-: https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/pdf  
+To download a preservation file from a multi-part resource:
+
+[[https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/00000002/pres][https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/00000002/pres]]
+
+To download a PDF file for a resource:
+
+[[https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/pdf][https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/pdf]]
