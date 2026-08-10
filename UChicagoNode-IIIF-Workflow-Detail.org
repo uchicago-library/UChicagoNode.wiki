@@ -57,10 +57,10 @@ New Workflow.
    SG communicates to MA that the process has been completed for that collection
 
 4. MA gives ODS a green light for publication as far as this aspect of the workflow is concerned
-
-[1] In OCFL the v1 manifest may or may not be in v1 of the pairtree. For new deposits, it will be. For existing deposits which lack manifests it will not be.
    
 #+END_EXAMPLE
+
+[1] In OCFL the v1 manifest may or may not be in v1 of the pairtree. For new deposits, it will be. For existing deposits which lack manifests it will not be.
 
 #+BEGIN_EXAMPLE
 CB: Charles Blair (Director, Digital Library Development Center)
