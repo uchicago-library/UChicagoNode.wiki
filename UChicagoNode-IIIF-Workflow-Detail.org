@@ -1,3 +1,5 @@
+Old Workflow.
+
 #+BEGIN_EXAMPLE
 1. CM creates a manifest template
    MY tests it
@@ -26,6 +28,35 @@
    SG unpacks the rest of the bags
    SG emails MA and SS copying CB and ML that new manifests are in place in OCFL
     else return to 4
+   
+#+END_EXAMPLE
+
+New Workflow.
+
+#+BEGIN_EXAMPLE
+ 1. CM creates a provisional manifest
+    MY tests it
+    If OK
+    then MY creates a test bag with one of these for b2a1b2c3d4e5 and sends to SG
+         SG unpacks
+         CB tests
+         If OK
+         then CM creates provisional manifests for all items in the collection
+
+2. MY creates a complete set of bags, including provisional manifests, preservation files, and viewer access files, and sends to SG
+   SG unpacks one bag and gives CB the ARK ID
+   CB tests the manifest (this is a belt and suspenders approach to manifest accuracy in case a breaking change has inadvertently crept in)
+   If OK
+   then SG unpacks the rest of the bags and gives MA the ARK IDs for the-collection-name
+        MA gives ODS the ARK IDs for the-collection-name when requested
+
+3. ODS uses the ARK IDs to (among other things) create final manifests
+   ODS makes final manifests available to Digitization (these will need to indicate the ARK identifiers, which somewhere they should)
+   MY creates bags containing the final manifests and sends to SG
+   SG unpacks the bags and deposits the final manifests as vN, where N is greater than the version of the provisional manifests in the OCFL pairtree corresponding to their ARK IDs
+   SG communicates to MA that the process has been completed for that collection
+
+4. MA spot-checks the new collection and gives ODS a green light for publication as far as this aspect of the workflow is concerned
    
 #+END_EXAMPLE
 
