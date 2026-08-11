@@ -2,3 +2,5 @@
 
 
 Bags consist of IIIF manifests, preservation files, and derivative files. The B2B interface depends on descriptive metadata from ODS and technical metadata from the Continuum digital preservation repository, which the DLDC maintains. The B2C interface depends on the IIIF manifest and image servers, which the DLDC maintains. 
+
+Note: The work flows from Digitization to the DLDC to ODS, and in the case of v2 manifests, back to Digitization, from which the flow picks up again from that point. Because the work flows through three units, it can be viewed as describing a triangle. Because the flow is unidirectional, it can be conceived of as being linear: there is no back and forth.
