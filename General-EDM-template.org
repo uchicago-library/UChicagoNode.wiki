@@ -59,7 +59,7 @@ The following is an example of an ore:Aggregation. The order is specified by [[h
 edm:aggregatedCHO <b20x2w73r321> ;                                                                                                    
 edm:dataProvider "University of Chicago Library" ;                                                                                    
 edm:isShownAt <b20x2w73r321> ;                                                                                                        
-edm:isShownBy <b20x2w73r321/file.wav> ;                                                                                               
+edm:isShownBy <b20x2w73r321/pres> ;                                                                                               
 edm:object "https://www.lib.uchicago.edu/dl/images/audio.jpg" ;[1]                                                                        
 edm:provider "University of Chicago Library" ;                                                                                        
 edm:rights "https://rightsstatements.org/vocab/NoC-US/1.0/" ;[2]                                                                      
