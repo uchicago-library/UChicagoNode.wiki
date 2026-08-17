@@ -4,3 +4,18 @@
 Bags consist of IIIF manifests, preservation files, and derivative files. The B2B interface depends on descriptive metadata from ODS and technical metadata from the Continuum digital preservation repository, which the DLDC maintains. The B2C interface depends on the IIIF manifest and image servers, which the DLDC maintains. 
 
 Note: The work flows from Digitization to the DLDC to ODS, and in the case of v2 manifests, back to Digitization, from which the flow picks up again from that point. Because the work flows through three units, it can be viewed as describing a triangle. Because the flow is unidirectional, it can be conceived of as being linear: there is no back and forth.
+
+Here is a fuller overview, involving Cataloging.
+
+#+BEGIN_SRC
+Step 1: Scanning and Cataloging Record Review/Update
+Step 2: File Package, Inventory of Objects Finalized, Manifest Creation
+Step 3: Bagging/ARK Minting/Ingest into Respository
+Step 4: ARK identifiers and OCLC numbers are delivered to Technical Services AND ODS. 
+        Assuming by way of example the ARK identifier b2zz80z38w31, Technical Services will use the following template for
+        constructing the 856 delimiter u: 
+        https://ark.lib.uchicago.edu/ark:61001/b2zz80z38w31. ODS will use the following template for constructing the URL to a IIIF manifest: 
+        https://manifest.lib.uchicago.edu/b2zz80z38w31.
+Step 5: Copy Cataloging, and OCLC/FOLIO Metadata added into OCHRE
+Step 6: Metadata is exported from OCHRE and added into the manifests by Matt and rebagged
+#+END_SRC
