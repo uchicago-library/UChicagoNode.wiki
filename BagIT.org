@@ -64,7 +64,6 @@ data/
     │   ├── pres2025-0001_0002.txt
     │   └── ...
     ├── pres2025-0001.mets.xml          # METS file (preservation metadata)
-    ├── pres2025-0001.struct.txt        # Logical structure (e.g., TOC, reading order)
     ├── pres2025-0001.txt               # Full-book OCR
     ├── pres2025-0001.pdf               # Access PDF
     └── pres2025-0001.manifest.json     # IIIF Presentation 3.0 manifest
