@@ -1,38 +1,3 @@
-Old Workflow.
-
-#+BEGIN_EXAMPLE
-1. CM creates a manifest template
-   MY tests it
-   If OK 
-    then
-   CM or MY sends manifest to ODS
-    else return to 1
-
-2. ODS generates manifests on the basis of the template with descriptive metadata from OCHRE and sends to CM
-
-3. MY creates a test bag with one of these for b2a1b2c3d4e5 and sends to SG
-   SG unpacks
-   CB tests
-   If OK
-    then go to 4
-    else 
-         CB communicates not OK to MY
-         MY communicates not OK to ODS
-         begin again with 2
-
-4. MY creates complete set of bags and sends to SG
-   SG unpacks one bag
-   CB tests the manifest
-   If OK
-    then 
-   SG unpacks the rest of the bags
-   SG emails MA and SS copying CB and ML that new manifests are in place in OCFL
-    else return to 4
-   
-#+END_EXAMPLE
-
-New Workflow.
-
 #+BEGIN_EXAMPLE
  1. CM creates a v1 manifest[1]
     MY tests it
