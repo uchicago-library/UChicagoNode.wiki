@@ -16,7 +16,7 @@ To download an OCR file of a single-part resource or full-book OCR:
 
 To download an OCR file of one part of a multi-part resource:
 
-[[https://ark.lib.uchicago.edu/ark:61001//00000002/ocr][https://ark.lib.uchicago.edu/ark:61001//00000002/ocr]]
+[[https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx/00000002/ocr][https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx/00000002/ocr]]
 
 To download a METS file: 
 
