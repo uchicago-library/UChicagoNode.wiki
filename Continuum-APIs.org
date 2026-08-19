@@ -20,7 +20,7 @@ To download an OCR file of one part of a multi-part resource:
 
 To download a METS file: 
 
-[[https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/mets][https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/mets]]
+[[https://ark.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/mets][https://ark.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/mets]]
 
 To download an ALTO file of one part of a multi-part resource:
 
