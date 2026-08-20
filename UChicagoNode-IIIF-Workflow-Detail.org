@@ -1,3 +1,5 @@
+See also [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Overview][UChicagoNode Workflow Overview]].
+
 #+BEGIN_EXAMPLE
  1. CM creates a v1 manifest[1]
     MY tests it
