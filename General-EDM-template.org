@@ -192,11 +192,11 @@ Namespaces used in this document:
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ebucore: <https://www.ebu.ch/metadata/ontologies/ebucore/> .
+@prefix ebucore: <http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#> .
 @prefix edm: <http://www.europeana.eu/schemas/edm/> .
 @prefix erc: <http://purl.org/kernel/elements/1.1/> .
 @prefix ore: <http://www.openarchives.org/ore/terms/> .
-@prefix premis: <https://id.loc.gov/ontologies/premis−3−0−0.html> .
+@prefix premis: <http://www.loc.gov/premis/rdf/v3/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix uchicago: <http://lib.uchicago.edu/> .
