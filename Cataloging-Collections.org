@@ -1,20 +1,25 @@
 All of the collections in UChicagoNode should have entries in OCLC. Because of how Library cataloging is performed, the records will appear both in WorldCat and in the Library catalog. This will allow the discovery of collections in Node from other, larger utilities. The procedure is as follows. It should be initiated once the collection has been published in Node, and not before.
 
 1. Madeline Alft requests Matt Yang to generate an ARK ID (e.g., b2xxxxxxxxxx) for a published collection using its name as established in [[https://github.com/uchicago-library/UChicagoNode/wiki/Collection-Names][Collection Names]].
-2. Madeline Alft gives that ARK ID (e.g., b2xxxxxxxxxx) and the collection name (e.g., either Modern Bengali Song or modern-bengali-song) to Charles Blair.
+2. Madeline Alft gives that ARK ID (e.g., b2xxxxxxxxxx) and the collection name code (e.g.,modern-bengali-song[1]) to Charles Blair.
 3. Charles Blair will then give Madeline Alft the persistent link to the Node landing page for that collection, e.g., https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx, who will check that the persistent link works.
-4. Madeline Alft will then request of Rene Martonik that the collection be cataloged, giving Rene the user-facing name of the collection (e.g., Modern Bengali Song[1]) and the persistent link (e.g., https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx). The collection name will serve as the title of the collection. The persistent link will point to the landing page that will be used in cataloging the collection in OCLC. The landing page will serve as the target of the persistent link to the collection in the cataloging record.
-[1] This is what will be searched in WorldCat and the Library catalog.
+4. Madeline Alft will then request of Rene Martonik that the collection be cataloged, giving Rene the user-facing name of the collection (e.g., Modern Bengali Song[2]) and the persistent link (e.g., https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx). The collection name will serve as the title of the collection. The persistent link will point to the landing page that will be used in cataloging the collection in OCLC. The landing page will serve as the target of the persistent link to the collection in the cataloging record.
+
+[1] This is to avoid having to infer the collection name code perhaps incorrectly from collection names such as Rose & Chess; the collection name code will be rose-and-chess.
+
+[2] This is what will be searched in WorldCat and the Library catalog.
 
 Existing digital collections will already have collection pages in OCLC and the Library catalog. These will need to have the links changed to point to the collections in Node. Steps 1-3 remain the same. Step 4 changes.
 
 4. Madeline Alft will give Rene Martonik the URL of the existing catalog record for the collection and request that the 856 field be changed to reflect the new the persistent link (e.g., https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx). 
 
-======================================================================================================================
+===============================
+In UChicago Node: Not Cataloged
+===============================
 
-- Guerrilla Television: not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+- Guerrilla Television: 856: [Need Matt to assign ARK ID; Charles to activate URL.]
 
-- Mapping Chicagoland: not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+- Mapping Chicagoland: 856: [Need Matt to assign ARK ID; Charles to activate URL.]
 
 - Middle East Photograph Archive: cataloged, but needs the following changes.
 
@@ -23,5 +28,28 @@ Existing digital collections will already have collection pages in OCLC and the 
 :  856     4       0       |u http://www.lib.uchicago.edu/e/su/mideast/PhotoArchive.html
 
   with https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx [Matt to assign ARK ID; Charles to activate URL.]
-- Modern Bengali Song: not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
-- Social Scientists Map Chicago: cataloged.
+- Modern Bengali Song: 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+
+===============================
+In UChicago Node: Cataloged
+===============================
+
+- Social Scientists Map Chicago: 
+
+All 46 items in this collection have a 710 field with the collection name, which ensures that a search for "Social Scientists Map Chicago" will return results in both WorldCat and the Library catalog.
+
+===============================
+In Staging
+===============================
+
+- Chopin Early Editions
+- Gregorian Chant Manuscripts
+- Hanna Papanek Photograph Collection
+- [Islamic Lithographs]
+- [Mesoamerican Languages Collection]
+- [Online Language Archive]
+- Rose & Chess
+- University of Chicago Campus Publications
+
+
+Brackets around a collection name indicate that the processing of the collection is on hold.
