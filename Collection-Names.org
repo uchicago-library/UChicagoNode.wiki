@@ -12,12 +12,12 @@ Collection names should be established at the start of any project. It has the b
 : Website:      https://node.uchicago.edu/collection/digital-south-asia-library:/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/digital-south-asia-library:>
 : OAI-PMH:      <setSpec>digital-south-asia-library:</setSpec>
-*Goodspeed Manuscript Collection: goodspeed-manuscript-collection*
-: bag-info.txt: Collection-Name: goodspeed-manuscript-collection
-: Bag location: /data/digital_collections_bags/goodspeed-manuscript-collection/
-: Website:      https://node.uchicago.edu/collection/goodspeed-manuscript-collection/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/goodspeed-manuscript-collection>
-: OAI-PMH:      <setSpec>goodspeed-manuscript-collection</setSpec>
+*The Goodspeed Manuscript Collection: the-goodspeed-manuscript-collection*
+: bag-info.txt: Collection-Name: the-goodspeed-manuscript-collection
+: Bag location: /data/digital_collections_bags/the-goodspeed-manuscript-collection/
+: Website:      https://node.uchicago.edu/collection/the-goodspeed-manuscript-collection/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-goodspeed-manuscript-collection>
+: OAI-PMH:      <setSpec>the-goodspeed-manuscript-collection</setSpec>
 *Gregorian Chant Manuscripts: gregorian-chant-manuscripts*
 : bag-info.txt: Collection-Name: gregorian-chant-manuscripts
 : Bag location: /data/digital_collections_bags/gregorian-chant-manuscripts/
@@ -60,12 +60,18 @@ Collection names should be established at the start of any project. It has the b
 : Website:      https://node.uchicago.edu/collection/social-scientists-map-chicago/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
 : OAI-PMH:      <setSpec>social-scientists-map-chicago</setSpec>
-*University of Chicago Campus Publications: university-of-chicago-campus-publications*
-: bag-info.txt: Collection-Name: university-of-chicago-campus-publications
-: Bag location: /data/digital_collections_bags/university-of-chicago-campus-publications/
-: Website:      https://node.uchicago.edu/collection/university-of-chicago-campus-publications/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-campus-publications>
-: OAI-PMH:      <setSpec>university-of-chicago-campus-publications</setSpec>
+*The Speculum Romanae Magnificentiae Digital Collection: the-speculum-romanae-magnificentiae-digital-collection*
+: bag-info.txt: Collection-Name: the-speculum-romanae-magnificentiae-digital-collection
+: Bag location: /data/digital_collections_bags/the-speculum-romanae-magnificentiae-digital-collection/
+: Website:      https://node.uchicago.edu/collection/the-speculum-romanae-magnificentiae-digital-collection/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-speculum-romanae-magnificentiae-digital-collection>
+: OAI-PMH:      <setSpec>the-speculum-romanae-magnificentiae-digital-collection</setSpec>
+*The University of Chicago Campus Publications: the-university-of-chicago-campus-publications*
+: bag-info.txt: Collection-Name: the-university-of-chicago-campus-publications
+: Bag location: /data/digital_collections_bags/the-university-of-chicago-campus-publications/
+: Website:      https://node.uchicago.edu/collection/the-university-of-chicago-campus-publications/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-university-of-chicago-campus-publications>
+: OAI-PMH:      <setSpec>the-university-of-chicago-campus-publications</setSpec>
 *University of Chicago Convocation Programs: university-of-chicago-convocation-programs*
 : bag-info.txt: Collection-Name: university-of-chicago-convocation-programs
 : Bag location: /data/digital_collections_bags/university-of-chicago-convocation-programs/
@@ -78,15 +84,3 @@ Collection names should be established at the start of any project. It has the b
 : Website:      https://node.uchicago.edu/collection/yerkes-observatory-historical-collection/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-historical-collection>
 : OAI-PMH:      <setSpec>yerkes-observatory-historical-collection</setSpec>
-*Yerkes Observatory Glass Plates: yerkes-observatory-glass-plates*
-: bag-info.txt: Collection-Name: yerkes-observatory-glass-plates
-: Bag location: /data/digital_collections_bags/yerkes-observatory-glass-plates/
-: Website:      https://node.uchicago.edu/collection/yerkes-observatory-glass-plates/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-glass-plates>
-: OAI-PMH:      <setSpec>yerkes-observatory-glass-plates</setSpec>
-*Yerkes Observatory Logbooks: yerkes-observatory-logbooks*
-: bag-info.txt: Collection-Name: yerkes-observatory-logbooks
-: Bag location: /data/digital_collections_bags/yerkes-observatory-logbooks/
-: Website:      https://node.uchicago.edu/collection/yerkes-observatory-logbooks/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-logbooks>
-: OAI-PMH:      <setSpec>yerkes-observatory-logbooks</setSpec>
