@@ -42,14 +42,16 @@ All 46 items in this collection have a 710 field with the collection name, which
 In Staging
 ===============================
 
-- Chopin Early Editions
+- Chopin Early Editions: 856 |u http://chopin.lib.uchicago.edu/. Will need new ARK-based URL.
+- [The Goodspeed Manuscript Collection]: 856 |u https://goodspeed.lib.uchicago.edu/. Will need new ARK-based URL.
 - Gregorian Chant Manuscripts
 - Hanna Papanek Photograph Collection
 - [Islamic Lithographs]
 - [Mesoamerican Languages Collection]
 - [Online Language Archive]
-- Rose & Chess
-- University of Chicago Campus Publications
+- Rose & Chess: 856 |u http://roseandchess.lib.uchicago.edu/. Will need new ARK-based URL.
+- [Speculum Romanae Magnificentiae] Cataloged in the Library catalog as: The Speculum Romanae magnificentiae digital collection. In WorldCat it is The Speculum Romanae Magnificentiae: digital collection. 856: http://speculum.lib.uchicago.edu/index.html. Will need new ARK-based URL.
+- The University of Chicago Campus Publications: 856 |u http://campub.lib.uchicago.edu/. Will need new ARK-based URL.
 
 
-Brackets around a collection name indicate that the processing of the collection is on hold.
+Brackets around a collection name indicate that the processing of the collection is on hold or has not yet started.
