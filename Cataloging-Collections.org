@@ -52,6 +52,7 @@ In Staging
 - Rose & Chess: 856 |u http://roseandchess.lib.uchicago.edu/. Will need new ARK-based URL.
 - [Speculum Romanae Magnificentiae] Cataloged in the Library catalog as: The Speculum Romanae magnificentiae digital collection. In WorldCat it is The Speculum Romanae Magnificentiae: digital collection. 856: http://speculum.lib.uchicago.edu/index.html. Will need new ARK-based URL.
 - The University of Chicago Campus Publications: 856 |u http://campub.lib.uchicago.edu/. Will need new ARK-based URL.
+- Yerkes Observatory Historical Collection. Will need new ARK-based URL. Will need to be removed from Luna if Deb Werner agrees.
 
 
 Brackets around a collection name indicate that the processing of the collection is on hold or has not yet started.
