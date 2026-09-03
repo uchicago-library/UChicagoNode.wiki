@@ -14,6 +14,8 @@ Existing digital collections will already have collection pages in OCLC and the 
 4. Madeline Alft will give Rene Martonik the URL of the existing catalog record for the collection and request that the 856 field be changed to reflect the new the persistent link (e.g., https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx). 
 
 ** Current status
+2026-09-03
+
 In what follows, "catalog" refers to collection-level cataloging.
 
 - Guerrilla Television. Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
