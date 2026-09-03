@@ -128,3 +128,10 @@ The University of Chicago Campus Publications
 University of Chicago Convocation Programs
 Yerkes Observatory Historical Collection
 #+END_SRC
+
+#+BEGIN_SRC
+while read line                                                                                                                                
+do
+./collection_name $line
+done < collection_names > ~/tmp/collection_names
+#+END_SRC
