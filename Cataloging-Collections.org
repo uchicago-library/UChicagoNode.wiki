@@ -13,46 +13,41 @@ Existing digital collections will already have collection pages in OCLC and the 
 
 4. Madeline Alft will give Rene Martonik the URL of the existing catalog record for the collection and request that the 856 field be changed to reflect the new the persistent link (e.g., https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx). 
 
-===============================
-In UChicago Node: Not Cataloged
-===============================
+** Current status
+In what follows, "catalog" refers to collection-level cataloging.
 
-- Guerrilla Television: 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+- Guerrilla Television. Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
 
-- Mapping Chicagoland: 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+- Mapping Chicagoland. Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
 
-- Middle East Photograph Archive: cataloged, but needs the following changes.
+- Middle East Photograph Archive. Published. Cataloged, but needs the following changes.
 
   Replace the following 856 fields:
 :  856     4       0       |u http://luna.lib.uchicago.edu/luna/servlet/uofclibmgr2~9~9
 :  856     4       0       |u http://www.lib.uchicago.edu/e/su/mideast/PhotoArchive.html
 
-  with https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx [Matt to assign ARK ID; Charles to activate URL.]
-- Modern Bengali Song: 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+  with 856 |u https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx [Matt to assign ARK ID; Charles to activate URL.]
 
-===============================
-In UChicago Node: Cataloged
-===============================
+- Modern Bengali Song. Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
 
-- Social Scientists Map Chicago: 
+- Social Scientists Map Chicago. Published. Do not catalog. All 46 items in this collection have a 710 field with the collection name, which ensures that a search for "Social Scientists Map Chicago" will return results in both WorldCat and the Library catalog.
 
-All 46 items in this collection have a 710 field with the collection name, which ensures that a search for "Social Scientists Map Chicago" will return results in both WorldCat and the Library catalog.
+- Chopin Early Editions. Not published. Cataloged. 856 |u http://chopin.lib.uchicago.edu/. Will need new ARK-based URL.
 
-===============================
-In Staging
-===============================
+- Rose & Chess. Not published. Cataloged. 856 |u http://roseandchess.lib.uchicago.edu/. Will need new ARK-based URL.
 
-- Chopin Early Editions: 856 |u http://chopin.lib.uchicago.edu/. Will need new ARK-based URL.
-- [The Goodspeed Manuscript Collection]: 856 |u https://goodspeed.lib.uchicago.edu/. Will need new ARK-based URL.
+- The University of Chicago Campus Publications. Not published. 856 |u http://campub.lib.uchicago.edu/. Will need new ARK-based URL.
+
+- Yerkes Observatory Historical Collection. Not published. Will need new ARK-based URL. Will need to be removed from Luna if Deb Werner agrees.
+
+- The Goodspeed Manuscript Collection. Not published. Cataloged. 856 |u https://goodspeed.lib.uchicago.edu/. Will need new ARK-based URL.
+
+- The Speculum Romanae Magnificentiae Digital Collection. Not published. Cataloged. 856: http://speculum.lib.uchicago.edu/index.html. Will need new ARK-based URL. Will need to be removed from Luna. (The PI is no longer with the University of Chicago.)
+
 - Gregorian Chant Manuscripts
 - Hanna Papanek Photograph Collection
 - [Islamic Lithographs]
 - [Mesoamerican Languages Collection]
 - [Online Language Archive]
-- Rose & Chess: 856 |u http://roseandchess.lib.uchicago.edu/. Will need new ARK-based URL.
-- [The Speculum Romanae Magnificentiae Digital Collection] 856: http://speculum.lib.uchicago.edu/index.html. Will need new ARK-based URL. Will need to be removed from Luna. The PI is no longer with the University of Chicago.
-- The University of Chicago Campus Publications: 856 |u http://campub.lib.uchicago.edu/. Will need new ARK-based URL.
-- Yerkes Observatory Historical Collection. Will need new ARK-based URL. Will need to be removed from Luna if Deb Werner agrees.
 
-
-Brackets around a collection name indicate that the processing of the collection is on hold or has not yet started.
+Brackets around a collection name indicate that the processing of the collection is on hold or has not yet started.                                                                                                             
