@@ -18,11 +18,11 @@ Existing digital collections will already have collection pages in OCLC and the 
 
 In what follows, "catalog" refers to collection-level cataloging.
 
-- Guerrilla Television. Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+- Guerrilla Television. *Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]*
 
-- Mapping Chicagoland. Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+- Mapping Chicagoland. *Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]*
 
-- Middle East Photograph Archive. Published. Cataloged, but needs the following changes.
+- Middle East Photograph Archive. *Published. Cataloged, but needs the following changes.*
 
   Replace the following 856 fields:
 :  856     4       0       |u http://luna.lib.uchicago.edu/luna/servlet/uofclibmgr2~9~9
@@ -30,7 +30,7 @@ In what follows, "catalog" refers to collection-level cataloging.
 
   with 856 |u https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx [Matt to assign ARK ID; Charles to activate URL.]
 
-- Modern Bengali Song. Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]
+- Modern Bengali Song. *Published. Not cataloged. 856: [Need Matt to assign ARK ID; Charles to activate URL.]*
 
 - Social Scientists Map Chicago. Published. Do not catalog. All 46 items in this collection have a 710 field with the collection name, which ensures that a search for "Social Scientists Map Chicago" will return results in both WorldCat and the Library catalog.
 
