@@ -75,14 +75,14 @@ uchicago:language [
 ] ;
 dc:title "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
 dc:type "Sound" ;
-dcterms:identifier "https://n2t.net/ark:61001/b2nw3wm8552h" ;
+dcterms:identifier "https://ark.lib.uchicago.edu/ark:61001/b2nw3wm8552h" ;
 dcterms:rights "Restricted" ;
 dcterms:spatial "7005600" ;
 edm:type "SOUND" ;
 erc:who "Hanks, William F., interviewer; Unnamed contributor (male), consultant" ;
 erc:what "Yucatec Maya field recordings (Hanks, 1979-1987) Yucatán Maya" ;
 erc:when "1979" ;
-erc:where "https://n2t.net/ark:61001/b2nw3wm8552h" ;
+erc:where "https://ark.lib.uchicago.edu/ark:61001/b2nw3wm8552h" ;
 a edm:ProvidedCHO.
 
 <b2nw3wm8552h/file.dc.xml>
