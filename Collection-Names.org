@@ -102,7 +102,7 @@ case $# in
                 echo *"$1": $collection_name*
                 echo : bag-info.txt: Collection-Name: $collection_name
                 echo : 'Bag location: /data/digital_collections_bags/'$collection_name/
-        echo : 'Website:      https://node.uchicago.edu/collection/'$collection_name/
+                echo : 'Website:      https://node.uchicago.edu/collection/'$collection_name/
                 echo : 'RDF EDM:      uchicago:inCollection' '<'http://lib.uchicago.edu/$collection_name'>'
                 echo : 'OAI-PMH:      ''<'setSpec'>'$collection_name'<'/setSpec'>'
                 ;;
