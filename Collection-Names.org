@@ -1,4 +1,23 @@
-Collection names should be established at the start of any project. It has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. Collection names should be lower-cased; spaces should be replaced by hyphens.
+The following are the collection names either in or slated for UChicagoNode.
+
+#+BEGIN_SRC
+Chopin Early Editions
+Digital South Asia Library
+The Goodspeed Manuscript Collection
+Gregorian Chant Manuscripts
+Guerrilla Television
+Mapping Chicagoland
+Middle East Photograph Archive
+Modern Bengali Song
+Rose and Chess
+Social Scientists Map Chicago
+The Speculum Romanae Magnificentiae Digital Collection
+The University of Chicago Campus Publications
+University of Chicago Convocation Programs
+Yerkes Observatory Historical Collection
+#+END_SRC
+
+Collection names should be established at the start of any project. This has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. What follows shows where collection names are used. When used in this way, collection names should be lower-cased; spaces should be replaced by hyphens.
 
 *Chopin Early Editions: chopin-early-editions*
 : bag-info.txt: Collection-Name: chopin-early-editions
@@ -85,7 +104,8 @@ Collection names should be established at the start of any project. It has the b
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-historical-collection>
 : OAI-PMH:      <setSpec>yerkes-observatory-historical-collection</setSpec>
 
-How to generate the preceding.
+Generating the above can be tedious and prone to error, so we write a shell script to do it. The script reads each of the collection names as given at the top of this page from a file called collection_names as input, producing the above as output.
+
 #+BEGIN_SRC
 #!/bin/sh
 
@@ -110,24 +130,9 @@ case $# in
                 usage
                 ;;
 esac
-
-collection_names:
-
-Chopin Early Editions
-Digital South Asia Library
-The Goodspeed Manuscript Collection
-Gregorian Chant Manuscripts
-Guerrilla Television
-Mapping Chicagoland
-Middle East Photograph Archive
-Modern Bengali Song
-Rose and Chess
-Social Scientists Map Chicago
-The Speculum Romanae Magnificentiae Digital Collection
-The University of Chicago Campus Publications
-University of Chicago Convocation Programs
-Yerkes Observatory Historical Collection
 #+END_SRC
+
+We invoke the preceding as follows.
 
 #+BEGIN_SRC
 while read line                                                                                                                                
