@@ -1,8 +1,4 @@
-#+BEGIN_SRC                                           
-                User Interface <-> XML API <- OCHRE -> EDM RDF <-> OAI-PMH <- Metadata Harvesters
-                                                ^
-                                             Metadata
-#+END_SRC                                         
+[[https://github.com/uchicago-library/UChicagoNode/blob/main/overview.png]]                    
 
 : XML: Extensible Markup Language
 : API: Application Programming Interface
