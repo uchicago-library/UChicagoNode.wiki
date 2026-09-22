@@ -1,7 +1,7 @@
 2026-02-20, with comments added on 2026-06-01.
 These are notes for Node going forward.
 
-: Leverage TGN and Glottolog to allow searching by alternative terms for locations and languages (may be driven by DSAL)
+: Leverage TGN and Glottolog to allow searching by alternative terms for locations and languages (needed for OLA, MLC)
 : Include some EAD-described special collections (may be driven by EAD 4, if not Durrett)
 : Enable a multilingual interface (English, French, Portuguese, Spanish) (at least Spanish if MLC goes live)
 : Explore the use of OCR in searching both within and across items (in progress with Convocation Programs)
