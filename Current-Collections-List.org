@@ -1,53 +1,77 @@
-As of 2026-04-28 the current state of progress is recorded on [[https://dldc.slack.com/docs/T0L3UDCNQ/F0ARYQ462LC][https://dldc.slack.com/docs/T0L3UDCNQ/F0ARYQ462LC]].
-
-The following was updated 2026-02-21.
-
-In Node:
 #+BEGIN_SRC
-Guerrilla Television
-Mapping Chicagoland
-Middle East Photograph Archive
-Modern Bengali Song
-Social Scientists Map Chicago
+Collections Progress Chart
+
+Name                                                        about  presTIFF   pyTIFF   manifests    continuum
+
+In progress
+university-of-chicago-convocation-programs                  o      o          x
+yerkes-observatory-historical-collection                    o      x          x        o            x
+chopin-early-editions                                       o      x          x        o
+rose-and-chess                                              o      x          x        o            x
+
+On deck
+the-goodspeed-manuscript-collection                         x                          x
+the-speculum-romanae-magnificentiae-digital collection      x                          x
+
+On hold
+mourek japanese wood block prints (needs finding aid) (Exact collection name to be decided)
+islamic-lithographs                                         x                 x
+digital-south-asia-library (needs agreement)
+
+Dropped
+gregorian-chant-manuscripts (poor condition of scans)          
+
+In Node
+ guerrilla-television (L)                                   x      n/a        n/a        n/a      (1)    
+ mapping-chicagoland (L)                                    x      x          x          o          x
+ middle-east-photograph-archive (L)                         x      x          x                     x
+ modern-bengali-song (L)                                    x       
+ social-scientists-map-chicago (L)                          x      x          x           x         x
+
+x = all work completed
+o = in progress
+(L) = launched
+(1) Guerrilla Television is at least partially archived outside of OCFL
+
 #+END_SRC
 
-In Progress:
-#+BEGIN_SRC
-Gregorian Chant Manuscripts
-Hanna Papanek Photograph Collection
-Islamic Lithographs
-Mesoamerican Languages Collection
-Online Language Archive
-Rose and Chess
-Yerkes Observatory Historical Collection
-#+END_SRC
+When the following collections go live, their DNS records will need to be changed as follows.
 
-On older or duplicative platforms:
-#+BEGIN_SRC
-Chopin Early Editions (Greenstone)
-Speculum Romanae Magnificentiae (Loris/Universal Viewer)
-Goodspeed Manuscript Collection (Loris/Universal Viewer)
-The Chicagoan (XTF)
-Campus Publications (XTF)
-#+END_SRC
+- chopin.lib.uchicago.edu → https://node.uchicago.edu/collection/chopin-early-editions
+- goodspeed.lib.uchicago.edu → https://node.uchicago.edu/collection/goodspeed-manuscript-collection
+- roseandchess.lib.uchicago.edu → https://node.uchicago.edu/collection/rose-and-chess
+- speculum.lib.uchicago.edu → https://node.uchicago.edu/collection/speculum-romanae-magnificentiae
 
-In OCHRE:
-#+BEGIN_SRC
-ISAC Demotic Ostraca
-CEDAR Book of the Dead
-CRANE
-Tell Tayinat
-#+END_SRC
+The same will need to be done for photoarchive.lib.uchicago.edu  and ead.lib.uchicago.edu if we create an interface in Node for it. 
 
-In Luna:
-#+BEGIN_SRC
-The University of Chicago Map Collection
-North Korean Stamp Collection 
-#+END_SRC
+University of Chicago Convocation Programs will exist in two places: the most recent years will be in Node; all previous years will be in the existing The University of Chicago Campus Publications site.
 
-To be considered:
-#+BEGIN_SRC
-The University of Chicago Photographic Archive (MS Access/MarkLogic)
-Sir Nicholas Bacon Collection of English Court and Manorial Documents circa 1200-1785 (SCRC Finding Aid with digitized content)
-South Side Home Movie Project
-#+END_SRC
+1. Chopin pytiffs done (recorded on 2026-05-15). 55 more Chopin scans discovered.
+2. Goodspeed not started
+3. Islamic lithographs pytifs done, manifests are next
+4. MCL pytifs done, manifests in progress
+5. MEPA pytifs done. manifests binding recto and verso next
+6. Rose and Chess, pytifs done, manifests are being drafted by dig
+7. [Social Scientists Map Chicago: Completed]
+8. Speculum - not started
+9. Convocation. pytifs done. manifests next
+10. Yerkes - pytifs done, manifests next (logbooks OCHRE, plates dig)
+11. Gregorian Chant Manuscripts - the condition of the original microfilm precludes these from being digitized.
+12. Modern Bengali Song - Need to convert files to tifs and iiif, not started
+13. Mourek Japanese Wood Block Prints
+
+
+The following criteria may serve to guide priorities:
+
+- Is this a collection facing an emergency which, unless it is replatformed, will interrupt service? (This has happened in the past. It is included here in anticipation of the possibility of its happening again.)
+- Is this a collection on a grant-funded or administratively mandated timeline? (university-of-chicago-convocation-programs, DSAL, ISAC)
+- Is this a new collection which, other things being equal, should take priority, since otherwise no one can view it? (islamic-lithographs, gregorian-chant-manuscripts)
+- Is this a collection on obsolete or redundant infrastructure? (chopin-early-editions, goodspeed-manuscript-collection, rose-and-chess, speculum-romanae-magnificentiae)
+- Collections on external platforms which it might be desirable to include in Node. (The University of Chicago Map Collection, North Korean Stamp Collection)
+
+
+Two collections should not be allowed to fall through the cracks: Mesoamerican Languages Collection; Online Language Archive. Both were built to meet grant-funded or MOU-mandated deadlines while UChicagoNode was still being planned. They should both be ported to Node to eliminate the burden of their support on separate platforms.
+
+Collections are aggregates of rights, permissions, and attribution determinations and statements, descriptive metadata, "about" pages, in many cases preservation TIFF images, pyramidal TIFF images, and IIIF manifests, as well as unstructured and structured OCR (METS records) as necessary. These all need to be bagged and deposited in Continuum (https://github.com/uchicago-library/UChicagoNode/wiki/BagIT). Some of this is tracked in the table at the top of this document, which focuses on Digitization-specific work, not all of the work involved. See the sister canvas, Rights, Permissions, Attributions.
+
+
