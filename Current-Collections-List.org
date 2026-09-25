@@ -22,11 +22,11 @@ Dropped
 gregorian-chant-manuscripts (poor condition of scans)          
 
 In Node
- guerrilla-television (L)                                   x      n/a        n/a        n/a      (1)    
- mapping-chicagoland (L)                                    x      x          x          o          x
- middle-east-photograph-archive (L)                         x      x          x                     x
- modern-bengali-song (L)                                    x       
- social-scientists-map-chicago (L)                          x      x          x           x         x
+guerrilla-television (L)                                    x      n/a        n/a        n/a       (1)    
+mapping-chicagoland (L)                                     x      x          x          o          x
+middle-east-photograph-archive (L)                          x      x          x                     x
+modern-bengali-song (L)                                     x       
+social-scientists-map-chicago (L)                           x      x          x           x         x
 
 x = all work completed
 o = in progress
