@@ -18,7 +18,7 @@ rose-and-chess [2]                                          o      x          x 
 
 On deck
 the-goodspeed-manuscript-collection [2]                     x                            x
-the-speculum-romanae-magnificentiae-digital-collection [2]  x                            x
+the-speculum-romanae-magnificentiae-digital-collection      x                            x
 
 On hold
 mourek japanese wood block prints (needs finding aid) (Exact collection name to be decided)
@@ -36,7 +36,10 @@ o = in progress
 [2] ARK identifiers for these collections will need to be mapped to existing pi.lib
     identifiers, and the latter need to be pointed to the former immediately after
     launch and before the existing sites are decommissioned, before which their DNS 
-    records need to be redirected as indicated immediately below.
+    records need to be redirected as indicated immediately below. The best idea here is 
+    to have the 856 fields edited, since there are only 70 records involved. The pi.lib
+    identifier can then be edited to redirect any identifier for those collections to the
+    Node collection page, so as to "trap" any of those identifiers that might be in the wild.
 
 #+END_SRC
 
