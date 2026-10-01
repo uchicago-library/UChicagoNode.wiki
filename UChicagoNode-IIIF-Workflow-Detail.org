@@ -1,28 +1,28 @@
 See also [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Workflow-Overview][UChicagoNode Workflow Overview]].
 
 #+BEGIN_EXAMPLE
- 1. CM creates a v1 manifest[1]
-    MY tests it
-    If OK
-    then MY creates a test bag with one of these for b2a1b2c3d4e5 and sends to SG
+ 1. a. CM creates a v1 manifest[1]
+    b. MY tests it
+    c. If OK
+       then MY creates a test bag with one of these for b2a1b2c3d4e5 and sends to SG
          SG unpacks
          CB tests
          If OK
          then CM creates v1 manifests for all items in the collection
 
-2. MY creates a complete set of bags, including v1 manifests, preservation files, and viewer access files, and sends to SG
-   SG unpacks one bag and gives CB the ARK ID
-   CB tests the manifest (this is a belt and suspenders approach to manifest accuracy in case a breaking change has inadvertently crept in)
-   If OK
-   then SG unpacks the rest of the bags and gives MA the ARK IDs and list of URLs constructed from those ARK IDs for the-collection-name
+2. a. MY creates a complete set of bags, including v1 manifests, preservation files, and viewer access files, and sends to SG
+   b. SG unpacks one bag and gives CB the ARK ID
+   c. CB tests the manifest (this is a belt and suspenders approach to manifest accuracy in case a breaking change has inadvertently crept in)
+   d. If OK
+      then SG unpacks the rest of the bags and gives MA the ARK IDs and list of URLs constructed from those ARK IDs for the-collection-name
         MA gives ODS the ARK IDs for the-collection-name when requested
         MA gives the constructed URLs from those ARK IDs to Technical Services for items cataloged in OCLC
 
-3. ODS uses the ARK IDs to (among other things) create v2 manifests
-   ODS makes v2 manifests available to Digitization (these will need to indicate the ARK identifiers, which somewhere they should)
-   MY creates bags containing the v2 manifests and sends to SG
-   SG unpacks the bags and deposits the v2 manifests
-   SG communicates to MA that the process has been completed for that collection
+3. a. ODS uses the ARK IDs to (among other things) create v2 manifests
+   b. ODS makes v2 manifests available to Digitization (these will need to indicate the ARK identifiers, which somewhere they should)
+   c. MY creates bags containing the v2 manifests and sends to SG
+   d. SG unpacks the bags and deposits the v2 manifests
+   e. SG communicates to MA that the process has been completed for that collection
 
 4. MA gives ODS a green light for publication as far as this aspect of the workflow is concerned
    
