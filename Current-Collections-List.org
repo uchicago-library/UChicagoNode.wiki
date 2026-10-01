@@ -1,28 +1,28 @@
 #+BEGIN_SRC
 Collections Progress Chart
 
-Name                                                        about  presTIFF   pyTIFF   manifests continuum
+Name                                                        about  presTIFF   pyTIFF   manifests  continuum
 
 In Node
-guerrilla-television (L)                                    x      n/a        n/a        n/a       (1)    
-mapping-chicagoland (L)                                     x      x          x          o          x
-middle-east-photograph-archive (L)                          x      x          x                     x
-modern-bengali-song (L)                                     x       
-social-scientists-map-chicago (L)                           x      x          x           x         x
+guerrilla-television                                        x      n/a        n/a        n/a       (1)    
+mapping-chicagoland                                         x      x          x          o          x
+middle-east-photograph-archive                              x      x          x                     x
+modern-bengali-song                                         x       
+social-scientists-map-chicago                               x      x          x          x          x
 
 In progress
 university-of-chicago-convocation-programs                  o      o          x
-yerkes-observatory-historical-collection                    o      x          x        o            x
-chopin-early-editions                                       o      x          x        o
-rose-and-chess                                              o      x          x        o            x
+yerkes-observatory-historical-collection                    o      x          x          o          x
+chopin-early-editions                                       o      x          x          o
+rose-and-chess                                              o      x          x          o          x
 
 On deck
-the-goodspeed-manuscript-collection                         x                          x
-the-speculum-romanae-magnificentiae-digital-collection      x                          x
+the-goodspeed-manuscript-collection                         x                            x
+the-speculum-romanae-magnificentiae-digital-collection      x                            x
 
 On hold
 mourek japanese wood block prints (needs finding aid) (Exact collection name to be decided)
-islamic-lithographs                                         x                 x
+islamic-lithographs                                                          
 digital-south-asia-library (needs agreement)
 
 Dropped
