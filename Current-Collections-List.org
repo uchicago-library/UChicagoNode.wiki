@@ -4,7 +4,7 @@ Collections Progress Chart
 Name                                                        about  presTIFF   pyTIFF   manifests  continuum
 
 In Node
-guerrilla-television                                        x      n/a        n/a        n/a       (1)    
+guerrilla-television                                        x      n/a        n/a        n/a       [1]   
 mapping-chicagoland                                         x      x          x          o          x
 middle-east-photograph-archive                              x      x          x                     x
 modern-bengali-song                                         x       
@@ -14,11 +14,11 @@ In progress
 university-of-chicago-convocation-programs                  o      o          x
 yerkes-observatory-historical-collection                    o      x          x          o          x
 chopin-early-editions                                       o      x          x          o
-rose-and-chess                                              o      x          x          o          x
+rose-and-chess [2]                                          o      x          x          o          x
 
 On deck
-the-goodspeed-manuscript-collection                         x                            x
-the-speculum-romanae-magnificentiae-digital-collection      x                            x
+the-goodspeed-manuscript-collection [2]                     x                            x
+the-speculum-romanae-magnificentiae-digital-collection [2]  x                            x
 
 On hold
 mourek japanese wood block prints (needs finding aid) (Exact collection name to be decided)
@@ -31,8 +31,12 @@ gregorian-chant-manuscripts (poor condition of scans)
 
 x = all work completed
 o = in progress
-(L) = launched
-(1) Guerrilla Television is at least partially archived outside of OCFL
+
+[1] Guerrilla Television is at least partially archived outside of OCFL
+[2] ARK identifiers for these collections will need to be mapped to existing pi.lib
+    identifiers, and the latter need to be pointed to the former immediately after
+    launch and before the existing sites are decommissioned, before which their DNS 
+    records need to be redirected as indicated immediately below.
 
 #+END_SRC
 
