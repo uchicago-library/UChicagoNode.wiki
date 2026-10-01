@@ -10,27 +10,27 @@ See also [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Wo
          If OK
          then CM creates v1 manifests for all items in the collection
 
-2. a. MY creates a complete set of bags, including v1 manifests, preservation files, and viewer access files, and sends to SG
+2. a. MY creates a complete set of bags, including v1 manifests, preservation files, and viewer access 
+      files, and sends to SG
    b. SG unpacks one bag and gives CB the ARK ID
-   c. CB tests the manifest (this is a belt and suspenders approach to manifest accuracy in case a breaking change has inadvertently crept in)
+   c. CB tests the manifest (this is a belt and suspenders approach to manifest accuracy in case a 
+      breaking change has inadvertently crept in)
    d. If OK
-      then SG unpacks the rest of the bags and gives MA the ARK IDs and list of URLs constructed from those ARK IDs for the-collection-name
+      then SG unpacks the rest of the bags and gives MA the ARK IDs and list of URLs constructed from 
+      those ARK IDs for the-collection-name
         MA gives ODS the ARK IDs for the-collection-name when requested
         MA gives the constructed URLs from those ARK IDs to Technical Services for items cataloged in OCLC
 
-3. a. ODS uses the ARK IDs to (among other things) create v2 manifests
-   b. ODS makes v2 manifests available to Digitization (these will need to indicate the ARK identifiers, which somewhere they should)
-   c. MY creates bags containing the v2 manifests and sends to SG
-   d. SG unpacks the bags and deposits the v2 manifests
-   e. SG communicates to MA that the process has been completed for that collection
+3. a. Digitization creates v2 manifests using the descriptive metadata in OCHRE
+   b. MY creates bags containing the v2 manifests and sends to SG
+   c. SG unpacks the bags and deposits the v2 manifests
+   d. SG communicates to MA that the process has been completed for that collection
 
 4. MA gives ODS a green light for publication as far as this aspect of the workflow is concerned
    
-#+END_EXAMPLE
+[1] In OCFL the v1 manifest may or may not be in v1 of the pairtree. For new deposits, it will be. For existing 
+    deposits which lack manifests it will not be.
 
-[1] In OCFL the v1 manifest may or may not be in v1 of the pairtree. For new deposits, it will be. For existing deposits which lack manifests it will not be.
-
-#+BEGIN_EXAMPLE
 CB: Charles Blair (Director, Digital Library Development Center)
 CM: Christina Miranda (Head of Digitization)
 MA: Madeline Alft (UChicagoNode Project Manager)
