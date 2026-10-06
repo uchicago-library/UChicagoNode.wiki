@@ -140,3 +140,5 @@ do
 ./collection_name $line
 done < collection_names > ~/tmp/collection_names
 #+END_SRC
+
+The file collection_names looks like the list at the top of this document.
