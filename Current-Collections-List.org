@@ -1,47 +1,45 @@
+
+#+TITLE: Current Collections List
 #+BEGIN_SRC
-Collections Progress Chart
+  Collections Progress Chart
 
-Name                                                        about  presTIFF   pyTIFF   manifests  continuum
+  Name                                                        about  presTIFF   pyTIFF   manifests  continuum
 
-In Node
-guerrilla-television                                        x      n/a        n/a        n/a       [1]   
-mapping-chicagoland                                         x      x          x          o          x
-middle-east-photograph-archive                              x      x          x                     x
-modern-bengali-song                                         x       
-social-scientists-map-chicago                               x      x          x          x          x
+  In Node
+  guerrilla-television                                        x      n/a        n/a        n/a       [1]
+  mapping-chicagoland                                         x      x          x          o          x
+  middle-east-photograph-archive                              x      x          x                     x
+  modern-bengali-song                                         x
+  social-scientists-map-chicago                               x      x          x          x          x
 
-In progress
-university-of-chicago-convocation-programs                  o      o          x
-yerkes-observatory-historical-collection                    o      x          x          o          x
-chopin-early-editions                                       o      x          x          o
-rose-and-chess [2]                                          o      x          x          o          x
+  In progress
+  university-of-chicago-convocation-programs                  o      o          x
+  yerkes-observatory-historical-collection                    o      x          x          o          x
+  chopin-early-editions [2]                                   o      x          x          o
+  rose-and-chess [2]                                          o      x          x          o          x
 
-On deck
-the-goodspeed-manuscript-collection [2]                     x                            x
-the-speculum-romanae-magnificentiae-digital-collection      x                            x
+  On deck
+  the-goodspeed-manuscript-collection [2]                     x                            x
+  the-speculum-romanae-magnificentiae-digital-collection      x                            x
 
-On hold
-mourek japanese wood block prints (needs finding aid) (Exact collection name to be decided)
-islamic-lithographs                                                          
-digital-south-asia-library (needs agreement)
+  On hold
+  mourek japanese wood block prints (needs finding aid) (Exact collection name to be decided)
+  islamic-lithographs
+  digital-south-asia-library (needs agreement)
 
-Dropped
-gregorian-chant-manuscripts (poor condition of scans)          
+  Dropped
+  gregorian-chant-manuscripts (poor condition of scans)
 
 
-x = all work completed
-o = in progress
-
-[1] Guerrilla Television is at least partially archived outside of OCFL
-[2] ARK identifiers for these collections will need to be mapped to existing pi.lib
-    identifiers, and the latter need to be pointed to the former immediately after
-    launch and before the existing sites are decommissioned, before which their DNS 
-    records need to be redirected as indicated immediately below. The best idea here is 
-    to have the 856 fields edited, since there are only 70 records involved. The pi.lib
-    identifier can then be edited to redirect any identifier for those collections to the
-    Node collection page, so as to "trap" any of those identifiers that might be in the wild.
+  x = all work completed
+  o = in progress
 
 #+END_SRC
+  [1] Guerrilla Television is at least partially archived outside of OCFL.
+  [2] For each of these sites, step 1 is to convert the algorithm that pi.lib
+  uses to compute locations into a table instead, mapping original identifier to ARK identifier.
+  Step 2 is (a) to perform the DNS redirections indicated below and (b) to ask Cataloging to change the 856 fields to use the ARK identifiers instead
+  of the pi.lib identifiers, to save a level of indirection. Step 3, which depends on 2 (a), is to decommission the original site.
 
 When the following collections go live, their DNS records will need to redirect as follows.
 
@@ -50,35 +48,16 @@ When the following collections go live, their DNS records will need to redirect 
 - roseandchess.lib.uchicago.edu → https://node.uchicago.edu/collection/rose-and-chess
 - speculum.lib.uchicago.edu → https://node.uchicago.edu/collection/the-speculum-romanae-magnificentiae-digital-collection
 
-The same will need to be done for photoarchive.lib.uchicago.edu and ead.lib.uchicago.edu if we create interfaces in Node for them. 
-
-University of Chicago Convocation Programs will exist in two places: the most recent years will be in Node; all previous years will be in the existing The University of Chicago Campus Publications site.
-
-1. Chopin pytiffs done (recorded on 2026-05-15). 55 more Chopin scans discovered.
-2. Goodspeed not started
-3. Islamic lithographs pytifs done, manifests are next
-4. MCL pytifs done, manifests in progress
-5. MEPA pytifs done. manifests binding recto and verso next
-6. Rose and Chess, pytifs done, manifests are being drafted by dig
-7. [Social Scientists Map Chicago: Completed]
-8. Speculum - not started
-9. Convocation. pytifs done. manifests next
-10. Yerkes - pytifs done, manifests next (logbooks OCHRE, plates dig)
-11. Gregorian Chant Manuscripts - the condition of the original microfilm precludes these from being digitized.
-12. Modern Bengali Song - Need to convert files to tifs and iiif, not started
-13. Mourek Japanese Wood Block Prints
-
-
-The following criteria may serve to guide priorities:
-
-- Is this a collection facing an emergency which, unless it is replatformed, will interrupt service? (This has happened in the past. It is included here in anticipation of the possibility of its happening again.)
-- Is this a collection on a grant-funded or administratively mandated timeline? (university-of-chicago-convocation-programs, DSAL, ISAC)
-- Is this a new collection which, other things being equal, should take priority, since otherwise no one can view it? (islamic-lithographs, gregorian-chant-manuscripts)
-- Is this a collection on obsolete or redundant infrastructure? (chopin-early-editions, goodspeed-manuscript-collection, rose-and-chess, speculum-romanae-magnificentiae)
-- Collections on external platforms which it might be desirable to include in Node. (The University of Chicago Map Collection, North Korean Stamp Collection)
+The same will need to be done for photoarchive.lib.uchicago.edu and ead.lib.uchicago.edu if we create interfaces in Node for them.
 
 Two collections should not be allowed to fall through the cracks: Mesoamerican Languages Collection; Online Language Archive. Both were built to meet grant-funded or MOU-mandated deadlines while UChicagoNode was still being planned. They should both be ported to Node to eliminate the burden of their support on separate platforms.
 
-Collections are aggregates of rights, permissions, and attribution determinations and statements, descriptive metadata, "about" pages, in many cases preservation TIFF images, pyramidal TIFF images, and IIIF manifests, as well as unstructured and structured OCR (METS records) as necessary. These all need to be bagged and deposited in Continuum (https://github.com/uchicago-library/UChicagoNode/wiki/BagIT). Some of this is tracked in the table at the top of this document, which focuses on Digitization-specific work, not all of the work involved. See the sister canvas, Rights, Permissions, Attributions.
+The following criteria may serve to guide priorities:
 
+- Is this a collection facing an emergency which, unless it is replatformed, will interrupt service?
+- Is this a collection on a grant-funded or administratively mandated timeline?
+- Is this a new collection which, other things being equal, should take priority, since otherwise no one can view it?
+- Is this a collection on obsolete or redundant infrastructure?
+- Collections on external platforms which it might be desirable to include in Node. (The University of Chicago Map Collection, North Korean Stamp Collection, both in Luna)
 
+Collections are aggregates of rights, permissions, and attribution determinations and statements, descriptive metadata, "about" pages, in many cases preservation TIFF images, pyramidal TIFF images, and IIIF manifests, as well as unstructured and structured OCR (METS records) as necessary. These all need to be bagged and deposited in Continuum (https://github.com/uchicago-library/UChicagoNode/wiki/BagIT). Some of this is tracked in the table at the top of this document, which focuses on Digitization-specific work, not all of the work involved. See the canvas [[https://dldc.slack.com/docs/T0L3UDCNQ/F0ALDTNK0J1][Rights, Permissions, Attributions]] on Slack.
