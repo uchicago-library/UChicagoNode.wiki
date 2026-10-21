@@ -21,9 +21,9 @@ See also [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Wo
         MA gives ODS that list of URLs for the-collection-name
         If the collection is new, MA gives Cataloging a spreadsheet including the-collection-name, the 
           URL for the collection-level page in Node (MARC 856), and a description of the collection 
-          (MARC 520)
+          (MARC 520)[2]
         If item-level cataloging is required, MA gives Cataloging the above as well as a list of URLS 
-          constructed from the ARK IDs of newly added items
+          constructed from the ARK IDs of newly added items[2]
 
 3. a. Digitization creates v2 manifests using the descriptive metadata in OCHRE
    b. MY creates bags containing the v2 manifests and sends to SG
@@ -34,6 +34,7 @@ See also [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Wo
    
 [1] In OCFL the v1 manifest may or may not be in v1 of the pairtree. For new deposits, it will be. For
     existing deposits which lack manifests it will not be.
+[2] Catalog records should not be changed until a collection has been published.
 
 CB: Charles Blair (Director, Digital Library Development Center)
 CM: Christina Miranda (Head of Digitization)
