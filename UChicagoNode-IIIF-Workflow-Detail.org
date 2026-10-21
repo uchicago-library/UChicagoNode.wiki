@@ -16,10 +16,12 @@ See also [[https://github.com/uchicago-library/UChicagoNode/wiki/UChicagoNode-Wo
    c. CB tests the manifest (this is a belt and suspenders approach to manifest accuracy in case a 
       breaking change has inadvertently crept in)
    d. If OK
-      then SG unpacks the rest of the bags and gives MA the ARK IDs and list of URLs constructed from 
-      those ARK IDs for the-collection-name
-        MA gives ODS the ARK IDs for the-collection-name when requested
-        MA gives the constructed URLs from those ARK IDs to Technical Services for items cataloged in OCLC
+      then SG unpacks the rest of the bags and gives MA the list of URLs constructed from the ARK IDs for each bag for the-collection-name
+        MA gives ODS that list of URLs for the-collection-name
+        If the collection is new, MA gives Cataloging a spreadsheet including the-collection-name, the URL for the collection-level page 
+          in Node (MARC 856), and a description of the collection (MARC 520)
+        If item-level cataloging is required, MA gives Cataloging the above as well as a list of URLS constructed from the ARK IDs of 
+          newly added items
 
 3. a. Digitization creates v2 manifests using the descriptive metadata in OCHRE
    b. MY creates bags containing the v2 manifests and sends to SG
