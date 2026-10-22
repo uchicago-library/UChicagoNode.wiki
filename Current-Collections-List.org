@@ -13,7 +13,7 @@
   social-scientists-map-chicago                               x      x          x          x          x
 
   In progress
-  university-of-chicago-convocation-programs                  o      o          x          x          x
+  university-of-chicago-convocation-programs                  x      x          x          x          x
   yerkes-observatory-historical-collection                    o      x          x          o          x
   chopin-early-editions [2]                                   o      x          x          o
   rose-and-chess [2]                                          o      x          x          o          x
