@@ -23,7 +23,7 @@
   the-speculum-romanae-magnificentiae-digital-collection      x                            x
 
   On hold
-  mourek japanese wood block prints (needs finding aid) (Exact collection name to be decided)
+  mourek japanese wood block prints (needs finding aid) (exact collection name to be decided)
   islamic-lithographs
   digital-south-asia-library (needs agreement)
 
@@ -36,6 +36,7 @@
 
 #+END_SRC
   [1] Guerrilla Television is at least partially archived outside of OCFL.
+
   [2] For each of these sites, step 1 is to convert the algorithm that pi.lib
   uses to compute locations into a table instead, mapping original identifier to ARK identifier.
   Step 2 is (a) to perform the DNS redirections indicated below and (b) to ask Cataloging to change the 856 fields to use the ARK identifiers instead
