@@ -13,7 +13,7 @@
   social-scientists-map-chicago                               x      x          x          x          x
 
   In progress
-  university-of-chicago-convocation-programs                  x      x          x          x          x
+  university-of-chicago-convocation-programs [0]              x      x          x          x          x
   yerkes-observatory-historical-collection                    o      x          x          o          x
   chopin-early-editions [2]                                   o      x          x          o
   rose-and-chess [2]                                          o      x          x          o          x
@@ -35,6 +35,8 @@
   o = in progress
 
 #+END_SRC
+  [0] When Convocation Programs goes live, its persistent identifiers need to be removed from campu.tsv and the ARK resolver data reloaded.
+
   [1] Guerrilla Television is at least partially archived outside of OCFL.
 
   [2] For each of these sites, step 1 is to convert the algorithm that pi.lib
@@ -48,6 +50,7 @@ When the following collections go live, their DNS records will need to redirect 
 - goodspeed.lib.uchicago.edu → https://node.uchicago.edu/collection/the-goodspeed-manuscript-collection
 - roseandchess.lib.uchicago.edu → https://node.uchicago.edu/collection/rose-and-chess
 - speculum.lib.uchicago.edu → https://node.uchicago.edu/collection/the-speculum-romanae-magnificentiae-digital-collection
+- campub.lib.uchicago.edu -> https://node.uchicago.edu/collections/campus-publications
 
 The same will need to be done for photoarchive.lib.uchicago.edu and ead.lib.uchicago.edu if we create interfaces in Node for them.
 
