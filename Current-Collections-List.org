@@ -60,10 +60,10 @@ The last two collections on a legacy platform (XTF) are Campus Publications (min
 
 The following criteria may serve to guide future priorities:
 
-- Is this a collection facing an emergency which, unless it is replatformed, will interrupt service?
-- Is this a collection on a grant-funded or administratively mandated timeline?
-- Is this a new collection which, other things being equal, should take priority, since otherwise no one can view it?
-- Is this a collection on obsolescent infrastructure?
-- Is this a ollection on an external platform which it might be desirable to include in Node? (Examples include The University of Chicago Map Collection and the North Korean Stamp Collection, both in Luna)
+  - Is this a collection facing an emergency which, unless it is replatformed, will interrupt service?
+  - Is this a collection on a grant-funded or administratively mandated timeline? (E.g., Guerrilla Television, Mapping Chicagoland, University of Chicago Convocation Programs)
+  - Is this a new collection which, other things being equal, should take priority, since otherwise no one can view it? (E.g., Hanna Papanek Photograph Collection)
+  - Is this a collection on obsolescent infrastructure? (Chopin Early Editions, The Speculum Romanae Magnificentiae Digital Collection, The Goodspeed Manuscript Collection, Rose and Chess, The Chicagoan, Campus Publications)
+  - Is this a collection on an external platform which it might be desirable to include in UChicagoNode? (Examples include The University of Chicago Map Collection and the North Korean Stamp Collection, both in Luna)
 
 Collections are aggregates of rights, permissions, and attribution determinations and statements, descriptive metadata, "about" pages, in many cases preservation TIFF images, pyramidal TIFF images, and IIIF manifests, as well as unstructured and structured OCR (METS records) as necessary. These all need to be bagged and deposited in Continuum (https://github.com/uchicago-library/UChicagoNode/wiki/BagIT). Some of this is tracked in the table at the top of this document, which focuses on Digitization-specific work, not on all of the work involved. See the canvas [[https://dldc.slack.com/docs/T0L3UDCNQ/F0ALDTNK0J1][Rights, Permissions, Attributions]] on Slack.
