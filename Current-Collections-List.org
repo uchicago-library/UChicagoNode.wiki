@@ -11,9 +11,9 @@
   middle-east-photograph-archive                              x      x          x                     x
   modern-bengali-song                                         x
   social-scientists-map-chicago                               x      x          x          x          x
+  university-of-chicago-convocation-programs [0]              x      x          x          x          x
 
   In progress
-  university-of-chicago-convocation-programs [0]              x      x          x          x          x
   yerkes-observatory-historical-collection                    o      x          x          o          x
   chopin-early-editions [2]                                   o      x          x          o
   rose-and-chess [2]                                          o      x          x          o          x
@@ -35,7 +35,7 @@
   o = in progress
 
 #+END_SRC
-  [0] When Convocation Programs goes live, its persistent identifiers will need to be removed from campub.tsv and the ARK resolver data reloaded. Its cataloging record will need to have the 856 #u changed to =https://node.uchicago.edu/collection/university-of-chicago-convocation-programs=. Similar changes will need to be done for every subsequent collection in Campus Publications. The second will need to be done for Campus Publications itself once all of its collections have been migrated to UChicagoNode; see also below on the DNS change.
+  [0] When Convocation Programs goes live, its persistent identifiers will need to be removed from campub.tsv and the ARK resolver data reloaded. Its cataloging record will need to have the 856 #u changed to =https://node.uchicago.edu/collection/university-of-chicago-convocation-programs=. Similar changes will need to be done for every subsequent collection in Campus Publications. The second change will need to be done for Campus Publications itself once all of its collections have been migrated to UChicagoNode; see also below on the DNS change.
 
   [1] Guerrilla Television is at least partially archived outside of OCFL.
 
