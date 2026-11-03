@@ -167,8 +167,7 @@ Collection names should be established at the start of any project. This has the
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-historical-collection>
 : OAI-PMH:      <setSpec>yerkes-observatory-historical-collection</setSpec>
 
-
-Generating the above can be tedious and prone to error, so we write a shell script to do it. The script reads each of the collection names as given at the top of this page from a file called collection_names as input, producing the above as output.
+Generating the above can be tedious and prone to error, so we write a shell script to do it. The script reads each of the collection names as given at the top of this page from a file called collection_names as input, producing the above as output. This is the script.
 
 #+BEGIN_SRC
 #!/bin/sh
@@ -201,4 +200,3 @@ case $# in
 esac
 #+END_SRC
 
-The file collection_name looks like the list at the top of this document.
