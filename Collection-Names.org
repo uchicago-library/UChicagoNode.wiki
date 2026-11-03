@@ -16,7 +16,7 @@ Quarterly Calendar
 Rose and Chess
 Social Scientists Map Chicago
 The Speculum Romanae Magnificentiae Digital Collection
-The University of Chicago Campus Publications
+University of Chicago Campus Publications
 University of Chicago Convocation Programs
 University of Chicago Magazine
 University of Chicago Record
@@ -118,12 +118,12 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/the-speculum-romanae-magnificentiae-digital-collection/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-speculum-romanae-magnificentiae-digital-collection>
 : OAI-PMH:      <setSpec>the-speculum-romanae-magnificentiae-digital-collection</setSpec>
-*The University of Chicago Campus Publications: the-university-of-chicago-campus-publications*
-: bag-info.txt: Collection-Name: the-university-of-chicago-campus-publications
-: Bag location: /data/digital_collections_bags/the-university-of-chicago-campus-publications/
-: Website:      https://node.uchicago.edu/collection/the-university-of-chicago-campus-publications/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-university-of-chicago-campus-publications>
-: OAI-PMH:      <setSpec>the-university-of-chicago-campus-publications</setSpec>
+*University of Chicago Campus Publications: university-of-chicago-campus-publications*
+: bag-info.txt: Collection-Name: university-of-chicago-campus-publications
+: Bag location: /data/digital_collections_bags/university-of-chicago-campus-publications/
+: Website:      https://node.uchicago.edu/collection/university-of-chicago-campus-publications/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-campus-publications>
+: OAI-PMH:      <setSpec>university-of-chicago-campus-publications</setSpec>
 *University of Chicago Convocation Programs: university-of-chicago-convocation-programs*
 : bag-info.txt: Collection-Name: university-of-chicago-convocation-programs
 : Bag location: /data/digital_collections_bags/university-of-chicago-convocation-programs/
