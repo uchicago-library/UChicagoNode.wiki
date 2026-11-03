@@ -17,9 +17,9 @@
   yerkes-observatory-historical-collection                    o      x          x          o          x
   chopin-early-editions [2]                                   o      x          x          o
   rose-and-chess [2]                                          o      x          x          o          x
+  the-goodspeed-manuscript-collection [2]                     x                            x
 
   On deck
-  the-goodspeed-manuscript-collection [2]                     x                            x
   the-speculum-romanae-magnificentiae-digital-collection      x                            x
 
   On hold
