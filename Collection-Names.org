@@ -1,36 +1,57 @@
 The following are the collection names either in or slated for UChicagoNode.
 
 #+BEGIN_SRC
+Cap and Gown
 Chopin Early Editions
+Daily Maroon
 Digital South Asia Library
 The Goodspeed Manuscript Collection
 Gregorian Chant Manuscripts
 Guerrilla Television
 Mapping Chicagoland
+Medicine on the Midway
 Middle East Photograph Archive
 Modern Bengali Song
+Quarterly Calendar
 Rose and Chess
 Social Scientists Map Chicago
 The Speculum Romanae Magnificentiae Digital Collection
 The University of Chicago Campus Publications
 University of Chicago Convocation Programs
-Yerkes Observatory Historical Collection
+University of Chicago Magazine
+University of Chicago Record
+University of Chicago Weekly
+University Record
+University Record New Series
+Yerkes Observatory Historical Collection                                   
 #+END_SRC
 
 Collection names should be established at the start of any project. This has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. What follows shows where collection names are used. When used in this way, collection names should be lower-cased; spaces should be replaced by hyphens.
 
+*Cap and Gown: cap-and-gown*
+: bag-info.txt: Collection-Name: cap-and-gown
+: Bag location: /data/digital_collections_bags/cap-and-gown/
+: Website:      https://node.uchicago.edu/collection/cap-and-gown/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/cap-and-gown>
+: OAI-PMH:      <setSpec>cap-and-gown</setSpec>
 *Chopin Early Editions: chopin-early-editions*
 : bag-info.txt: Collection-Name: chopin-early-editions
 : Bag location: /data/digital_collections_bags/chopin-early-editions/
 : Website:      https://node.uchicago.edu/collection/chopin-early-editions/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/chopin-early-editions>
 : OAI-PMH:      <setSpec>chopin-early-editions</setSpec>
-*Digital South Asia Library: digital-south-asia-library:*
-: bag-info.txt: Collection-Name: digital-south-asia-library:
-: Bag location: /data/digital_collections_bags/digital-south-asia-library:/
-: Website:      https://node.uchicago.edu/collection/digital-south-asia-library:/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/digital-south-asia-library:>
-: OAI-PMH:      <setSpec>digital-south-asia-library:</setSpec>
+*Daily Maroon: daily-maroon*
+: bag-info.txt: Collection-Name: daily-maroon
+: Bag location: /data/digital_collections_bags/daily-maroon/
+: Website:      https://node.uchicago.edu/collection/daily-maroon/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/daily-maroon>
+: OAI-PMH:      <setSpec>daily-maroon</setSpec>
+*Digital South Asia Library: digital-south-asia-library*
+: bag-info.txt: Collection-Name: digital-south-asia-library
+: Bag location: /data/digital_collections_bags/digital-south-asia-library/
+: Website:      https://node.uchicago.edu/collection/digital-south-asia-library/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/digital-south-asia-library>
+: OAI-PMH:      <setSpec>digital-south-asia-library</setSpec>
 *The Goodspeed Manuscript Collection: the-goodspeed-manuscript-collection*
 : bag-info.txt: Collection-Name: the-goodspeed-manuscript-collection
 : Bag location: /data/digital_collections_bags/the-goodspeed-manuscript-collection/
@@ -55,6 +76,12 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/mapping-chicagoland/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/mapping-chicagoland>
 : OAI-PMH:      <setSpec>mapping-chicagoland</setSpec>
+*Medicine on the Midway: medicine-on-the-midway*
+: bag-info.txt: Collection-Name: medicine-on-the-midway
+: Bag location: /data/digital_collections_bags/medicine-on-the-midway/
+: Website:      https://node.uchicago.edu/collection/medicine-on-the-midway/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/medicine-on-the-midway>
+: OAI-PMH:      <setSpec>medicine-on-the-midway</setSpec>
 *Middle East Photograph Archive: middle-east-photograph-archive*
 : bag-info.txt: Collection-Name: middle-east-photograph-archive
 : Bag location: /data/digital_collections_bags/middle-east-photograph-archive/
@@ -67,6 +94,12 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/modern-bengali-song/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/modern-bengali-song>
 : OAI-PMH:      <setSpec>modern-bengali-song</setSpec>
+*Quarterly Calendar: quarterly-calendar*
+: bag-info.txt: Collection-Name: quarterly-calendar
+: Bag location: /data/digital_collections_bags/quarterly-calendar/
+: Website:      https://node.uchicago.edu/collection/quarterly-calendar/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/quarterly-calendar>
+: OAI-PMH:      <setSpec>quarterly-calendar</setSpec>
 *Rose and Chess: rose-and-chess*
 : bag-info.txt: Collection-Name: rose-and-chess
 : Bag location: /data/digital_collections_bags/rose-and-chess/
@@ -97,12 +130,43 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/university-of-chicago-convocation-programs/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-convocation-programs>
 : OAI-PMH:      <setSpec>university-of-chicago-convocation-programs</setSpec>
+*University of Chicago Magazine: university-of-chicago-magazine*
+: bag-info.txt: Collection-Name: university-of-chicago-magazine
+: Bag location: /data/digital_collections_bags/university-of-chicago-magazine/
+: Website:      https://node.uchicago.edu/collection/university-of-chicago-magazine/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-magazine>
+: OAI-PMH:      <setSpec>university-of-chicago-magazine</setSpec>
+*University of Chicago Record: university-of-chicago-record*
+: bag-info.txt: Collection-Name: university-of-chicago-record
+: Bag location: /data/digital_collections_bags/university-of-chicago-record/
+: Website:      https://node.uchicago.edu/collection/university-of-chicago-record/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-record>
+: OAI-PMH:      <setSpec>university-of-chicago-record</setSpec>
+*University of Chicago Weekly: university-of-chicago-weekly*
+: bag-info.txt: Collection-Name: university-of-chicago-weekly
+: Bag location: /data/digital_collections_bags/university-of-chicago-weekly/
+: Website:      https://node.uchicago.edu/collection/university-of-chicago-weekly/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-of-chicago-weekly>
+: OAI-PMH:      <setSpec>university-of-chicago-weekly</setSpec>
+*University Record: university-record*
+: bag-info.txt: Collection-Name: university-record
+: Bag location: /data/digital_collections_bags/university-record/
+: Website:      https://node.uchicago.edu/collection/university-record/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-record>
+: OAI-PMH:      <setSpec>university-record</setSpec>
+*University Record New Series: university-record-new-series*
+: bag-info.txt: Collection-Name: university-record-new-series
+: Bag location: /data/digital_collections_bags/university-record-new-series/
+: Website:      https://node.uchicago.edu/collection/university-record-new-series/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/university-record-new-series>
+: OAI-PMH:      <setSpec>university-record-new-series</setSpec>
 *Yerkes Observatory Historical Collection: yerkes-observatory-historical-collection*
 : bag-info.txt: Collection-Name: yerkes-observatory-historical-collection
 : Bag location: /data/digital_collections_bags/yerkes-observatory-historical-collection/
 : Website:      https://node.uchicago.edu/collection/yerkes-observatory-historical-collection/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-historical-collection>
 : OAI-PMH:      <setSpec>yerkes-observatory-historical-collection</setSpec>
+
 
 Generating the above can be tedious and prone to error, so we write a shell script to do it. The script reads each of the collection names as given at the top of this page from a file called collection_names as input, producing the above as output.
 
@@ -113,6 +177,11 @@ usage () {
     echo "Usage: ${0##*/} \"Collection Name\" "
     echo "E.g., ${0##*/} \"The Goodspeed Manuscript Collection\""
     echo "To generate a list of collection names, run collection_names through a script to do so."
+    echo "For example:"
+    echo "while read line"
+    echo "do"
+    echo "./collection_name $line"
+    echo "done < collection_names > ~/tmp/collection_names"
 }
 
 collection_name=`echo "$1" | tr '[:upper:]' '[:lower:]' | sed s': :-:'g`
@@ -132,13 +201,4 @@ case $# in
 esac
 #+END_SRC
 
-We invoke the preceding as follows.
-
-#+BEGIN_SRC
-while read line                                                                                                                                
-do
-./collection_name $line
-done < collection_names > ~/tmp/collection_names
-#+END_SRC
-
-The file collection_names looks like the list at the top of this document.
+The file collection_name looks like the list at the top of this document.
