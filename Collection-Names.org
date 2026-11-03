@@ -15,6 +15,7 @@ Modern Bengali Song
 Quarterly Calendar
 Rose and Chess
 Social Scientists Map Chicago
+The Chicagoan
 The Speculum Romanae Magnificentiae Digital Collection
 University of Chicago Campus Publications
 University of Chicago Convocation Programs
@@ -112,6 +113,12 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/social-scientists-map-chicago/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/social-scientists-map-chicago>
 : OAI-PMH:      <setSpec>social-scientists-map-chicago</setSpec>
+*The Chicagoan: the-chicagoan*
+: bag-info.txt: Collection-Name: the-chicagoan
+: Bag location: /data/digital_collections_bags/the-chicagoan/
+: Website:      https://node.uchicago.edu/collection/the-chicagoan/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-chicagoan>
+: OAI-PMH:      <setSpec>the-chicagoan</setSpec>
 *The Speculum Romanae Magnificentiae Digital Collection: the-speculum-romanae-magnificentiae-digital-collection*
 : bag-info.txt: Collection-Name: the-speculum-romanae-magnificentiae-digital-collection
 : Bag location: /data/digital_collections_bags/the-speculum-romanae-magnificentiae-digital-collection/
