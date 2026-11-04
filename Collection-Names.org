@@ -1,21 +1,21 @@
 The following are the collection names either in or slated for UChicagoNode.
 
 #+BEGIN_SRC
+Bengali Song
 Cap and Gown
 Chopin Early Editions
 Daily Maroon
 Digital South Asia Library
-The Goodspeed Manuscript Collection
-Gregorian Chant Manuscripts
 Guerrilla Television
+Hanna Papanek Photograph Collection
 Mapping Chicagoland
 Medicine on the Midway
 Middle East Photograph Archive
-Modern Bengali Song
 Quarterly Calendar
 Rose and Chess
 Social Scientists Map Chicago
 The Chicagoan
+The Goodspeed Manuscript Collection
 The Speculum Romanae Magnificentiae Digital Collection
 University of Chicago Campus Publications
 University of Chicago Convocation Programs
@@ -24,11 +24,17 @@ University of Chicago Record
 University of Chicago Weekly
 University Record
 University Record New Series
-Yerkes Observatory Historical Collection                                   
+Yerkes Observatory Historical Collection                             
 #+END_SRC
 
 Collection names should be established at the start of any project. This has the benefit that a collection name can be used wherever it is needed without the need for further discussion or the opportunity for inconsistencies to occur. What follows shows where collection names are used. When used in this way, collection names should be lower-cased; spaces should be replaced by hyphens.
 
+*Bengali Song: bengali-song*
+: bag-info.txt: Collection-Name: bengali-song
+: Bag location: /data/digital_collections_bags/bengali-song/
+: Website:      https://node.uchicago.edu/collection/bengali-song/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/bengali-song>
+: OAI-PMH:      <setSpec>bengali-song</setSpec>
 *Cap and Gown: cap-and-gown*
 : bag-info.txt: Collection-Name: cap-and-gown
 : Bag location: /data/digital_collections_bags/cap-and-gown/
@@ -53,24 +59,18 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/digital-south-asia-library/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/digital-south-asia-library>
 : OAI-PMH:      <setSpec>digital-south-asia-library</setSpec>
-*The Goodspeed Manuscript Collection: the-goodspeed-manuscript-collection*
-: bag-info.txt: Collection-Name: the-goodspeed-manuscript-collection
-: Bag location: /data/digital_collections_bags/the-goodspeed-manuscript-collection/
-: Website:      https://node.uchicago.edu/collection/the-goodspeed-manuscript-collection/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-goodspeed-manuscript-collection>
-: OAI-PMH:      <setSpec>the-goodspeed-manuscript-collection</setSpec>
-*Gregorian Chant Manuscripts: gregorian-chant-manuscripts*
-: bag-info.txt: Collection-Name: gregorian-chant-manuscripts
-: Bag location: /data/digital_collections_bags/gregorian-chant-manuscripts/
-: Website:      https://node.uchicago.edu/collection/gregorian-chant-manuscripts/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/gregorian-chant-manuscripts>
-: OAI-PMH:      <setSpec>gregorian-chant-manuscripts</setSpec>
 *Guerrilla Television: guerrilla-television*
 : bag-info.txt: Collection-Name: guerrilla-television
 : Bag location: /data/digital_collections_bags/guerrilla-television/
 : Website:      https://node.uchicago.edu/collection/guerrilla-television/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/guerrilla-television>
 : OAI-PMH:      <setSpec>guerrilla-television</setSpec>
+*Hanna Papanek Photograph Collection: hanna-papanek-photograph-collection*
+: bag-info.txt: Collection-Name: hanna-papanek-photograph-collection
+: Bag location: /data/digital_collections_bags/hanna-papanek-photograph-collection/
+: Website:      https://node.uchicago.edu/collection/hanna-papanek-photograph-collection/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/hanna-papanek-photograph-collection>
+: OAI-PMH:      <setSpec>hanna-papanek-photograph-collection</setSpec>
 *Mapping Chicagoland: mapping-chicagoland*
 : bag-info.txt: Collection-Name: mapping-chicagoland
 : Bag location: /data/digital_collections_bags/mapping-chicagoland/
@@ -89,12 +89,6 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/middle-east-photograph-archive/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/middle-east-photograph-archive>
 : OAI-PMH:      <setSpec>middle-east-photograph-archive</setSpec>
-*Modern Bengali Song: modern-bengali-song*
-: bag-info.txt: Collection-Name: modern-bengali-song
-: Bag location: /data/digital_collections_bags/modern-bengali-song/
-: Website:      https://node.uchicago.edu/collection/modern-bengali-song/
-: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/modern-bengali-song>
-: OAI-PMH:      <setSpec>modern-bengali-song</setSpec>
 *Quarterly Calendar: quarterly-calendar*
 : bag-info.txt: Collection-Name: quarterly-calendar
 : Bag location: /data/digital_collections_bags/quarterly-calendar/
@@ -119,6 +113,12 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/the-chicagoan/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-chicagoan>
 : OAI-PMH:      <setSpec>the-chicagoan</setSpec>
+*The Goodspeed Manuscript Collection: the-goodspeed-manuscript-collection*
+: bag-info.txt: Collection-Name: the-goodspeed-manuscript-collection
+: Bag location: /data/digital_collections_bags/the-goodspeed-manuscript-collection/
+: Website:      https://node.uchicago.edu/collection/the-goodspeed-manuscript-collection/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/the-goodspeed-manuscript-collection>
+: OAI-PMH:      <setSpec>the-goodspeed-manuscript-collection</setSpec>
 *The Speculum Romanae Magnificentiae Digital Collection: the-speculum-romanae-magnificentiae-digital-collection*
 : bag-info.txt: Collection-Name: the-speculum-romanae-magnificentiae-digital-collection
 : Bag location: /data/digital_collections_bags/the-speculum-romanae-magnificentiae-digital-collection/
