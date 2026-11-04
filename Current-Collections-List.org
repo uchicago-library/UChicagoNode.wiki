@@ -23,9 +23,10 @@
   the-speculum-romanae-magnificentiae-digital-collection      x                            x
 
   On hold
-  mourek japanese wood block prints (needs finding aid) (exact collection name to be decided)
+  mourek japanese wood block prints: needs finding aid; exact collection name to be decided.
+  hanna-papanek-photograph-collection: works should resume in the first half of calendar 2027.
   islamic-lithographs
-  digital-south-asia-library (needs agreement)
+  digital-south-asia-library: needs agreement.
 
   Dropped
   gregorian-chant-manuscripts (poor condition of scans)
@@ -35,7 +36,7 @@
   o = in progress
 
 #+END_SRC
-  [0] When Convocation Programs went live, its persistent identifiers were removed from campub.tsv and the ARK resolver data reloaded. It was requested that the 856 #u in the cataloging record be changed changed to =https://node.uchicago.edu/collection/university-of-chicago-convocation-programs=. Similar changes will need to be made for every subsequent collection in Campus Publications. The cataloing record change will need to be done for Campus Publications itself once all of its collections have been migrated to UChicagoNode; see also below on the DNS change.
+  [0] When Convocation Programs went live, its persistent identifiers were removed from campub.tsv and the ARK resolver data reloaded. It was requested that the 856 #u in the cataloging record be changed to =https://node.uchicago.edu/collection/university-of-chicago-convocation-programs=. Similar changes will need to be made for every subsequent collection in Campus Publications. The cataloing record change will need to be done for Campus Publications itself once all of its collections have been migrated to UChicagoNode; see also below on the DNS change.
 
   [1] Guerrilla Television is at least partially archived outside of OCFL.
 
