@@ -59,6 +59,18 @@ data/
     │   ├── pres2025-0001_0001.xml
     │   ├── pres2025-0001_0002.xml
     │   └── ...
+    ├── MARC/                           # MARC Communications Format
+    │   ├── pres2025-0001_0001.mrc
+    │   ├── pres2025-0001_0002.mrc
+    │   └── ...
+    ├── MARC/                           # MARC XML
+    │   ├── pres2025-0001_0001.marc.xml
+    │   ├── pres2025-0001_0002.marc.xml
+    │   └── ... 
+    ├── TEI/                            # Text Encoding Initiative (XML)
+    │   ├── pres2025-0001_0001.tei.xml
+    │   ├── pres2025-0001_0002.tei.xml
+    │   └── ...
     ├── text/                           # Plaintext OCR (per-page)
     │   ├── pres2025-0001_0001.txt
     │   ├── pres2025-0001_0002.txt
