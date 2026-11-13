@@ -59,18 +59,6 @@ data/
     │   ├── pres2025-0001_0001.xml
     │   ├── pres2025-0001_0002.xml
     │   └── ...
-    ├── MARC/                           # MARC Communications Format
-    │   ├── pres2025-0001_0001.mrc
-    │   ├── pres2025-0001_0002.mrc
-    │   └── ...
-    ├── MARC/                           # MARC XML
-    │   ├── pres2025-0001_0001.marc.xml
-    │   ├── pres2025-0001_0002.marc.xml
-    │   └── ... 
-    ├── TEI/                            # Text Encoding Initiative (XML)
-    │   ├── pres2025-0001_0001.tei.xml
-    │   ├── pres2025-0001_0002.tei.xml
-    │   └── ...
     ├── text/                           # Plaintext OCR (per-page)
     │   ├── pres2025-0001_0001.txt
     │   ├── pres2025-0001_0002.txt
@@ -78,7 +66,11 @@ data/
     ├── pres2025-0001.mets.xml          # METS file (preservation and structural metadata)
     ├── pres2025-0001.txt               # Full-book OCR
     ├── pres2025-0001.pdf               # Access PDF
-    └── pres2025-0001.manifest.json     # IIIF Presentation 3.0 manifest
+    ├── pres2025-0001.manifest.json     # IIIF Presentation 3.0 manifest                    
+    ├── pres2025-0001.mrc               # MARC Communications Format                          
+    ├── pres2025-0001.marc.xml          # MARC XML                          
+    ├── pres2025-0001.tei.xml           # Text Encoding Initiative (XML)
+    └── ...
 |
 |── bag-info.txt
 |    Bag-Software-Agent: bagit.py v1.9.0 <https://github.com/LibraryOfCongress/bagit-python>
