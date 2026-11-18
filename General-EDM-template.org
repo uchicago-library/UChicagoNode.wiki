@@ -165,7 +165,7 @@ Note that when an ore:ResourceMap is being created, the values of dcterms:create
 The following are required for an edm:WebResource. The requirements are indicated by example.
 
 #+BEGIN_SRC
-<b20x2w73r321/file.wav>                                                                                                               
+<b20x2w73r321/pres>                                                                                                               
 ebucore:hasMimeType "audio/x-wav" ;                                                                                                   
 dcterms:identifier "https://ark.lib.uchicago.edu/ark:61001/b20x2w73r321/file.wav" ;                                                   
 premis:fixity [                                                                                                                       
