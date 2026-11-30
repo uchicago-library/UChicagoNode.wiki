@@ -28,4 +28,4 @@ To download a METS file:
 
 To download an ALTO file of one part of a multi-part resource:
 
-[[https://continuum.lib.uchicago.edu/file/b20s14r0nw5b/00000002/alto][https://continuum.lib.uchicago.edu/file/b20s14r0nw5b/00000002/alto]
+[[https://continuum.lib.uchicago.edu/file/b20s14r0nw5b/00000002/alto][https://continuum.lib.uchicago.edu/file/b20s14r0nw5b/00000002/alto]]
