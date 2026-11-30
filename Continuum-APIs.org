@@ -4,28 +4,28 @@ To retrieve a IIIF manifest:
 
 To download a preservation file of a single-part resource:
 
-[[https://continuum.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres][https://ark.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres]]
+[[https://continuum.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres][https://continuum.lib.uchicago.edu/ark:61001/b2001gn37g0w/pres]]
 
 To download a preservation file from a multi-part resource:
 
-[[https://continuum.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/00000002/pres][https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/00000002/pres]]
+[[https://continuum.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/00000002/pres][https://continuum.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/00000002/pres]]
 
 To download a PDF file for a resource:
 
-[[https://continuum.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/pdf][https://ark.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/pdf]]
+[[https://continuum.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/pdf][https://continuum.lib.uchicago.edu/ark:61001/b2hg1wz14z7p/pdf]]
 
 To download an OCR file of a single-part resource or full-book OCR:
 
-[[https://continuum.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/ocr][https://ark.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/ocr]]
+[[https://continuum.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/ocr][https://continuum.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/ocr]]
 
 To download an OCR file of one part of a multi-part resource:
 
-[[https://continuum.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx/00000002/ocr][https://ark.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx/00000002/ocr]]
+[[https://continuum.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx/00000002/ocr][https://continuum.lib.uchicago.edu/ark:61001/b2xxxxxxxxxx/00000002/ocr]]
 
 To download a METS file: 
 
-[[https://continuum.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/mets][https://ark.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/mets]]
+[[https://continuum.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/mets][https://continuum.lib.uchicago.edu/ark:61001/b20q9rj1xg0h/mets]]
 
 To download an ALTO file of one part of a multi-part resource:
 
-[[https://continuum.lib.uchicago.edu/ark:61001/b20s14r0nw5b/00000002/alto][https://ark.lib.uchicago.edu/ark:61001/b20s14r0nw5b/00000002/alto]]
+[[https://continuum.lib.uchicago.edu/ark:61001/b20s14r0nw5b/00000002/alto][https://continuum.lib.uchicago.edu/ark:61001/b20s14r0nw5b/00000002/alto]]
