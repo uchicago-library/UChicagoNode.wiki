@@ -1,6 +1,6 @@
 To retrieve a IIIF manifest:
 
-[[https://ark.lib.uchicago.edu/file/b2a1b2c3d4e5/manifest][https://ark.lib.uchicago.edu/file/b2a1b2c3d4e5/manifest]]
+[[https://ark.lib.uchicago.edu/b2a1b2c3d4e5/manifest][https://ark.lib.uchicago.edu/b2a1b2c3d4e5/manifest]]
 
 To download a preservation file of a single-part resource:
 
