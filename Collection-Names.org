@@ -8,6 +8,7 @@ Daily Maroon
 Digital South Asia Library
 Guerrilla Television
 Hanna Papanek Photograph Collection
+Islamic Lithographs Collection
 Mapping Chicagoland
 Medicine on the Midway
 Middle East Photograph Archive
@@ -71,6 +72,12 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/hanna-papanek-photograph-collection/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/hanna-papanek-photograph-collection>
 : OAI-PMH:      <setSpec>hanna-papanek-photograph-collection</setSpec>
+*Islamic Lithographs Collection: islamic-lithographs-collection*
+: bag-info.txt: Collection-Name: islamic-lithographs-collection
+: Bag location: /data/digital_collections_bags/islamic-lithographs-collection/
+: Website:      https://node.uchicago.edu/collection/islamic-lithographs-collection/
+: RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/islamic-lithographs-collection>
+: OAI-PMH:      <setSpec>islamic-lithographs-collection</setSpec>
 *Mapping Chicagoland: mapping-chicagoland*
 : bag-info.txt: Collection-Name: mapping-chicagoland
 : Bag location: /data/digital_collections_bags/mapping-chicagoland/
@@ -173,7 +180,6 @@ Collection names should be established at the start of any project. This has the
 : Website:      https://node.uchicago.edu/collection/yerkes-observatory-historical-collection/
 : RDF EDM:      uchicago:inCollection <http://lib.uchicago.edu/yerkes-observatory-historical-collection>
 : OAI-PMH:      <setSpec>yerkes-observatory-historical-collection</setSpec>
-
 Generating the above can be tedious and prone to error, so we write a shell script to do it. The script reads each of the collection names as given at the top of this page from a file called collection_names as input, producing the above as output. This is the script.
 
 #+BEGIN_SRC
