@@ -40,12 +40,12 @@ b2n88mp9vs7k/
 |         219868123 data/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
 |    ...
 |
+data/
 |── media-type.txt
 |    image/tiff data/pres2025-0001/preservation/pres2025-0001_0001.pf.tif
 |    image/tiff data/pres2025-0001/preservation/pres2025-0001_0002.pf.tif
 |    ...
 |
-data/
 └── pres2025-0001/
     ├── preservation/                   # Preservation files (TIFF)
     │   ├── pres2025-0001_0001.pf.tif
@@ -78,6 +78,7 @@ data/
 |    Collection-Name: social-scientists-map-chicago
 |    External-Identifier: info:b2gg00s0zd8p
 |    Internal-Sender-Identifier: G4104-C6-1933-U5-a                                 [this name/value pair must be included]
+|    Internal-Sender-Description: Order of preservation files 00000002 and 00000003 swapped from v1. 
 |    Resource-Title: Map of Chicago, showing original subdivisions, 1830 to 1843    [omit this name/value pair if the value is unavailable]
 |    Resource-Date: 1932?                                                           [omit this name/value pair if the value is unavailable]
 |    Resource-Description:                                                          [omit this name/value pair if the value is unavailable]
